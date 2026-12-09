@@ -344,6 +344,25 @@ _time = '0:34:52'
 variant = 'FO/8'
 ante_trimming_status = false
 antes = [0, 0]
+blinds_or_straddles = [125000, 250000]
+small_bet = 250000
+big_bet = 500000
+starting_stacks = [1825000, 9950000]
+actions = ['d dh p1 KcQh6h5s', 'd dh p2 AhKd5h3h', 'p2 cbr 500000', 'p1 cc', 'd db 5dKs4c', 'p1 cc', 'p2 cbr 250000', 'p1 cbr 500000', 'p2 cbr 750000', 'p1 cbr 1000000', 'p2 cbr 1250000', 'p1 cc', 'd db 4d', 'p1 cbr 75000', 'p2 cc', 'p1 sm KcQh6h5s', 'p2 sm AhKd5h3h', 'd db Qc']
+event = 'WSOP 2022 Bracelet Events ｜ Episodes ｜ Event #15 $10K Omaha Hi-Lo Championship (Part 2)'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2022
+hand = 19
+players = ['DIRKSEN', 'ZACK']
+finishing_stacks = [3650000, 8125000]
+_time = '0:36:24'
+
+[20]
+variant = 'FO/8'
+ante_trimming_status = false
+antes = [0, 0]
 blinds_or_straddles = [150000, 300000]
 small_bet = 300000
 big_bet = 600000
@@ -354,12 +373,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2022
-hand = 19
+hand = 20
 players = ['ZACK', 'DIRKSEN']
 finishing_stacks = [10425000, 1350000]
 _time = '0:39:44'
 
-[20]
+[21]
 variant = 'FO/8'
 ante_trimming_status = false
 antes = [0, 0]
@@ -373,7 +392,7 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2022
-hand = 20
+hand = 21
 players = ['ZACK', 'DIRKSEN']
 finishing_stacks = [11775000, 0]
 _time = '0:41:30'

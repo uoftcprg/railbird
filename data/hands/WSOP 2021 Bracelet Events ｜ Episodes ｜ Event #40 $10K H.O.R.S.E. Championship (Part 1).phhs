@@ -242,5 +242,5 @@ country = 'United States of America'
 year = 2021
 hand = 13
 players = ['BLUMENTHAL', 'YOCKEY', 'JOHNSON', 'GERHART']
-finishing_stacks = [1890000, 0, 1905000, 4230000]
+finishing_stacks = [2810000, 0, 1905000, 4230000]
 _time = '0:40:06'

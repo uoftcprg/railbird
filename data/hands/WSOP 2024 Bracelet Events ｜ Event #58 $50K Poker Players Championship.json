@@ -80,10 +80,49 @@
    50000,
    50000
   ],
+  "small_bet": 200000,
+  "big_bet": 400000,
   "bring_in": 50000,
-  "actions": [],
+  "actions": [
+   "d dh p1 QsTd8d",
+   "d dh p2 6h4c7c",
+   "d dh p3 9c3hTc",
+   "d dh p4 9d3d2s",
+   "d dh p5 5c2dAc",
+   "p3 pb",
+   "p4 cc",
+   "p5 cbr 200000",
+   "p1 f",
+   "p2 cc",
+   "p3 f",
+   "p4 cc",
+   "d dh p4 6d",
+   "d dh p5 Kd",
+   "d dh p2 5d",
+   "p4 cc",
+   "p5 cc",
+   "p2 cbr 200000",
+   "p4 cc",
+   "p5 cc",
+   "d dh p4 4d",
+   "d dh p5 Jc",
+   "d dh p2 7h",
+   "p4 cbr 400000",
+   "p5 f",
+   "p2 cc",
+   "d dh p4 Qc",
+   "d dh p2 4s",
+   "p4 cc",
+   "p2 cbr 400000",
+   "p4 cc",
+   "d dh p4 8h",
+   "d dh p2 6s",
+   "p4 cc",
+   "p2 cbr 400000",
+   "p4 cc"
+  ],
   "pot": 3900000,
-  "error": "TypeError(\"'<=' not supported between instances of 'NoneType' and 'int'\")"
+  "error": null
  },
  {
   "time": "0:10:00",
@@ -109,13 +148,930 @@
    50000,
    50000
   ],
+  "small_bet": 200000,
+  "big_bet": 400000,
   "bring_in": 50000,
-  "actions": [],
+  "actions": [
+   "d dh p1 KhQd5s",
+   "d dh p2 As7dAd",
+   "d dh p3 Ah4hKs",
+   "d dh p4 JdJc6c",
+   "d dh p5 8s6d6s",
+   "p3 pb",
+   "p4 f",
+   "p5 f",
+   "p1 f",
+   "p2 cbr 200000",
+   "p3 f"
+  ],
   "pot": 500000,
-  "error": "TypeError(\"'<=' not supported between instances of 'NoneType' and 'int'\")"
+  "error": null
  },
  {
-  "time": "0:54:36",
+  "time": "0:11:00",
+  "variant": "FR",
+  "players": [
+   "YOCKEY",
+   "BREWER",
+   "BENYAMINE",
+   "NEGREANU",
+   "SMITH"
+  ],
+  "starting_stacks": [
+   4050000,
+   8925000,
+   1100000,
+   9875000,
+   2700000
+  ],
+  "antes": [
+   50000,
+   50000,
+   50000,
+   50000,
+   50000
+  ],
+  "small_bet": 200000,
+  "big_bet": 400000,
+  "bring_in": 50000,
+  "actions": [
+   "d dh p1 4h3h2c",
+   "d dh p2 As7c7d",
+   "d dh p3 8c3d2s",
+   "d dh p4 Kh2hTs",
+   "d dh p5 AhKsTc",
+   "p4 pb",
+   "p5 f",
+   "p1 cbr 200000",
+   "p2 f",
+   "p3 cc",
+   "p4 f",
+   "d dh p3 5s",
+   "d dh p1 Kd",
+   "p3 cbr 200000",
+   "p1 cc",
+   "d dh p3 9c",
+   "d dh p1 9d",
+   "p3 cc",
+   "p1 cc",
+   "d dh p3 Jd",
+   "d dh p1 Td",
+   "p3 cc",
+   "p1 cbr 400000",
+   "p3 cbr 650000",
+   "p1 cc",
+   "d dh p3 Qc",
+   "d dh p1 8s"
+  ],
+  "pot": 2400000,
+  "error": null
+ },
+ {
+  "time": "0:14:10",
+  "variant": "FR",
+  "players": [
+   "YOCKEY",
+   "BREWER",
+   "NEGREANU",
+   "SMITH"
+  ],
+  "starting_stacks": [
+   5350000,
+   8875000,
+   9775000,
+   2650000
+  ],
+  "antes": [
+   50000,
+   50000,
+   50000,
+   50000
+  ],
+  "small_bet": 200000,
+  "big_bet": 400000,
+  "bring_in": 50000,
+  "actions": [
+   "d dh p1 6d3d8c",
+   "d dh p2 Ad5d3s",
+   "d dh p3 Th2cAc",
+   "d dh p4 7s6c8s",
+   "p4 pb",
+   "p1 cbr 200000",
+   "p2 cbr 400000",
+   "p3 f",
+   "p4 cc",
+   "p1 cc",
+   "d dh p4 5h",
+   "d dh p1 Qd",
+   "d dh p2 Kc",
+   "p4 cbr 200000",
+   "p1 cc",
+   "p2 cc",
+   "d dh p4 Ts",
+   "d dh p1 As",
+   "d dh p2 Ks",
+   "p4 cbr 400000",
+   "p1 cc",
+   "p2 f",
+   "d dh p1 3h",
+   "d dh p4 Qh",
+   "p1 cbr 400000",
+   "p4 f"
+  ],
+  "pot": 3200000,
+  "error": null
+ },
+ {
+  "time": "0:16:24",
+  "variant": "FR",
+  "players": [
+   "YOCKEY",
+   "BREWER",
+   "NEGREANU",
+   "SMITH"
+  ],
+  "starting_stacks": [
+   7100000,
+   8225000,
+   9725000,
+   1600000
+  ],
+  "antes": [
+   50000,
+   50000,
+   50000,
+   50000
+  ],
+  "small_bet": 200000,
+  "big_bet": 400000,
+  "bring_in": 50000,
+  "actions": [
+   "d dh p1 4s4hQh",
+   "d dh p2 Qd7c8d",
+   "d dh p3 KhJh4c",
+   "d dh p4 Tc5h8c",
+   "p1 pb",
+   "p2 f",
+   "p3 cbr 200000",
+   "p4 cc",
+   "p1 f",
+   "d dh p3 4d",
+   "d dh p4 Jd",
+   "p4 cc",
+   "p3 cc",
+   "d dh p3 3d",
+   "d dh p4 8h",
+   "p3 cbr 400000",
+   "p4 f"
+  ],
+  "pot": 1050000,
+  "error": null
+ },
+ {
+  "time": "0:18:18",
+  "variant": "FR",
+  "players": [
+   "YOCKEY",
+   "BREWER",
+   "NEGREANU",
+   "SMITH"
+  ],
+  "starting_stacks": [
+   7000000,
+   8175000,
+   10125000,
+   1350000
+  ],
+  "antes": [
+   50000,
+   50000,
+   50000,
+   50000
+  ],
+  "small_bet": 200000,
+  "big_bet": 400000,
+  "bring_in": 50000,
+  "actions": [
+   "d dh p1 7s5sAc",
+   "d dh p2 Kd8sTs",
+   "d dh p3 AdKcJh",
+   "d dh p4 6h4c3s",
+   "p3 pb",
+   "p4 cbr 200000",
+   "p1 cbr 400000",
+   "p2 f",
+   "p3 f",
+   "p4 cbr 600000",
+   "p1 cc",
+   "d dh p1 2h",
+   "d dh p4 Jd",
+   "p1 cbr 200000",
+   "p4 cc",
+   "d dh p1 9d",
+   "d dh p4 8h",
+   "p1 cbr 400000",
+   "p4 cbr 500000",
+   "p1 cc",
+   "d dh p1 4s",
+   "d dh p4 3d",
+   "d dh p1 4h"
+  ],
+  "pot": 2850000,
+  "error": null
+ },
+ {
+  "time": "0:20:54",
+  "variant": "FR",
+  "players": [
+   "YOCKEY",
+   "BREWER",
+   "NEGREANU"
+  ],
+  "starting_stacks": [
+   8500000,
+   8125000,
+   10025000
+  ],
+  "antes": [
+   50000,
+   50000,
+   50000
+  ],
+  "small_bet": 250000,
+  "big_bet": 500000,
+  "bring_in": 75000,
+  "actions": [
+   "d dh p1 Jc3cTc",
+   "d dh p2 4c2h9c",
+   "d dh p3 Qs6hTs",
+   "p3 pb",
+   "p1 f",
+   "p2 cbr 250000",
+   "p3 f"
+  ],
+  "pot": 475000,
+  "error": null
+ },
+ {
+  "time": "0:22:06",
+  "variant": "PO",
+  "players": [
+   "NEGREANU",
+   "YOCKEY",
+   "BREWER"
+  ],
+  "starting_stacks": [
+   9900000,
+   8450000,
+   8300000
+  ],
+  "antes": [
+   150000,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   150000,
+   0,
+   0
+  ],
+  "min_bet": 150000,
+  "actions": [
+   "d dh p1 KsKd7c5h",
+   "d dh p2 AhQhTs9d",
+   "d dh p3 Ac7d6s2d",
+   "p2 cbr 400000",
+   "p3 f",
+   "p1 cc",
+   "d db JdJsAs",
+   "p1 cc",
+   "p2 cbr 250000",
+   "p1 f"
+  ],
+  "pot": 1200000,
+  "error": null
+ },
+ {
+  "time": "0:24:18",
+  "variant": "PO",
+  "players": [
+   "NEGREANU",
+   "YOCKEY",
+   "BREWER"
+  ],
+  "starting_stacks": [
+   9350000,
+   9000000,
+   8300000
+  ],
+  "antes": [
+   0,
+   150000,
+   0
+  ],
+  "blinds_or_straddles": [
+   75000,
+   150000,
+   0
+  ],
+  "min_bet": 150000,
+  "actions": [
+   "d dh p1 Ac7h6s2h",
+   "d dh p2 Td9s7d5s",
+   "d dh p3 Ah9d6c4c",
+   "p3 f",
+   "p1 f"
+  ],
+  "pot": 375000,
+  "error": null
+ },
+ {
+  "time": "0:25:02",
+  "variant": "PO",
+  "players": [
+   "YOCKEY",
+   "BREWER",
+   "NEGREANU"
+  ],
+  "starting_stacks": [
+   9075000,
+   8300000,
+   9275000
+  ],
+  "antes": [
+   0,
+   150000,
+   0
+  ],
+  "blinds_or_straddles": [
+   75000,
+   150000,
+   0
+  ],
+  "min_bet": 150000,
+  "actions": [
+   "d dh p1 AcQdJdTc",
+   "d dh p2 KdJc6h3h",
+   "d dh p3 QhJh9d8c",
+   "p3 cbr 450000",
+   "p1 cbr 1500000",
+   "p2 f",
+   "p3 cc",
+   "d db Ah8h3c",
+   "p1 cbr 1500000",
+   "p3 cc",
+   "d db 5s",
+   "p1 cc",
+   "p3 cc",
+   "d db 7s",
+   "p1 cc",
+   "p3 cc"
+  ],
+  "pot": 6300000,
+  "error": null
+ },
+ {
+  "time": "0:29:46",
+  "variant": "PO",
+  "players": [
+   "BREWER",
+   "NEGREANU",
+   "YOCKEY"
+  ],
+  "starting_stacks": [
+   8000000,
+   6275000,
+   12375000
+  ],
+  "antes": [
+   0,
+   150000,
+   0
+  ],
+  "blinds_or_straddles": [
+   75000,
+   150000,
+   0
+  ],
+  "min_bet": 150000,
+  "actions": [
+   "d dh p1 Kh8s5h5c",
+   "d dh p2 QsJd8d6d",
+   "d dh p3 AsAc7h6h",
+   "p3 cbr 400000",
+   "p1 f",
+   "p2 cc",
+   "d db Qc9d3s",
+   "p2 cc",
+   "p3 cbr 350000",
+   "p2 cc",
+   "d db Th",
+   "p2 cc",
+   "p3 cc",
+   "d db Qd",
+   "p2 cc",
+   "p3 cc"
+  ],
+  "pot": 1725000,
+  "error": null
+ },
+ {
+  "time": "0:32:12",
+  "variant": "PO",
+  "players": [
+   "NEGREANU",
+   "YOCKEY",
+   "BREWER"
+  ],
+  "starting_stacks": [
+   7100000,
+   11625000,
+   7925000
+  ],
+  "antes": [
+   0,
+   150000,
+   0
+  ],
+  "blinds_or_straddles": [
+   75000,
+   150000,
+   0
+  ],
+  "min_bet": 150000,
+  "actions": [
+   "d dh p1 QdJh4h4c",
+   "d dh p2 AdQh2d2c",
+   "p3 f",
+   "p1 cc",
+   "p2 cbr 450000",
+   "p1 f"
+  ],
+  "pot": 750000,
+  "error": null
+ },
+ {
+  "time": "0:33:24",
+  "variant": "PO",
+  "players": [
+   "YOCKEY",
+   "BREWER",
+   "NEGREANU"
+  ],
+  "starting_stacks": [
+   11775000,
+   7925000,
+   6950000
+  ],
+  "antes": [
+   0,
+   150000,
+   0
+  ],
+  "blinds_or_straddles": [
+   75000,
+   150000,
+   0
+  ],
+  "min_bet": 150000,
+  "actions": [
+   "d dh p1 QdQcJd5c",
+   "d dh p2 JhTh9s6c",
+   "d dh p3 7h5s2h2d",
+   "p3 f",
+   "p1 cbr 450000",
+   "p2 cc",
+   "d db Kc5h9d",
+   "p1 cbr 350000",
+   "p2 cc",
+   "d db Td",
+   "p1 cbr 1100000",
+   "p2 f"
+  ],
+  "pot": 2850000,
+  "error": null
+ },
+ {
+  "time": "0:35:58",
+  "variant": "PO",
+  "players": [
+   "BREWER",
+   "NEGREANU",
+   "YOCKEY"
+  ],
+  "starting_stacks": [
+   6975000,
+   6950000,
+   12725000
+  ],
+  "antes": [
+   0,
+   150000,
+   0
+  ],
+  "blinds_or_straddles": [
+   75000,
+   150000,
+   0
+  ],
+  "min_bet": 150000,
+  "actions": [
+   "d dh p1 AcKdJc5h",
+   "d dh p2 7s7d4d3h",
+   "d dh p3 Th7c4h3d",
+   "p3 f",
+   "p1 cbr 450000",
+   "p2 cc",
+   "d db JsQd5c",
+   "p1 cbr 350000",
+   "p2 f"
+  ],
+  "pot": 1400000,
+  "error": null
+ },
+ {
+  "time": "0:37:10",
+  "variant": "PO",
+  "players": [
+   "NEGREANU",
+   "YOCKEY",
+   "BREWER"
+  ],
+  "starting_stacks": [
+   6350000,
+   12725000,
+   7575000
+  ],
+  "antes": [
+   0,
+   150000,
+   0
+  ],
+  "blinds_or_straddles": [
+   75000,
+   150000,
+   0
+  ],
+  "min_bet": 150000,
+  "actions": [
+   "d dh p1 ThTc7d6d",
+   "d dh p2 AsKd8h4d",
+   "d dh p3 KhQcTd9c",
+   "p3 cc",
+   "p1 cc",
+   "p2 cc",
+   "d db Ah5h6c",
+   "p1 cc",
+   "p2 cc",
+   "p3 cc",
+   "d db 3d",
+   "p1 cc",
+   "p2 cbr 150000",
+   "p3 f",
+   "p1 f"
+  ],
+  "pot": 750000,
+  "error": null
+ },
+ {
+  "time": "0:39:26",
+  "variant": "FT",
+  "players": [
+   "YOCKEY",
+   "BREWER",
+   "NEGREANU"
+  ],
+  "starting_stacks": [
+   13025000,
+   7425000,
+   6200000
+  ],
+  "antes": [
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   125000,
+   250000,
+   0
+  ],
+  "small_bet": 250000,
+  "big_bet": 500000,
+  "actions": [
+   "d dh p1 Jc7s",
+   "d dh p2 Qh6d",
+   "d dh p3 Ah2s",
+   "p3 cbr 500000",
+   "p1 f",
+   "p2 f"
+  ],
+  "pot": 875000,
+  "error": null
+ },
+ {
+  "time": "0:40:08",
+  "variant": "FT",
+  "players": [
+   "BREWER",
+   "NEGREANU",
+   "YOCKEY"
+  ],
+  "starting_stacks": [
+   7175000,
+   6575000,
+   12900000
+  ],
+  "antes": [
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   125000,
+   250000,
+   0
+  ],
+  "small_bet": 250000,
+  "big_bet": 500000,
+  "actions": [
+   "d dh p1 4h4c",
+   "d dh p2 QhQc",
+   "d dh p3 As2s",
+   "p3 cbr 500000",
+   "p1 cc",
+   "p2 cbr 750000",
+   "p3 cc",
+   "p1 cc",
+   "d db 5h6c5s",
+   "p1 cc",
+   "p2 cbr 250000",
+   "p3 cc",
+   "p1 cc",
+   "d db 6h",
+   "p1 cc",
+   "p2 cbr 500000",
+   "p3 cc",
+   "p1 f",
+   "d db 9h",
+   "p2 cbr 500000",
+   "p3 f"
+  ],
+  "pot": 4500000,
+  "error": null
+ },
+ {
+  "time": "0:43:14",
+  "variant": "FT",
+  "players": [
+   "NEGREANU",
+   "YOCKEY",
+   "BREWER"
+  ],
+  "starting_stacks": [
+   9075000,
+   11400000,
+   6175000
+  ],
+  "antes": [
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   125000,
+   250000,
+   0
+  ],
+  "small_bet": 250000,
+  "big_bet": 500000,
+  "actions": [
+   "d dh p1 Tc5h",
+   "d dh p2 8d7c",
+   "d dh p3 6c2s",
+   "p3 f",
+   "p1 f"
+  ],
+  "pot": 375000,
+  "error": null
+ },
+ {
+  "time": "0:44:00",
+  "variant": "FT",
+  "players": [
+   "YOCKEY",
+   "BREWER",
+   "NEGREANU"
+  ],
+  "starting_stacks": [
+   11525000,
+   6175000,
+   8950000
+  ],
+  "antes": [
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   125000,
+   250000,
+   0
+  ],
+  "small_bet": 250000,
+  "big_bet": 500000,
+  "actions": [
+   "d dh p1 QdJs",
+   "d dh p2 Kh3s",
+   "d dh p3 7c6d",
+   "p3 f",
+   "p1 cbr 500000",
+   "p2 cc",
+   "d db 7h6c6s",
+   "p1 cbr 250000",
+   "p2 cc",
+   "d db Jc",
+   "p1 cbr 500000",
+   "p2 f"
+  ],
+  "pot": 2000000,
+  "error": null
+ },
+ {
+  "time": "0:45:12",
+  "variant": "FT",
+  "players": [
+   "BREWER",
+   "NEGREANU",
+   "YOCKEY"
+  ],
+  "starting_stacks": [
+   5425000,
+   8950000,
+   12275000
+  ],
+  "antes": [
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   125000,
+   250000,
+   0
+  ],
+  "small_bet": 250000,
+  "big_bet": 500000,
+  "actions": [
+   "d dh p1 6h5h",
+   "d dh p2 Ad3h",
+   "d dh p3 7c2c",
+   "p3 f",
+   "p1 cbr 500000",
+   "p2 cc",
+   "d db JhQh8h",
+   "p1 cbr 250000",
+   "p2 cc",
+   "d db 3c",
+   "p1 cbr 500000",
+   "p2 cc",
+   "d db 4c",
+   "p1 cbr 500000",
+   "p2 cc"
+  ],
+  "pot": 3500000,
+  "error": null
+ },
+ {
+  "time": "0:47:16",
+  "variant": "FT",
+  "players": [
+   "NEGREANU",
+   "YOCKEY",
+   "BREWER"
+  ],
+  "starting_stacks": [
+   7200000,
+   12275000,
+   7175000
+  ],
+  "antes": [
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   125000,
+   250000,
+   0
+  ],
+  "small_bet": 250000,
+  "big_bet": 500000,
+  "actions": [
+   "d dh p1 Kh5s",
+   "d dh p2 Jh2h",
+   "d dh p3 Qs2s",
+   "p3 f",
+   "p1 cc",
+   "p2 cc",
+   "d db Td9d5h",
+   "p1 cbr 250000",
+   "p2 f"
+  ],
+  "pot": 750000,
+  "error": null
+ },
+ {
+  "time": "0:48:20",
+  "variant": "FT",
+  "players": [
+   "YOCKEY",
+   "BREWER",
+   "NEGREANU"
+  ],
+  "starting_stacks": [
+   12025000,
+   7175000,
+   7450000
+  ],
+  "antes": [
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   125000,
+   250000,
+   0
+  ],
+  "small_bet": 250000,
+  "big_bet": 500000,
+  "actions": [
+   "d dh p1 7s5c",
+   "d dh p2 Ah8d",
+   "d dh p3 9s9d",
+   "p3 cbr 500000",
+   "p1 f",
+   "p2 cc",
+   "d db Jh2d5h",
+   "p2 cc",
+   "p3 cbr 250000",
+   "p2 cc",
+   "d db Th",
+   "p2 cc",
+   "p3 cbr 500000",
+   "p2 cc",
+   "d db Ts",
+   "p2 cc",
+   "p3 cbr 500000",
+   "p2 cc"
+  ],
+  "pot": 3625000,
+  "error": null
+ },
+ {
+  "time": "0:51:58",
+  "variant": "N2L1D",
+  "players": [
+   "BREWER",
+   "NEGREANU",
+   "YOCKEY"
+  ],
+  "starting_stacks": [
+   5425000,
+   9325000,
+   11900000
+  ],
+  "antes": [
+   0,
+   225000,
+   0
+  ],
+  "blinds_or_straddles": [
+   75000,
+   150000,
+   0
+  ],
+  "min_bet": 150000,
+  "actions": [
+   "d dh p1 Qh9s7h6c4d",
+   "d dh p2 QcJh8s6s5c",
+   "d dh p3 Ah9c4h2s2d",
+   "p3 cbr 300000",
+   "p1 cc",
+   "p2 f",
+   "p1 sd Qh",
+   "p3 sd Ah2s",
+   "d dh p1 Kh",
+   "d dh p3 KsJd",
+   "p1 cbr 150000",
+   "p3 cc"
+  ],
+  "pot": 1275000,
+  "error": null
+ },
+ {
+  "time": "0:55:16",
   "variant": "N2L1D",
   "players": [
    "NEGREANU",
@@ -139,9 +1095,9 @@
   ],
   "min_bet": 150000,
   "actions": [
-   "d dh p1 KhJh9h7d??",
-   "d dh p2 KcQs7h5c??",
-   "d dh p3 KsTh??????",
+   "d dh p1 KhJh9h7d2d",
+   "d dh p2 KcQs7h5c3h",
+   "d dh p3 KsTh6d3s3c",
    "p3 f",
    "p1 cc",
    "p2 cbr 450000",
@@ -151,7 +1107,7 @@
   "error": null
  },
  {
-  "time": "0:55:48",
+  "time": "0:56:12",
   "variant": "N2L1D",
   "players": [
    "YOCKEY",
@@ -176,14 +1132,14 @@
   "min_bet": 150000,
   "actions": [
    "d dh p1 Ad8h7d6h3h",
-   "d dh p2 Qc9c7s5h??",
-   "d dh p3 KsJcTs3s??",
+   "d dh p2 Qc9c7s5h2s",
+   "d dh p3 KsJcTs3s3d",
    "p3 f",
    "p1 cbr 475000",
    "p2 cc",
    "p1 sd Ad",
    "p2 sd Qc",
-   "d dh p1 ??",
+   "d dh p1 2d",
    "d dh p2 Js",
    "p1 cbr 1250000",
    "p2 cc"
@@ -192,7 +1148,7 @@
   "error": null
  },
  {
-  "time": "0:58:24",
+  "time": "0:59:00",
   "variant": "N2L1D",
   "players": [
    "BREWER",
@@ -216,9 +1172,9 @@
   ],
   "min_bet": 150000,
   "actions": [
-   "d dh p1 KdTh8d2s??",
-   "d dh p2 QhJc9h7d??",
-   "d dh p3 Qd9d9c8s??",
+   "d dh p1 KdTh8d2s2h",
+   "d dh p2 QhJc9h7d3s",
+   "d dh p3 Qd9d9c8s6s",
    "p3 f",
    "p1 cc",
    "p2 cbr 500000",
@@ -228,7 +1184,7 @@
   "error": null
  },
  {
-  "time": "0:59:42",
+  "time": "1:00:06",
   "variant": "N2L1D",
   "players": [
    "NEGREANU",
@@ -252,8 +1208,8 @@
   ],
   "min_bet": 150000,
   "actions": [
-   "d dh p1 AdQdTh6s??",
-   "d dh p2 AcTc7c6c??",
+   "d dh p1 AdQdTh6s2s",
+   "d dh p2 AcTc7c6c5h",
    "p3 f",
    "p1 f"
   ],
@@ -285,9 +1241,8 @@
   ],
   "min_bet": 150000,
   "actions": [
-   "d dh p1 JcTc7c6s??",
-   "d dh p2 AsKcQc????",
-   "d dh p3 QhTh9h3s??",
+   "d dh p1 JcTc7c6s4s",
+   "d dh p3 QhTh9h3s2s",
    "p3 cbr 400000",
    "p1 cbr 1500000",
    "p2 f",
@@ -330,7 +1285,7 @@
   "error": null
  },
  {
-  "time": "1:03:00",
+  "time": "1:03:34",
   "variant": "F7S/8",
   "players": [
    "YOCKEY",
@@ -388,7 +1343,7 @@
   "bring_in": 75000,
   "actions": [
    "d dh p1 5c4s3d",
-   "d dh p2 ????4c",
+   "d dh p2 Kc7s4c",
    "d dh p3 Kd2s2h",
    "p3 pb",
    "p1 cbr 250000",
@@ -578,27 +1533,27 @@
   "actions": [
    "d dh p1 KdTc9s6s3c",
    "d dh p2 Kh8d8c5s4c",
-   "d dh p3 QsQhQd9h??",
+   "d dh p3 QsQhQd9h3d",
    "p3 f",
    "p1 cbr 500000",
    "p2 cc",
    "p1 sd KdTc9s",
    "p2 sd Kh8c",
-   "d dh p1 Td7c??",
-   "d dh p2 8h??",
+   "d dh p1 Td7c2s",
+   "d dh p2 8h2c",
    "p1 cc",
    "p2 cbr 250000",
    "p1 cbr 500000",
    "p2 cc",
    "p1 sd Td",
-   "p2 sd ??",
+   "p2 sd 8h",
    "d dh p1 6h",
    "d dh p2 ??",
    "p1 cc",
    "p2 cc",
    "p1 sd 6h",
-   "p2 sd 8h",
-   "d dh p1 ??",
+   "p2 sd ??",
+   "d dh p1 2d",
    "d dh p2 4h",
    "p1 cc",
    "p2 cc"
@@ -632,8 +1587,8 @@
   "small_bet": 250000,
   "big_bet": 500000,
   "actions": [
-   "d dh p1 JhTsTd9d??",
-   "d dh p2 Kc9s8s8h??",
+   "d dh p1 JhTsTd9d3d",
+   "d dh p2 Kc9s8s8h4h",
    "p3 cbr 500000",
    "p1 f",
    "p2 f"
@@ -667,9 +1622,9 @@
   "small_bet": 250000,
   "big_bet": 500000,
   "actions": [
-   "d dh p1 AcQs8s5d??",
-   "d dh p2 AdKsKd9d??",
-   "d dh p3 ThTd7s6c??",
+   "d dh p1 AcQs8s5d4d",
+   "d dh p2 AdKsKd9d5h",
+   "d dh p3 ThTd7s6c5c",
    "p3 f",
    "p1 cbr 500000",
    "p2 f"
@@ -703,14 +1658,14 @@
   "small_bet": 250000,
   "big_bet": 500000,
   "actions": [
-   "d dh p1 AcKd??????",
-   "d dh p2 AsTh8h5h??",
-   "d dh p3 Ks5d4c2h??",
+   "d dh p1 AcKdQsQd4d",
+   "d dh p2 AsTh8h5h3c",
+   "d dh p3 Ks5d4c2h2d",
    "p3 cbr 500000",
    "p1 f",
    "p2 cc",
    "p2 sd AsTh",
-   "p3 sd Ks??",
+   "p3 sd Ks2d",
    "d dh p2 7c6d",
    "d dh p3 Ts9c",
    "p2 cbr 250000",
@@ -756,9 +1711,9 @@
   "small_bet": 250000,
   "big_bet": 500000,
   "actions": [
-   "d dh p1 AsKdJs8s8h",
-   "d dh p2 Ah9h9d8d??",
-   "d dh p3 AdTs8c4d??",
+   "d dh p1 AsKsJs8s8h",
+   "d dh p2 Ah9h9d8d5c",
+   "d dh p3 AdTs8c4d2d",
    "p3 cbr 500000",
    "p1 f",
    "p2 f"
@@ -792,9 +1747,9 @@
   "small_bet": 250000,
   "big_bet": 500000,
   "actions": [
-   "d dh p1 KsQs8d????",
-   "d dh p2 KhJhTc9d??",
-   "d dh p3 QcTh8h7d??",
+   "d dh p1 KsQs8d7h6c",
+   "d dh p2 KhJhTc9d3h",
+   "d dh p3 QcTh8h7d3s",
    "p3 cbr 500000",
    "p1 f",
    "p2 f"
@@ -828,16 +1783,16 @@
   "small_bet": 250000,
   "big_bet": 500000,
   "actions": [
-   "d dh p1 9d8d6d5s??",
-   "d dh p2 Kc9c4d3s??",
-   "d dh p3 AsQc9s????",
+   "d dh p1 9d8d6d5s2s",
+   "d dh p2 Kc9c4d3s3d",
+   "d dh p3 AsQc9s3c2h",
    "p3 f",
    "p1 cbr 500000",
    "p2 cc",
    "p1 sd 9d",
-   "p2 sd Kc9c??",
+   "p2 sd Kc9c3d",
    "d dh p1 4h",
-   "d dh p2 5h3h??",
+   "d dh p2 5h3h2d",
    "p1 cbr 250000",
    "p2 cbr 500000",
    "p1 cbr 750000",
@@ -1143,7 +2098,7 @@
   "error": null
  },
  {
-  "time": "1:43:10",
+  "time": "1:43:12",
   "variant": "F7S",
   "players": [
    "YOCKEY",
@@ -1176,7 +2131,7 @@
   "error": null
  },
  {
-  "time": "1:44:04",
+  "time": "1:43:36",
   "variant": "F7S",
   "players": [
    "YOCKEY",
@@ -1208,7 +2163,7 @@
   "error": null
  },
  {
-  "time": "1:44:36",
+  "time": "1:44:12",
   "variant": "F7S",
   "players": [
    "YOCKEY",
@@ -1259,7 +2214,7 @@
   "error": null
  },
  {
-  "time": "1:47:22",
+  "time": "1:46:48",
   "variant": "F7S",
   "players": [
    "YOCKEY",
@@ -1341,7 +2296,7 @@
   "error": null
  },
  {
-  "time": "1:49:54",
+  "time": "1:49:30",
   "variant": "F7S",
   "players": [
    "YOCKEY",
@@ -1363,6 +2318,7 @@
   "bring_in": 75000,
   "actions": [
    "d dh p1 4s3h5c",
+   "d dh p2 Jh9c5s",
    "d dh p3 9s5dTh",
    "p1 pb",
    "p2 f",
@@ -1377,7 +2333,7 @@
   "error": null
  },
  {
-  "time": "1:50:56",
+  "time": "1:50:30",
   "variant": "F7S",
   "players": [
    "YOCKEY",
@@ -1399,6 +2355,7 @@
   "bring_in": 75000,
   "actions": [
    "d dh p1 Ks8s7c",
+   "d dh p2 4d2dAs",
    "d dh p3 Qc9s3c",
    "p3 pb",
    "p1 f",
@@ -1409,7 +2366,7 @@
   "error": null
  },
  {
-  "time": "1:52:16",
+  "time": "1:52:12",
   "variant": "FO/8",
   "players": [
    "BREWER",
@@ -1452,7 +2409,7 @@
   "error": null
  },
  {
-  "time": "1:53:36",
+  "time": "1:53:12",
   "variant": "FO/8",
   "players": [
    "NEGREANU",
@@ -1488,7 +2445,7 @@
   "error": null
  },
  {
-  "time": "1:54:18",
+  "time": "1:54:00",
   "variant": "FO/8",
   "players": [
    "YOCKEY",
@@ -1514,6 +2471,7 @@
   "big_bet": 500000,
   "actions": [
    "d dh p1 AsKs6d2c",
+   "d dh p2 Qc9s8h7s",
    "d dh p3 Ah9d6h4c",
    "p3 cbr 500000",
    "p1 cbr 750000",
@@ -1530,7 +2488,7 @@
   "error": null
  },
  {
-  "time": "1:56:22",
+  "time": "1:56:00",
   "variant": "FO/8",
   "players": [
    "BREWER",
@@ -1579,7 +2537,7 @@
   "error": "ValueError('the pot is 3500000, but 4000000 is shown')"
  },
  {
-  "time": "1:57:40",
+  "time": "1:57:18",
   "variant": "FO/8",
   "players": [
    "NEGREANU",
@@ -1619,7 +2577,7 @@
   "error": null
  },
  {
-  "time": "1:58:52",
+  "time": "1:58:18",
   "variant": "FO/8",
   "players": [
    "YOCKEY",
@@ -1670,7 +2628,7 @@
   "error": null
  },
  {
-  "time": "2:03:20",
+  "time": "2:03:18",
   "variant": "FR",
   "players": [
    "YOCKEY",
@@ -1679,7 +2637,7 @@
   ],
   "starting_stacks": [
    11575000,
-   5325000,
+   5275000,
    9800000
   ],
   "antes": [
@@ -1728,6 +2686,7 @@
   "big_bet": 600000,
   "bring_in": 100000,
   "actions": [
+   "d dh p1 Qh2c2h",
    "d dh p2 8h6h4h",
    "d dh p3 Qc8s7d",
    "p3 pb",
@@ -1739,7 +2698,7 @@
   "error": null
  },
  {
-  "time": "2:04:50",
+  "time": "2:04:24",
   "variant": "FR",
   "players": [
    "YOCKEY",
@@ -1767,8 +2726,8 @@
    "p3 cbr 300000",
    "p1 cc",
    "p2 f",
-   "d dh p1 Ks",
    "d dh p3 Th",
+   "d dh p1 Ks",
    "p3 cbr 300000",
    "p1 f"
   ],
@@ -1776,7 +2735,7 @@
   "error": null
  },
  {
-  "time": "2:05:42",
+  "time": "2:05:18",
   "variant": "FR",
   "players": [
    "YOCKEY",
@@ -1809,7 +2768,7 @@
   "error": null
  },
  {
-  "time": "2:06:20",
+  "time": "2:05:54",
   "variant": "FR",
   "players": [
    "YOCKEY",
@@ -1846,7 +2805,7 @@
   "error": null
  },
  {
-  "time": "2:07:14",
+  "time": "2:06:54",
   "variant": "FR",
   "players": [
    "YOCKEY",
@@ -1879,7 +2838,7 @@
   "error": null
  },
  {
-  "time": "2:07:54",
+  "time": "2:07:24",
   "variant": "FR",
   "players": [
    "YOCKEY",
@@ -1916,7 +2875,7 @@
   "error": null
  },
  {
-  "time": "2:08:56",
+  "time": "2:08:24",
   "variant": "PO",
   "players": [
    "BREWER",
@@ -1942,6 +2901,7 @@
   "actions": [
    "d dh p1 JsTh8h3s",
    "d dh p2 KcTc8c7s",
+   "d dh p3 KdJc3c2h",
    "p3 f",
    "p1 cbr 450000",
    "p2 cc",
@@ -1953,7 +2913,7 @@
   "error": null
  },
  {
-  "time": "2:10:08",
+  "time": "2:09:36",
   "variant": "PO",
   "players": [
    "NEGREANU",
@@ -1993,7 +2953,7 @@
   "error": null
  },
  {
-  "time": "2:11:22",
+  "time": "2:10:54",
   "variant": "PO",
   "players": [
    "YOCKEY",
@@ -2029,7 +2989,7 @@
   "error": null
  },
  {
-  "time": "2:12:14",
+  "time": "2:11:48",
   "variant": "PO",
   "players": [
    "BREWER",
@@ -2074,7 +3034,7 @@
   "error": null
  },
  {
-  "time": "2:14:30",
+  "time": "2:14:06",
   "variant": "PO",
   "players": [
    "NEGREANU",
@@ -2100,6 +3060,7 @@
   "actions": [
    "d dh p1 Ac8s3h2h",
    "d dh p2 Kc9c7c5c",
+   "d dh p3 Jc9h7d4h",
    "p3 f",
    "p1 cc",
    "p2 cc",
@@ -2119,7 +3080,7 @@
   "error": null
  },
  {
-  "time": "2:17:08",
+  "time": "2:16:30",
   "variant": "PO",
   "players": [
    "YOCKEY",
@@ -2158,7 +3119,7 @@
   "error": null
  },
  {
-  "time": "2:20:06",
+  "time": "2:19:42",
   "variant": "PO",
   "players": [
    "BREWER",
@@ -2194,7 +3155,51 @@
   "error": null
  },
  {
-  "time": "2:22:46",
+  "time": "2:20:42",
+  "variant": "FT",
+  "players": [
+   "NEGREANU",
+   "YOCKEY",
+   "BREWER"
+  ],
+  "starting_stacks": [
+   9500000,
+   10225000,
+   6975000
+  ],
+  "antes": [
+   0,
+   0,
+   0
+  ],
+  "blinds_or_straddles": [
+   150000,
+   300000,
+   0
+  ],
+  "small_bet": 300000,
+  "big_bet": 600000,
+  "actions": [
+   "d dh p1 AcJc",
+   "d dh p3 8s7s",
+   "p3 cbr 600000",
+   "p1 cbr 900000",
+   "p2 f",
+   "p3 cc",
+   "d db Qd6s9s",
+   "p1 cbr 300000",
+   "p3 cbr 600000",
+   "p1 cc",
+   "d db 9d",
+   "p1 cc",
+   "p3 cbr 600000",
+   "p1 f"
+  ],
+  "pot": 3900000,
+  "error": null
+ },
+ {
+  "time": "2:22:30",
   "variant": "FT",
   "players": [
    "YOCKEY",
@@ -2230,7 +3235,7 @@
   "error": null
  },
  {
-  "time": "2:23:24",
+  "time": "2:23:06",
   "variant": "FT",
   "players": [
    "BREWER",
@@ -2276,7 +3281,7 @@
   "error": null
  },
  {
-  "time": "2:24:50",
+  "time": "2:24:36",
   "variant": "FT",
   "players": [
    "NEGREANU",
@@ -2325,7 +3330,7 @@
   "error": null
  },
  {
-  "time": "2:26:42",
+  "time": "2:26:12",
   "variant": "FT",
   "players": [
    "YOCKEY",
@@ -2407,7 +3412,7 @@
   "error": null
  },
  {
-  "time": "2:29:24",
+  "time": "2:29:00",
   "variant": "FT",
   "players": [
    "NEGREANU",
@@ -2490,7 +3495,7 @@
   "error": null
  },
  {
-  "time": "2:32:12",
+  "time": "2:32:06",
   "variant": "N2L1D",
   "players": [
    "BREWER",
@@ -2514,14 +3519,14 @@
   ],
   "min_bet": 150000,
   "actions": [
-   "d dh p2 KhQdTs8h??",
+   "d dh p2 KhQdTs8h8c",
+   "d dh p3 AdAc7h6s6d",
    "p3 f",
    "p1 cc",
    "p2 cc",
    "p1 sd ??",
-   "p2 sd KhQd??",
-   "d dh p1 ??",
-   "d dh p2 Qh9s??",
+   "p2 sd KhQd8c",
+   "d dh p2 Qh9s5s",
    "p1 cc",
    "p2 cc"
   ],
@@ -2529,7 +3534,7 @@
   "error": null
  },
  {
-  "time": "2:34:12",
+  "time": "2:34:06",
   "variant": "N2L1D",
   "players": [
    "NEGREANU",
@@ -2553,14 +3558,13 @@
   ],
   "min_bet": 150000,
   "actions": [
-   "d dh p2 AdAcTh6h??",
+   "d dh p2 AdAcTh6h5d",
    "p3 cbr 300000",
    "p1 f",
    "p2 cc",
    "p2 sd AdAc",
-   "p3 sd ????",
    "d dh p2 9c8h",
-   "d dh p3 ????",
+   "p3 sd ????",
    "p2 cc",
    "p3 cbr 925000",
    "p2 cc"
@@ -2569,7 +3573,7 @@
   "error": null
  },
  {
-  "time": "2:37:20",
+  "time": "2:36:48",
   "variant": "N2L1D",
   "players": [
    "BREWER",
@@ -2593,15 +3597,16 @@
   ],
   "min_bet": 150000,
   "actions": [
-   "d dh p1 QdJd9s5h??",
+   "d dh p1 QdJd9s5h4s",
    "d dh p2 TsTh9d8d4d",
+   "d dh p3 AdJh7s7c2h",
    "p3 f",
    "p1 cbr 500000",
    "p2 cc",
    "p1 sd Qd",
-   "p2 sd Th",
    "d dh p1 5s",
-   "d dh p2 ??",
+   "p2 sd Th",
+   "d dh p2 3c",
    "p1 cc",
    "p2 cbr 750000",
    "p1 f"
@@ -2610,7 +3615,7 @@
   "error": null
  },
  {
-  "time": "2:39:32",
+  "time": "2:38:48",
   "variant": "N2L1D",
   "players": [
    "NEGREANU",
@@ -2634,8 +3639,9 @@
   ],
   "min_bet": 150000,
   "actions": [
-   "d dh p1 KhJh8h6h??",
-   "d dh p2 KdTc9d4s??",
+   "d dh p1 KhJh8h6h2h",
+   "d dh p2 KdTc9d4s4h",
+   "d dh p3 AcQcJs6d4d",
    "p3 f",
    "p1 cbr 450000",
    "p2 f"
@@ -2668,8 +3674,8 @@
   ],
   "min_bet": 150000,
   "actions": [
-   "d dh p2 KdKcTd6d??",
-   "d dh p3 AsJd9s6c??",
+   "d dh p2 KdKcTd6d5d",
+   "d dh p3 AsJd9s6c3h",
    "p3 cbr 450000",
    "p1 f",
    "p2 f"
@@ -2702,14 +3708,15 @@
   ],
   "min_bet": 150000,
   "actions": [
-   "d dh p2 Qs5h4c2s??",
-   "d dh p3 JhTc8d5c??",
+   "d dh p1 QdJc7s6h6c",
+   "d dh p2 Qs5h4c2s2d",
+   "d dh p3 JhTc8d5c4h",
    "p3 cbr 350000",
    "p1 f",
    "p2 cc",
    "p2 sd Qs2s",
-   "p3 sd",
    "d dh p2 Ad9h",
+   "p3 sd",
    "p2 cc",
    "p3 cc"
   ],
@@ -2718,7 +3725,7 @@
  },
  {
   "time": "2:44:12",
-  "variant": "F7S/8",
+  "variant": "F7S",
   "players": [
    "YOCKEY",
    "BREWER",
@@ -2751,7 +3758,7 @@
  },
  {
   "time": "2:44:36",
-  "variant": "F7S/8",
+  "variant": "F7S",
   "players": [
    "YOCKEY",
    "BREWER",
@@ -2793,7 +3800,7 @@
  },
  {
   "time": "2:46:18",
-  "variant": "F7S/8",
+  "variant": "F7S",
   "players": [
    "YOCKEY",
    "BREWER",
@@ -2833,7 +3840,7 @@
  },
  {
   "time": "2:47:42",
-  "variant": "F7S/8",
+  "variant": "F7S",
   "players": [
    "YOCKEY",
    "BREWER",
@@ -2853,7 +3860,9 @@
   "big_bet": 600000,
   "bring_in": 100000,
   "actions": [
+   "d dh p1 KdJh5s",
    "d dh p2 8s7c5d",
+   "d dh p3 Ks8dQc",
    "p2 pb",
    "p3 f",
    "p1 f"
@@ -2863,7 +3872,7 @@
  },
  {
   "time": "2:48:30",
-  "variant": "F7S/8",
+  "variant": "F7S",
   "players": [
    "YOCKEY",
    "BREWER",
@@ -2989,7 +3998,7 @@
   "error": null
  },
  {
-  "time": "2:53:54",
+  "time": "2:53:36",
   "variant": "F2L3D",
   "players": [
    "NEGREANU",
@@ -3014,15 +4023,16 @@
   "small_bet": 300000,
   "big_bet": 600000,
   "actions": [
-   "d dh p2 KsKhTd5d??",
-   "d dh p3 KdKc9h3c2s",
+   "d dh p1 QdTsTh7d4c",
+   "d dh p2 KsKhTd5d2c",
+   "d dh p3 KdKc9h3c2d",
    "p3 cbr 600000",
    "p1 f",
    "p2 cc",
    "p2 sd KsKhTd",
    "p3 sd KdKc9h",
    "d dh p2 QsJdJc",
-   "d dh p3 8d6h??",
+   "d dh p3 8d6h2s",
    "p2 cc",
    "p3 cbr 300000",
    "p2 f"
@@ -3056,8 +4066,8 @@
   "small_bet": 300000,
   "big_bet": 600000,
   "actions": [
-   "d dh p1 AsKhTd6h??",
-   "d dh p3 9c8h8c6c??",
+   "d dh p1 AsKhTd6h3h",
+   "d dh p3 9c8h8c6c3d",
    "p3 cbr 600000",
    "p1 f",
    "p2 f"
@@ -3092,19 +4102,19 @@
   "big_bet": 600000,
   "actions": [
    "d dh p1 KdJh6s5c3d",
-   "d dh p2 Qh7s6h6d??",
-   "d dh p3 KcJsJc9s??",
+   "d dh p2 Qh7s6h6d5s",
+   "d dh p3 KcJsJc9s7c",
    "p3 f",
    "p1 cbr 600000",
    "p2 cc",
    "p1 sd KdJh",
    "p2 sd Qh6h",
-   "d dh p1 2d??",
-   "d dh p2 Ts5s",
+   "d dh p1 2d2c",
+   "d dh p2 Ts5d",
    "p1 cbr 300000",
    "p2 cc",
-   "p1 sd 2d",
-   "p2 sd Ts5s",
+   "p1 sd 2c",
+   "p2 sd Ts5d",
    "d dh p1 4s",
    "d dh p2 AhKh",
    "p1 cbr 600000",
@@ -3139,8 +4149,9 @@
   "small_bet": 300000,
   "big_bet": 600000,
   "actions": [
-   "d dh p2 Ad7s7h6d??",
-   "d dh p3 QdJs9d4s??",
+   "d dh p1 KsKd8c5d5c",
+   "d dh p2 Ad7s7h6d2s",
+   "d dh p3 QdJs9d4s2c",
    "p3 cbr 600000",
    "p1 f",
    "p2 cc",
@@ -3186,7 +4197,8 @@
   "small_bet": 300000,
   "big_bet": 600000,
   "actions": [
-   "d dh p1 AdKhQs9s??",
+   "d dh p1 AdKhQs9s5c",
+   "d dh p3 AsJc9d8c6c",
    "p3 f",
    "p1 f"
   ],
@@ -3219,8 +4231,9 @@
   "small_bet": 300000,
   "big_bet": 600000,
   "actions": [
-   "d dh p1 QhTs7h4h??",
-   "d dh p3 Ks5s5d5c??",
+   "d dh p1 QhTs7h4h3h",
+   "d dh p2 AhKh9s9c2s",
+   "d dh p3 Ks5s5d5c3s",
    "p3 cbr 600000",
    "p1 f",
    "p2 f"
@@ -3254,8 +4267,8 @@
   "small_bet": 300000,
   "big_bet": 600000,
   "actions": [
-   "d dh p1 8c7s6s6d??",
-   "d dh p2 JsJd4s4d??",
+   "d dh p1 8c7s6s6d3h",
+   "d dh p2 JsJd4s4d3s",
    "p3 f",
    "p1 cbr 600000",
    "p2 cc",
@@ -3275,7 +4288,7 @@
   "error": null
  },
  {
-  "time": "3:04:54",
+  "time": "3:04:18",
   "variant": "NT",
   "players": [
    "YOCKEY",
@@ -3819,12 +4832,13 @@
   "bring_in": 100000,
   "actions": [
    "d dh p1 AdQd7s",
+   "d dh p2 Ks6dKd",
    "p2 pb",
    "p1 cbr 300000",
    "p2 f"
   ],
   "pot": 600000,
-  "error": "ValueError('Unable to repair the hand history')"
+  "error": null
  },
  {
   "time": "3:33:48",
@@ -3883,7 +4897,7 @@
   "error": null
  },
  {
-  "time": "3:34:50",
+  "time": "3:34:48",
   "variant": "FR",
   "players": [
    "YOCKEY",
@@ -3988,7 +5002,7 @@
   "error": null
  },
  {
-  "time": "3:40:42",
+  "time": "3:40:18",
   "variant": "PO",
   "players": [
    "NEGREANU",
@@ -4061,37 +5075,7 @@
   "error": null
  },
  {
-  "time": "3:45:04",
-  "variant": "FT",
-  "players": [
-   "NEGREANU",
-   "YOCKEY"
-  ],
-  "starting_stacks": [
-   11100000,
-   15600000
-  ],
-  "antes": [
-   0,
-   0
-  ],
-  "blinds_or_straddles": [
-   150000,
-   300000
-  ],
-  "small_bet": 300000,
-  "big_bet": 600000,
-  "actions": [
-   "d dh p1 9d4h",
-   "d dh p2 6s5h",
-   "p2 cbr 600000",
-   "p1 f"
-  ],
-  "pot": 900000,
-  "error": null
- },
- {
-  "time": "3:45:28",
+  "time": "3:45:12",
   "variant": "FT",
   "players": [
    "YOCKEY",
@@ -4134,7 +5118,7 @@
   "error": null
  },
  {
-  "time": "3:49:28",
+  "time": "3:48:24",
   "variant": "FT",
   "players": [
    "NEGREANU",
@@ -4168,7 +5152,7 @@
   "error": null
  },
  {
-  "time": "3:50:10",
+  "time": "3:49:54",
   "variant": "FT",
   "players": [
    "YOCKEY",
@@ -4207,7 +5191,7 @@
   "error": null
  },
  {
-  "time": "3:52:00",
+  "time": "3:51:24",
   "variant": "N2L1D",
   "players": [
    "NEGREANU",
@@ -4227,6 +5211,8 @@
   ],
   "min_bet": 200000,
   "actions": [
+   "d dh p1 KcTh7d7c6h",
+   "d dh p2 AhKsJh8d3h",
    "p2 cbr 400000",
    "p1 f"
   ],
@@ -4234,7 +5220,7 @@
   "error": null
  },
  {
-  "time": "3:52:46",
+  "time": "3:52:24",
   "variant": "N2L1D",
   "players": [
    "YOCKEY",
@@ -4254,6 +5240,8 @@
   ],
   "min_bet": 200000,
   "actions": [
+   "d dh p1 QsQcJc7d7c",
+   "d dh p2 AhAc9c4d2c",
    "p2 cbr 600000",
    "p1 f"
   ],
@@ -4261,7 +5249,7 @@
   "error": null
  },
  {
-  "time": "3:53:30",
+  "time": "3:53:06",
   "variant": "N2L1D",
   "players": [
    "NEGREANU",
@@ -4281,8 +5269,8 @@
   ],
   "min_bet": 200000,
   "actions": [
-   "d dh p1 KhKc7s3d??",
-   "d dh p2 Jc6c5h4d??",
+   "d dh p1 KhKc7s3d2h",
+   "d dh p2 Jc6c5h4d2c",
    "p2 cbr 400000",
    "p1 cc",
    "p1 sd KhKc",
@@ -4297,7 +5285,7 @@
   "error": null
  },
  {
-  "time": "3:55:58",
+  "time": "3:55:30",
   "variant": "N2L1D",
   "players": [
    "YOCKEY",
@@ -4317,7 +5305,7 @@
   ],
   "min_bet": 200000,
   "actions": [
-   "d dh p1 AcQhTc5h??",
+   "d dh p1 AcQhTc5h3c",
    "p2 cbr 600000",
    "p1 f"
   ],
@@ -4325,7 +5313,7 @@
   "error": null
  },
  {
-  "time": "3:56:50",
+  "time": "3:56:24",
   "variant": "F7S/8",
   "players": [
    "YOCKEY",
@@ -4353,7 +5341,7 @@
   "error": null
  },
  {
-  "time": "3:57:28",
+  "time": "3:57:06",
   "variant": "F7S/8",
   "players": [
    "YOCKEY",
@@ -4381,7 +5369,7 @@
   "error": null
  },
  {
-  "time": "3:58:14",
+  "time": "3:57:54",
   "variant": "F7S/8",
   "players": [
    "YOCKEY",
@@ -4425,7 +5413,7 @@
   "error": null
  },
  {
-  "time": "4:00:42",
+  "time": "4:00:36",
   "variant": "F7S/8",
   "players": [
    "YOCKEY",
@@ -4462,7 +5450,7 @@
   "error": null
  },
  {
-  "time": "4:02:12",
+  "time": "4:01:48",
   "variant": "F2L3D",
   "players": [
    "NEGREANU",
@@ -4483,14 +5471,15 @@
   "small_bet": 400000,
   "big_bet": 800000,
   "actions": [
-   "d dh p2 KsKhQhQdJd",
+   "d dh p1 Ah8c6d5d4h",
+   "d dh p2 KsKhQhQdJc",
    "p2 f"
   ],
   "pot": 600000,
   "error": null
  },
  {
-  "time": "4:02:46",
+  "time": "4:02:24",
   "variant": "F2L3D",
   "players": [
    "YOCKEY",
@@ -4511,12 +5500,12 @@
   "small_bet": 400000,
   "big_bet": 800000,
   "actions": [
-   "d dh p1 8c4h4d2s??",
-   "d dh p2 Kh7d7c5s??",
+   "d dh p1 8c4h4d2s2c",
+   "d dh p2 Kh7d7c5s3s",
    "p2 cbr 800000",
    "p1 cbr 1200000",
    "p2 cc",
-   "p1 sd 4d??",
+   "p1 sd 4d2c",
    "p2 sd Kh7c",
    "d dh p1 As6s",
    "d dh p2 Qc9h",
@@ -4533,7 +5522,7 @@
   "error": null
  },
  {
-  "time": "4:04:30",
+  "time": "4:04:00",
   "variant": "F2L3D",
   "players": [
    "NEGREANU",
@@ -4554,8 +5543,8 @@
   "small_bet": 400000,
   "big_bet": 800000,
   "actions": [
-   "d dh p1 Td6d5h4h??",
-   "d dh p2 Ah5s4d3c??",
+   "d dh p1 Td6d5h4h3s",
+   "d dh p2 Ah5s4d3c2d",
    "p2 cbr 800000",
    "p1 cbr 1200000",
    "p2 cbr 1600000",
@@ -4577,7 +5566,7 @@
   "error": null
  },
  {
-  "time": "4:06:18",
+  "time": "4:05:54",
   "variant": "F2L3D",
   "players": [
    "YOCKEY",
@@ -4598,7 +5587,7 @@
   "small_bet": 400000,
   "big_bet": 800000,
   "actions": [
-   "d dh p1 Kc8s8c6d??",
+   "d dh p1 Kc8s8c6d2d",
    "d dh p2 AsQh7h4c3s",
    "p2 cbr 800000",
    "p1 cbr 1200000",
@@ -4613,11 +5602,11 @@
    "p1 sd Qs",
    "p2 sd 4s",
    "d dh p1 2h",
-   "d dh p2 ??",
+   "d dh p2 2c",
    "p1 cc",
    "p2 cbr 800000",
    "p1 cc",
-   "p1 sd ??",
+   "p1 sd 2h",
    "p2 sd",
    "d dh p1 6s",
    "p1 cc",
@@ -4667,7 +5656,7 @@
   "error": null
  },
  {
-  "time": "4:13:18",
+  "time": "4:12:48",
   "variant": "NT",
   "players": [
    "YOCKEY",
@@ -4705,7 +5694,7 @@
   "error": null
  },
  {
-  "time": "4:16:32",
+  "time": "4:16:06",
   "variant": "NT",
   "players": [
    "NEGREANU",
@@ -4735,7 +5724,7 @@
   "error": null
  },
  {
-  "time": "4:17:34",
+  "time": "4:17:12",
   "variant": "NT",
   "players": [
    "YOCKEY",
@@ -4766,7 +5755,7 @@
   "error": null
  },
  {
-  "time": "4:18:58",
+  "time": "4:18:24",
   "variant": "F7S",
   "players": [
    "YOCKEY",
@@ -4805,7 +5794,7 @@
   "error": null
  },
  {
-  "time": "4:20:34",
+  "time": "4:20:06",
   "variant": "F7S",
   "players": [
    "YOCKEY",
@@ -4849,7 +5838,7 @@
   "error": null
  },
  {
-  "time": "4:23:20",
+  "time": "4:22:54",
   "variant": "F7S",
   "players": [
    "YOCKEY",
@@ -4877,7 +5866,35 @@
   "error": null
  },
  {
-  "time": "4:24:52",
+  "time": "4:23:36",
+  "variant": "F7S",
+  "players": [
+   "YOCKEY",
+   "NEGREANU"
+  ],
+  "starting_stacks": [
+   10050000,
+   16650000
+  ],
+  "antes": [
+   100000,
+   100000
+  ],
+  "small_bet": 400000,
+  "big_bet": 800000,
+  "bring_in": 100000,
+  "actions": [
+   "d dh p1 Js2s9d",
+   "d dh p2 Th5d2d",
+   "p2 pb",
+   "p1 cbr 400000",
+   "p2 f"
+  ],
+  "pot": 700000,
+  "error": null
+ },
+ {
+  "time": "4:24:42",
   "variant": "FO/8",
   "players": [
    "NEGREANU",
@@ -4906,7 +5923,7 @@
   "error": null
  },
  {
-  "time": "4:25:36",
+  "time": "4:25:12",
   "variant": "FO/8",
   "players": [
    "YOCKEY",
@@ -4940,7 +5957,7 @@
   "error": null
  },
  {
-  "time": "4:26:38",
+  "time": "4:26:12",
   "variant": "FO/8",
   "players": [
    "NEGREANU",
@@ -4979,7 +5996,7 @@
   "error": null
  },
  {
-  "time": "4:28:40",
+  "time": "4:28:12",
   "variant": "FO/8",
   "players": [
    "YOCKEY",
@@ -5008,7 +6025,7 @@
   "error": null
  },
  {
-  "time": "4:29:38",
+  "time": "4:28:54",
   "variant": "FR",
   "players": [
    "YOCKEY",
@@ -5037,7 +6054,7 @@
   "error": null
  },
  {
-  "time": "4:30:34",
+  "time": "4:29:54",
   "variant": "FR",
   "players": [
    "YOCKEY",
@@ -5070,7 +6087,7 @@
   "error": null
  },
  {
-  "time": "4:31:02",
+  "time": "4:30:42",
   "variant": "FR",
   "players": [
    "YOCKEY",
@@ -5102,7 +6119,7 @@
   "error": null
  },
  {
-  "time": "4:31:46",
+  "time": "4:31:24",
   "variant": "FR",
   "players": [
    "YOCKEY",
@@ -5336,48 +6353,6 @@
   "error": null
  },
  {
-  "time": "4:45:00",
-  "variant": "FT",
-  "players": [
-   "YOCKEY",
-   "NEGREANU"
-  ],
-  "starting_stacks": [
-   14550000,
-   12150000
-  ],
-  "antes": [
-   0,
-   0
-  ],
-  "blinds_or_straddles": [
-   200000,
-   400000
-  ],
-  "small_bet": 400000,
-  "big_bet": 800000,
-  "actions": [
-   "d dh p1 Ac8h",
-   "d dh p2 7d6d",
-   "p2 cbr 800000",
-   "p1 cc",
-   "d db Kd9d2h",
-   "p1 cc",
-   "p2 cbr 400000",
-   "p1 cc",
-   "d db As",
-   "p1 cc",
-   "p2 cbr 800000",
-   "p1 cbr 1600000",
-   "p2 cc",
-   "d db 4h",
-   "p1 cbr 800000",
-   "p2 f"
-  ],
-  "pot": 6400000,
-  "error": null
- },
- {
   "time": "4:47:54",
   "variant": "FT",
   "players": [
@@ -5437,12 +6412,12 @@
   ],
   "min_bet": 200000,
   "actions": [
-   "d dh p1 AsAd5d4s??",
-   "d dh p2 Jh7d5s2d??",
+   "d dh p1 AsAd5d4s2h",
+   "d dh p2 Jh7d5s2d2c",
    "p2 cbr 400000",
    "p1 cc",
    "p1 sd AsAd",
-   "p2 sd Jh2d",
+   "p2 sd Jh2c",
    "d dh p1 Qd7h",
    "d dh p2 Kh4h",
    "p1 cc",
@@ -5472,13 +6447,12 @@
   ],
   "min_bet": 200000,
   "actions": [
-   "d dh p1 5h4h3s????",
-   "d dh p2 8c7h7c6h??",
+   "d dh p2 8c7h7c6h3d",
    "p2 cbr 600000",
    "p1 cc",
    "p1 sd ????",
    "p2 sd 7h",
-   "d dh p1 3h??",
+   "d dh p1 ????",
    "d dh p2 Qs",
    "p1 cc",
    "p2 cc"
@@ -5507,8 +6481,8 @@
   ],
   "min_bet": 200000,
   "actions": [
-   "d dh p1 Ks9h8h7h??",
-   "d dh p2 QdTh9c6s??",
+   "d dh p1 Ks9h8h7h2s",
+   "d dh p2 QdTh9c6s6c",
    "p2 cbr 400000",
    "p1 cbr 1400000",
    "p2 f"
@@ -5538,12 +6512,12 @@
   "min_bet": 200000,
   "actions": [
    "d dh p1 AcKh9s7s4h",
-   "d dh p2 Qs9c6d4s??",
+   "d dh p2 Qs9c6d4s2s",
    "p2 cbr 600000",
    "p1 cc",
    "p1 sd AcKh",
    "p2 sd Qs",
-   "d dh p1 5h??",
+   "d dh p1 5h2h",
    "d dh p2 8c",
    "p1 cbr 1500000",
    "p2 cc"
@@ -5566,8 +6540,6 @@
    100000,
    100000
   ],
-  "small_bet": 400000,
-  "big_bet": 800000,
   "bring_in": 100000,
   "actions": [
    "d dh p1 AhJc2h",
@@ -5593,7 +6565,7 @@
    "p1 cc"
   ],
   "pot": 5000000,
-  "error": null
+  "error": "TypeError(\"'<=' not supported between instances of 'NoneType' and 'int'\")"
  },
  {
   "time": "4:58:24",
@@ -5610,8 +6582,6 @@
    100000,
    100000
   ],
-  "small_bet": 400000,
-  "big_bet": 800000,
   "bring_in": 100000,
   "actions": [
    "d dh p1 7h4c2c",
@@ -5637,7 +6607,7 @@
    "p2 cc"
   ],
   "pot": 6600000,
-  "error": null
+  "error": "TypeError(\"'<=' not supported between instances of 'NoneType' and 'int'\")"
  },
  {
   "time": "5:00:30",
@@ -5654,8 +6624,6 @@
    100000,
    100000
   ],
-  "small_bet": 400000,
-  "big_bet": 800000,
   "bring_in": 100000,
   "actions": [
    "d dh p1 Jc4s8s",
@@ -5672,7 +6640,7 @@
    "p1 f"
   ],
   "pot": 1200000,
-  "error": null
+  "error": "TypeError(\"'<=' not supported between instances of 'NoneType' and 'int'\")"
  },
  {
   "time": "5:01:42",
@@ -5689,8 +6657,6 @@
    100000,
    100000
   ],
-  "small_bet": 400000,
-  "big_bet": 800000,
   "bring_in": 100000,
   "actions": [
    "d dh p1 8s4d4h",
@@ -5700,7 +6666,7 @@
    "p2 f"
   ],
   "pot": 700000,
-  "error": null
+  "error": "TypeError(\"'<=' not supported between instances of 'NoneType' and 'int'\")"
  },
  {
   "time": "5:02:42",
@@ -5724,7 +6690,7 @@
   "small_bet": 400000,
   "big_bet": 800000,
   "actions": [
-   "d dh p1 QhJh8d3s??",
+   "d dh p1 QhJh8d3s3c",
    "p2 cbr 800000",
    "p1 f"
   ],
@@ -5753,7 +6719,7 @@
   "small_bet": 400000,
   "big_bet": 800000,
   "actions": [
-   "d dh p1 KhKd5d3d??",
+   "d dh p1 KhKd5d3d2s",
    "d dh p2 Ts8h7c5s5c",
    "p2 cbr 800000",
    "p1 cbr 1200000",
@@ -5796,8 +6762,8 @@
   "small_bet": 400000,
   "big_bet": 800000,
   "actions": [
-   "d dh p1 AsQh9s4h??",
-   "d dh p2 KsJc6s6d??",
+   "d dh p1 AsQh9s4h2d",
+   "d dh p2 KsJc6s6d5d",
    "p2 f"
   ],
   "pot": 600000,
@@ -5825,8 +6791,8 @@
   "small_bet": 400000,
   "big_bet": 800000,
   "actions": [
-   "d dh p1 QsJsTc8h??",
-   "d dh p2 7d5s4d3h??",
+   "d dh p1 QsJsTc8h4h",
+   "d dh p2 7d5s4d3h3d",
    "p2 cbr 800000",
    "p1 f"
   ],
@@ -5858,7 +6824,7 @@
    "d dh p2 Tc9s",
    "p2 cbr 400000",
    "p1 cc",
-   "d db 6hAsKd",
+   "d db 6hAdKd",
    "p1 cc",
    "p2 cc",
    "d db Qc",
@@ -5973,7 +6939,7 @@
   "error": null
  },
  {
-  "time": "5:13:18",
+  "time": "5:12:54",
   "variant": "F7S",
   "players": [
    "YOCKEY",
@@ -5987,8 +6953,6 @@
    100000,
    100000
   ],
-  "small_bet": 400000,
-  "big_bet": 800000,
   "bring_in": 100000,
   "actions": [
    "d dh p1 Qs4c8s",
@@ -6002,7 +6966,7 @@
    "p2 f"
   ],
   "pot": 1400000,
-  "error": null
+  "error": "TypeError(\"'<=' not supported between instances of 'NoneType' and 'int'\")"
  },
  {
   "time": "5:14:36",
@@ -6019,8 +6983,6 @@
    100000,
    100000
   ],
-  "small_bet": 400000,
-  "big_bet": 800000,
   "bring_in": 100000,
   "actions": [
    "d dh p1 Th7c7s",
@@ -6049,7 +7011,7 @@
    "p2 f"
   ],
   "pot": 5800000,
-  "error": null
+  "error": "TypeError(\"'<=' not supported between instances of 'NoneType' and 'int'\")"
  },
  {
   "time": "5:17:18",
@@ -6066,8 +7028,6 @@
    100000,
    100000
   ],
-  "small_bet": 400000,
-  "big_bet": 800000,
   "bring_in": 100000,
   "actions": [
    "d dh p1 AhQh2d",
@@ -6082,7 +7042,7 @@
    "p1 f"
   ],
   "pot": 2200000,
-  "error": null
+  "error": "TypeError(\"'<=' not supported between instances of 'NoneType' and 'int'\")"
  },
  {
   "time": "5:18:32",
@@ -6099,8 +7059,6 @@
    100000,
    100000
   ],
-  "small_bet": 400000,
-  "big_bet": 800000,
   "bring_in": 100000,
   "actions": [
    "d dh p1 9d2s5c",
@@ -6109,7 +7067,7 @@
    "p1 f"
   ],
   "pot": 300000,
-  "error": null
+  "error": "TypeError(\"'<=' not supported between instances of 'NoneType' and 'int'\")"
  },
  {
   "time": "5:19:06",
@@ -6265,8 +7223,6 @@
    100000,
    100000
   ],
-  "small_bet": 400000,
-  "big_bet": 800000,
   "bring_in": 100000,
   "actions": [
    "d dh p1 Ah6hKd",
@@ -6284,7 +7240,7 @@
    "p1 f"
   ],
   "pot": 2600000,
-  "error": null
+  "error": "TypeError(\"'<=' not supported between instances of 'NoneType' and 'int'\")"
  },
  {
   "time": "5:26:06",
@@ -6301,8 +7257,6 @@
    100000,
    100000
   ],
-  "small_bet": 400000,
-  "big_bet": 800000,
   "bring_in": 100000,
   "actions": [
    "d dh p1 Kc7c9s",
@@ -6312,7 +7266,7 @@
    "p1 f"
   ],
   "pot": 700000,
-  "error": null
+  "error": "TypeError(\"'<=' not supported between instances of 'NoneType' and 'int'\")"
  },
  {
   "time": "5:26:42",
@@ -6329,8 +7283,6 @@
    100000,
    100000
   ],
-  "small_bet": 400000,
-  "big_bet": 800000,
   "bring_in": 100000,
   "actions": [
    "d dh p1 7d6cTd",
@@ -6349,7 +7301,7 @@
    "p2 f"
   ],
   "pot": 2600000,
-  "error": null
+  "error": "TypeError(\"'<=' not supported between instances of 'NoneType' and 'int'\")"
  },
  {
   "time": "5:27:54",
@@ -6366,8 +7318,6 @@
    100000,
    100000
   ],
-  "small_bet": 400000,
-  "big_bet": 800000,
   "bring_in": 100000,
   "actions": [
    "d dh p1 5s2s5h",
@@ -6385,7 +7335,7 @@
    "p2 f"
   ],
   "pot": 2600000,
-  "error": null
+  "error": "TypeError(\"'<=' not supported between instances of 'NoneType' and 'int'\")"
  },
  {
   "time": "5:29:06",
@@ -6399,8 +7349,8 @@
    18950000
   ],
   "antes": [
-   200000,
-   0
+   0,
+   200000
   ],
   "blinds_or_straddles": [
    100000,
@@ -6432,8 +7382,8 @@
    7350000
   ],
   "antes": [
-   250000,
-   0
+   0,
+   250000
   ],
   "blinds_or_straddles": [
    100000,
@@ -6468,8 +7418,8 @@
    11750000
   ],
   "antes": [
-   250000,
-   0
+   0,
+   250000
   ],
   "blinds_or_straddles": [
    100000,
@@ -6497,7 +7447,7 @@
   "error": null
  },
  {
-  "time": "5:39:02",
+  "time": "5:38:42",
   "variant": "PO",
   "players": [
    "YOCKEY",
@@ -6508,8 +7458,8 @@
    20450000
   ],
   "antes": [
-   250000,
-   0
+   0,
+   250000
   ],
   "blinds_or_straddles": [
    100000,
@@ -6530,7 +7480,7 @@
   "error": null
  },
  {
-  "time": "5:42:48",
+  "time": "5:42:06",
   "variant": "FT",
   "players": [
    "YOCKEY",
@@ -6570,7 +7520,7 @@
   "error": null
  },
  {
-  "time": "5:44:48",
+  "time": "5:44:24",
   "variant": "FT",
   "players": [
    "NEGREANU",
@@ -6600,7 +7550,7 @@
   "error": null
  },
  {
-  "time": "5:45:30",
+  "time": "5:45:06",
   "variant": "FT",
   "players": [
    "YOCKEY",
@@ -6684,8 +7634,8 @@
    20200000
   ],
   "antes": [
-   350000,
-   0
+   0,
+   350000
   ],
   "blinds_or_straddles": [
    100000,
@@ -6693,8 +7643,8 @@
   ],
   "min_bet": 250000,
   "actions": [
-   "d dh p1 Ac9d4s3c??",
-   "d dh p2 QdThTc7h??",
+   "d dh p1 Ac9d4s3c2c",
+   "d dh p2 QdThTc7h6d",
    "p2 cbr 600000",
    "p1 cbr 6150000",
    "p2 f"
@@ -6703,7 +7653,7 @@
   "error": null
  },
  {
-  "time": "5:48:56",
+  "time": "5:48:36",
   "variant": "N2L1D",
   "players": [
    "NEGREANU",
@@ -6714,8 +7664,8 @@
    7100000
   ],
   "antes": [
-   350000,
-   0
+   0,
+   350000
   ],
   "blinds_or_straddles": [
    100000,
@@ -6723,8 +7673,8 @@
   ],
   "min_bet": 250000,
   "actions": [
-   "d dh p1 KsJd9d7h??",
-   "d dh p2 AcQc9s8d??",
+   "d dh p1 KsJd9d7h6h",
+   "d dh p2 AcQc9s8d2c",
    "p2 cbr 500000",
    "p1 cc",
    "p1 sd Ks",
@@ -6739,7 +7689,7 @@
   "error": null
  },
  {
-  "time": "5:51:20",
+  "time": "5:50:54",
   "variant": "N2L1D",
   "players": [
    "YOCKEY",
@@ -6750,8 +7700,8 @@
    18750000
   ],
   "antes": [
-   350000,
-   0
+   0,
+   350000
   ],
   "blinds_or_straddles": [
    100000,
@@ -6759,15 +7709,15 @@
   ],
   "min_bet": 250000,
   "actions": [
-   "d dh p1 AcKd4d3h??",
-   "d dh p2 As8c7c6s??",
+   "d dh p1 AcKd4d3h3c",
+   "d dh p2 As8c7c6s6c",
    "p2 f"
   ],
   "pot": 700000,
   "error": null
  },
  {
-  "time": "5:52:02",
+  "time": "5:51:36",
   "variant": "N2L1D",
   "players": [
    "NEGREANU",
@@ -6778,8 +7728,8 @@
    8050000
   ],
   "antes": [
-   350000,
-   0
+   0,
+   350000
   ],
   "blinds_or_straddles": [
    100000,
@@ -6787,8 +7737,8 @@
   ],
   "min_bet": 250000,
   "actions": [
-   "d dh p1 QhJc8s4h??",
-   "d dh p2 KcQdJh3d??",
+   "d dh p1 QhJc8s4h4c",
+   "d dh p2 KcQdJh3d3c",
    "p2 f"
   ],
   "pot": 700000,
@@ -6809,11 +7759,13 @@
    100000,
    100000
   ],
+  "small_bet": 500000,
+  "big_bet": 1000000,
   "bring_in": 150000,
   "actions": [
    "d dh p1 Qc6s2s",
    "d dh p2 Kc6h7h",
-   "p1 pb",
+   "p1 pb 150000",
    "p2 cc",
    "d dh p1 5h",
    "d dh p2 7s",
@@ -6821,7 +7773,7 @@
    "p1 f"
   ],
   "pot": 1000000,
-  "error": "TypeError(\"'<=' not supported between instances of 'NoneType' and 'int'\")"
+  "error": null
  },
  {
   "time": "5:53:30",
@@ -6838,11 +7790,13 @@
    100000,
    100000
   ],
+  "small_bet": 500000,
+  "big_bet": 1000000,
   "bring_in": 150000,
   "actions": [
    "d dh p1 Qh5d8d",
    "d dh p2 Js6s7s",
-   "p2 pb",
+   "p2 pb 150000",
    "p1 cc",
    "d dh p1 Ks",
    "d dh p2 Ad",
@@ -6850,7 +7804,7 @@
    "p1 f"
   ],
   "pot": 1000000,
-  "error": "TypeError(\"'<=' not supported between instances of 'NoneType' and 'int'\")"
+  "error": null
  },
  {
   "time": "5:54:24",
@@ -6867,11 +7821,13 @@
    100000,
    100000
   ],
+  "small_bet": 500000,
+  "big_bet": 1000000,
   "bring_in": 150000,
   "actions": [
    "d dh p1 7c6h3d",
    "d dh p2 JhThAc",
-   "p1 pb",
+   "p1 pb 150000",
    "p2 cbr 500000",
    "p1 cbr 1000000",
    "p2 cc",
@@ -6882,10 +7838,10 @@
    "p2 f"
   ],
   "pot": 2700000,
-  "error": "TypeError(\"'<=' not supported between instances of 'NoneType' and 'int'\")"
+  "error": null
  },
  {
-  "time": "5:55:26",
+  "time": "5:55:06",
   "variant": "F7S/8",
   "players": [
    "YOCKEY",
@@ -6899,11 +7855,13 @@
    100000,
    100000
   ],
+  "small_bet": 500000,
+  "big_bet": 1000000,
   "bring_in": 150000,
   "actions": [
    "d dh p1 AsThJd",
    "d dh p2 3h2s4s",
-   "p2 pb",
+   "p2 pb 150000",
    "p1 cc",
    "d dh p1 6c",
    "d dh p2 3d",
@@ -6912,10 +7870,10 @@
    "p1 f"
   ],
   "pot": 1000000,
-  "error": "TypeError(\"'<=' not supported between instances of 'NoneType' and 'int'\")"
+  "error": null
  },
  {
-  "time": "5:56:18",
+  "time": "5:56:00",
   "variant": "F2L3D",
   "players": [
    "YOCKEY",
@@ -6936,15 +7894,15 @@
   "small_bet": 500000,
   "big_bet": 1000000,
   "actions": [
-   "d dh p1 KsQhTh7d??",
-   "d dh p2 AsQsQd6h??",
+   "d dh p1 KsQhTh7d5s",
+   "d dh p2 AsQsQd6h3c",
    "p2 f"
   ],
   "pot": 750000,
   "error": null
  },
  {
-  "time": "5:56:52",
+  "time": "5:56:36",
   "variant": "F2L3D",
   "players": [
    "NEGREANU",
@@ -6965,8 +7923,8 @@
   "small_bet": 500000,
   "big_bet": 1000000,
   "actions": [
-   "d dh p1 KdQsQhJc??",
-   "d dh p2 Kc3s3d3c??",
+   "d dh p1 KdQsQhJc9c",
+   "d dh p2 Kc3s3d3c2d",
    "p2 cbr 1000000",
    "p1 f"
   ],
@@ -6995,14 +7953,14 @@
   "small_bet": 500000,
   "big_bet": 1000000,
   "actions": [
-   "d dh p1 QhQd7s5c??",
-   "d dh p2 Jc9d9c6h??",
+   "d dh p1 QhQd7s5c3c",
+   "d dh p2 Jc9d9c6h2c",
    "p2 cbr 1000000",
    "p1 cc",
    "p1 sd QhQd",
    "p2 sd Jc9d",
    "d dh p1 8h7d",
-   "d dh p2 6s??",
+   "d dh p2 6s2h",
    "p1 cbr 500000",
    "p2 cbr 1000000",
    "p1 cc",
@@ -7022,7 +7980,7 @@
   "error": null
  },
  {
-  "time": "5:59:26",
+  "time": "5:59:06",
   "variant": "F2L3D",
   "players": [
    "NEGREANU",
@@ -7043,7 +8001,7 @@
   "small_bet": 500000,
   "big_bet": 1000000,
   "actions": [
-   "d dh p1 Jh9d6d6c??",
+   "d dh p1 Jh9d6d6c2s",
    "d dh p2 AcQsTc7h3c",
    "p2 cbr 1000000",
    "p1 cc",
@@ -7061,7 +8019,7 @@
    "p2 cc",
    "p1 sd",
    "p2 sd Qh7h",
-   "d dh p2 2h??",
+   "d dh p2 2h2c",
    "p1 cbr 1000000",
    "p2 cc"
   ],
@@ -7069,7 +8027,7 @@
   "error": null
  },
  {
-  "time": "6:02:02",
+  "time": "6:01:30",
   "variant": "NT",
   "players": [
    "YOCKEY",
@@ -7080,8 +8038,8 @@
    16650000
   ],
   "antes": [
-   350000,
-   0
+   0,
+   350000
   ],
   "blinds_or_straddles": [
    100000,
@@ -7097,7 +8055,7 @@
   "error": null
  },
  {
-  "time": "6:02:28",
+  "time": "6:02:12",
   "variant": "NT",
   "players": [
    "NEGREANU",
@@ -7108,8 +8066,8 @@
    10150000
   ],
   "antes": [
-   350000,
-   0
+   0,
+   350000
   ],
   "blinds_or_straddles": [
    100000,
@@ -7126,7 +8084,7 @@
   "error": null
  },
  {
-  "time": "6:03:06",
+  "time": "6:02:54",
   "variant": "NT",
   "players": [
    "YOCKEY",
@@ -7137,8 +8095,8 @@
    15950000
   ],
   "antes": [
-   350000,
-   0
+   0,
+   350000
   ],
   "blinds_or_straddles": [
    100000,
@@ -7159,7 +8117,7 @@
   "error": null
  },
  {
-  "time": "6:04:52",
+  "time": "6:04:36",
   "variant": "NT",
   "players": [
    "NEGREANU",
@@ -7170,8 +8128,8 @@
    9800000
   ],
   "antes": [
-   350000,
-   0
+   0,
+   350000
   ],
   "blinds_or_straddles": [
    100000,
@@ -7212,16 +8170,18 @@
    100000,
    100000
   ],
+  "small_bet": 500000,
+  "big_bet": 1000000,
   "bring_in": 150000,
   "actions": [
    "d dh p1 Qc2c4s",
    "d dh p2 KdJc8c",
-   "p1 pb",
+   "p1 pb 150000",
    "p2 cbr 500000",
    "p1 f"
   ],
   "pot": 850000,
-  "error": "TypeError(\"'<=' not supported between instances of 'NoneType' and 'int'\")"
+  "error": null
  },
  {
   "time": "6:07:30",
@@ -7238,16 +8198,18 @@
    100000,
    100000
   ],
+  "small_bet": 500000,
+  "big_bet": 1000000,
   "bring_in": 150000,
   "actions": [
    "d dh p1 7h4hQc",
    "d dh p2 Ts2d3h",
-   "p2 pb",
+   "p2 pb 150000",
    "p1 cbr 500000",
    "p2 f"
   ],
   "pot": 850000,
-  "error": "TypeError(\"'<=' not supported between instances of 'NoneType' and 'int'\")"
+  "error": null
  },
  {
   "time": "6:07:48",
@@ -7264,11 +8226,13 @@
    100000,
    100000
   ],
+  "small_bet": 500000,
+  "big_bet": 1000000,
   "bring_in": 150000,
   "actions": [
    "d dh p1 8d7h2d",
    "d dh p2 Qd3s2c",
-   "p2 pb",
+   "p2 pb 150000",
    "p1 cc",
    "d dh p1 7c",
    "d dh p2 9h",
@@ -7281,7 +8245,7 @@
    "p2 f"
   ],
   "pot": 2500000,
-  "error": "TypeError(\"'<=' not supported between instances of 'NoneType' and 'int'\")"
+  "error": null
  },
  {
   "time": "6:09:18",
@@ -7298,11 +8262,13 @@
    100000,
    100000
   ],
+  "small_bet": 500000,
+  "big_bet": 1000000,
   "bring_in": 150000,
   "actions": [
    "d dh p1 8d8c2s",
    "d dh p2 TsTdQs",
-   "p1 pb",
+   "p1 pb 150000",
    "p2 cbr 500000",
    "p1 cbr 1000000",
    "p2 cbr 1500000",
@@ -7326,7 +8292,7 @@
    "p1 cc"
   ],
   "pot": 10200000,
-  "error": "TypeError(\"'<=' not supported between instances of 'NoneType' and 'int'\")"
+  "error": null
  },
  {
   "time": "6:13:36",
@@ -7403,7 +8369,7 @@
   "error": null
  },
  {
-  "time": "6:17:24",
+  "time": "6:17:00",
   "variant": "FO/8",
   "players": [
    "YOCKEY",
@@ -7430,13 +8396,13 @@
    "p1 cc",
    "d db 4h2dJd",
    "p1 cbr 500000",
-   "p2 cbr 1000000",
+   "p2 cbr 950000",
    "p1 cc",
    "d db Qc",
    "d db 5s"
   ],
   "pot": 3900000,
-  "error": null
+  "error": "ValueError('Unable to repair the hand history')"
  },
  {
   "time": "6:19:18",
@@ -7491,17 +8457,19 @@
    100000,
    100000
   ],
+  "small_bet": 500000,
+  "big_bet": 1000000,
   "bring_in": 150000,
   "actions": [
    "d dh p1 9d2c7s",
    "d dh p2 AhAcAd",
-   "p1 pb",
+   "p1 pb 150000",
    "p2 cbr 500000",
    "p1 cbr 1000000",
    "p2 f"
   ],
   "pot": 1700000,
-  "error": "TypeError(\"'<=' not supported between instances of 'NoneType' and 'int'\")"
+  "error": null
  },
  {
   "time": "6:23:00",
@@ -7518,11 +8486,13 @@
    100000,
    100000
   ],
+  "small_bet": 500000,
+  "big_bet": 1000000,
   "bring_in": 150000,
   "actions": [
    "d dh p1 4s3s4h",
    "d dh p2 Ac8hQs",
-   "p2 pb",
+   "p2 pb 150000",
    "p1 cbr 500000",
    "p2 cc",
    "d dh p1 8s",
@@ -7531,7 +8501,34 @@
    "p2 f"
   ],
   "pot": 1700000,
-  "error": "TypeError(\"'<=' not supported between instances of 'NoneType' and 'int'\")"
+  "error": null
+ },
+ {
+  "time": "6:23:48",
+  "variant": "FR",
+  "players": [
+   "YOCKEY",
+   "NEGREANU"
+  ],
+  "starting_stacks": [
+   7100000,
+   19600000
+  ],
+  "antes": [
+   100000,
+   100000
+  ],
+  "small_bet": 500000,
+  "big_bet": 1000000,
+  "bring_in": 150000,
+  "actions": [
+   "d dh p1 9d7cKs",
+   "p1 pb 150000",
+   "p2 cbr 500000",
+   "p1 f"
+  ],
+  "pot": 850000,
+  "error": null
  },
  {
   "time": "6:24:18",
@@ -7548,11 +8545,13 @@
    100000,
    100000
   ],
+  "small_bet": 500000,
+  "big_bet": 1000000,
   "bring_in": 150000,
   "actions": [
    "d dh p1 Th6cQd",
    "d dh p2 Js2hKc",
-   "p2 pb",
+   "p2 pb 150000",
    "p1 cc",
    "d dh p1 As",
    "d dh p2 2d",
@@ -7560,7 +8559,7 @@
    "p2 f"
   ],
   "pot": 1000000,
-  "error": "TypeError(\"'<=' not supported between instances of 'NoneType' and 'int'\")"
+  "error": null
  },
  {
   "time": "6:25:30",

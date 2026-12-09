@@ -243,7 +243,7 @@
    "d dh p4 4d"
   ],
   "pot": 474000,
-  "error": "ValueError('Unable to repair the hand history')"
+  "error": "ValueError('the pot is 492000, but 474000 is shown')"
  },
  {
   "time": "0:22:40",

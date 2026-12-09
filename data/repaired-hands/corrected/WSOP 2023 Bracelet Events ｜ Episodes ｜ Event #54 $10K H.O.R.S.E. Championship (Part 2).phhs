@@ -1,0 +1,56 @@
+[1]
+variant = 'F7S'
+ante_trimming_status = false
+antes = [20000, 20000, 20000, 20000]
+bring_in = 30000
+small_bet = 100000
+big_bet = 200000
+starting_stacks = [750000, 6615000, 1845000, 1890000]
+actions = ['d dh p1 QdJd3d', 'd dh p2 Qh3sAc', 'd dh p3 KsJh2s', 'd dh p4 9c3hQs', 'p3 pb', 'p4 f', 'p1 cbr 100000', 'p2 f', 'p3 cc', 'd dh p1 6d', 'd dh p3 4s', 'p1 cbr 100000', 'p3 cc', 'd dh p1 5h', 'd dh p3 As', 'p3 cbr 200000', 'p1 cc', 'd dh p1 6c', 'd dh p3 7h', 'p1 cbr 200000', 'p3 cc', 'd dh p1 Kd', 'd dh p3 Qc', 'p1 cbr 130000', 'p3 f']
+event = 'WSOP 2023 Bracelet Events ｜ Episodes ｜ Event #54 $10K H.O.R.S.E. Championship (Part 2)'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2023
+players = ['RUBEN', 'GORODINSKY', 'YOON', 'LIVINGSTON']
+finishing_stacks = [1410000, 6595000, 1225000, 1870000]
+_time = '0:02:12'
+_note = '''The pipeline keeps this hand as stud hi-lo (F7S/8); the game is seven-card stud: the pot box reads SEVEN CARD STUD from 0:02:16 through 0:05:16 (e.g. 0:02:40, 0:03:20, 0:04:40, 0:05:08). Pot awarded on screen: Ruben bets all-in 130K on seventh street (0:05:08, POT 1,410,000), Yoon mucks (box greyed 0:05:12), Ruben shows 1.41M (0:05:16) and the next header (0:05:24) has Ruben 1,410,000, Yoon 1,225,000, matching ok.py. Also dealt Livingston's third street (9c 3h down, Qs up, 0:02:16-0:02:18), which the pipeline left out; the RAISE TO 400K shown for Ruben on fifth street (0:03:44-0:03:52) was replaced by a call (pot 880,000, Ruben 330K, Yoon 1.43M at 0:04:00), so the pipeline's call stays.'''
+
+[2]
+variant = 'F7S/8'
+ante_trimming_status = false
+antes = [30000, 30000]
+bring_in = 30000
+small_bet = 120000
+big_bet = 240000
+starting_stacks = [9945000, 1155000]
+actions = ['d dh p1 KdJsJd', 'd dh p2 As6s9h', 'p2 pb', 'p1 cbr 120000', 'p2 cc', 'd dh p1 Qh', 'd dh p2 7h', 'p1 cc', 'p2 cbr 120000', 'p1 cc', 'd dh p1 2d', 'd dh p2 Jh', 'p1 cc', 'p2 cbr 240000', 'p1 cc', 'd dh p1 6d', 'd dh p2 7d', 'p2 cc', 'p1 cbr 240000', 'p2 cc', 'd dh p1 Qs', 'd dh p2 2c', 'p2 cc', 'p1 cbr 240000', 'p2 f']
+event = 'WSOP 2023 Bracelet Events ｜ Episodes ｜ Event #54 $10K H.O.R.S.E. Championship (Part 2)'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2023
+players = ['GORODINSKY', 'LIVINGSTON']
+finishing_stacks = [10695000, 405000]
+_time = '0:36:36'
+_note = 'The pipeline keeps this hand as seven-card stud (F7S); the game is stud hi-lo: the pot box reads STUD HI/LO 8 OR BETTER from 0:36:38 through 0:38:42 (e.g. 0:36:48, 0:37:24, 0:38:12, 0:38:36). Pot awarded on screen: Gorodinsky bets 240K on seventh street (0:38:40, POT 1,740,000), Livingston folds and Gorodinsky shows 10.7M +750K (0:38:42), matching ok.py (10,695,000 and 405,000); no showdown, so no split. All cards, actions and pots (90K, 300K, 540K, 780K, 1,020K, 1,260K, 1,500K) check out against the frames; nothing else changed.'
+
+[3]
+variant = 'F7S/8'
+ante_trimming_status = false
+antes = [30000, 30000]
+bring_in = 30000
+small_bet = 120000
+big_bet = 240000
+starting_stacks = [10665000, 435000]
+actions = ['d dh p1 JsJcQs', 'd dh p2 3c2s3s', 'p2 pb', 'p1 cbr 120000', 'p2 cbr 240000', 'p1 cbr 360000', 'p2 cbr 405000', 'p1 cc', 'p2 sm 3c2s3s', 'p1 sm JsJcQs', 'd dh p1 8h', 'd dh p2 Kc', 'd dh p1 As', 'd dh p2 Ah', 'd dh p1 8c', 'd dh p2 7h', 'd dh p1 6s', 'd dh p2 9d', 'p1 sm JsJcQs8hAs8c6s', 'p2 sm 3c2s3sKcAh7h9d']
+event = 'WSOP 2023 Bracelet Events ｜ Episodes ｜ Event #54 $10K H.O.R.S.E. Championship (Part 2)'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2023
+players = ['GORODINSKY', 'LIVINGSTON']
+finishing_stacks = [11100000, 0]
+_time = '0:39:48'
+_note = '''The pipeline keeps this hand as seven-card stud (F7S); the game is stud hi-lo: the pot box reads STUD HI/LO 8 OR BETTER from 0:40:12 through 0:41:56 (e.g. 0:40:20, 0:40:36, 0:41:40). Pot awarded on screen: at showdown Gorodinsky (Js Jc / Qs 8h As 8c / 6s, two pair) takes the whole 870,000 pot with a check mark and +435K, 11.1M (0:41:54), and neither hand has a qualifying low (Livingston 3c 2s / 3s Kc Ah 7h / 9d has only A-2-3-7 under 9), so there is no split; ok.py gives 11,100,000 and 0. Nothing else changed; Gorodinsky's re-raise to 360K on third street is not captioned but follows from his stack (10.5M to 10.3M, 0:40:20-0:40:26) and his CALL 45,000 of Livingston's RAISE ALL-IN 405K (0:40:28).'''

@@ -700,7 +700,7 @@
    "d dh p3 7d"
   ],
   "pot": 446000,
-  "error": "KeyError(<Rank.UNKNOWN: '?'>)"
+  "error": null
  },
  {
   "time": "0:33:42",

@@ -18,96 +18,524 @@ finishing_stacks = [10325000, 1300000, 7675000, 3200000, 4150000]
 _time = '0:02:36'
 
 [2]
-variant = 'N2L1D'
+variant = 'FR'
 ante_trimming_status = false
-antes = [0, 225000, 0]
-blinds_or_straddles = [75000, 150000, 0]
-min_bet = 150000
-starting_stacks = [8950000, 11450000, 6250000]
-actions = ['d dh p1 KhJh9h7d??', 'd dh p2 KcQs7h5c??', 'd dh p3 KsTh??????', 'p3 f', 'p1 cc', 'p2 cbr 450000', 'p1 f']
+antes = [50000, 50000, 50000, 50000, 50000]
+bring_in = 50000
+small_bet = 200000
+big_bet = 400000
+starting_stacks = [4150000, 10325000, 1300000, 7675000, 3200000]
+actions = ['d dh p1 QsTd8d', 'd dh p2 6h4c7c', 'd dh p3 9c3hTc', 'd dh p4 9d3d2s', 'd dh p5 5c2dAc', 'p3 pb', 'p4 cc', 'p5 cbr 200000', 'p1 f', 'p2 cc', 'p3 f', 'p4 cc', 'd dh p2 5d', 'd dh p4 6d', 'd dh p5 Kd', 'p4 cc', 'p5 cc', 'p2 cbr 200000', 'p4 cc', 'p5 cc', 'd dh p2 7h', 'd dh p4 4d', 'd dh p5 Jc', 'p4 cbr 400000', 'p5 f', 'p2 cc', 'd dh p2 4s', 'd dh p4 Qc', 'p4 cc', 'p2 cbr 400000', 'p4 cc', 'd dh p2 6s', 'd dh p4 8h', 'p4 cc', 'p2 cbr 400000', 'p4 cc', 'p2 sm 6h4c7c5d7h4s6s', 'p4 sm 9d3d2s6d4dQc8h']
 event = 'WSOP 2024 Bracelet Events ｜ Event #58 $50K Poker Players Championship'
 city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
 hand = 2
-players = ['NEGREANU', 'YOCKEY', 'BREWER']
-finishing_stacks = [8800000, 11600000, 6250000]
-_time = '0:54:36'
+players = ['YOCKEY', 'BREWER', 'BENYAMINE', 'NEGREANU', 'SMITH']
+finishing_stacks = [4100000, 8675000, 1200000, 9925000, 2750000]
+_time = '0:05:58'
 
 [3]
-variant = 'N2L1D'
+variant = 'FR'
 ante_trimming_status = false
-antes = [0, 225000, 0]
-blinds_or_straddles = [75000, 150000, 0]
-min_bet = 150000
-starting_stacks = [11600000, 6250000, 8800000]
-actions = ['d dh p1 Ad8h7d6h3h', 'd dh p2 Qc9c7s5h??', 'd dh p3 KsJcTs3s??', 'p3 f', 'p1 cbr 475000', 'p2 cc', 'p1 sd Ad', 'p2 sd Qc', 'd dh p1 ??', 'd dh p2 Js', 'p1 cbr 1250000', 'p2 cc', 'p1 sm', 'p2 sm']
+antes = [50000, 50000, 50000, 50000, 50000]
+bring_in = 50000
+small_bet = 200000
+big_bet = 400000
+starting_stacks = [4100000, 8675000, 1200000, 9925000, 2750000]
+actions = ['d dh p1 KhQd5s', 'd dh p2 As7dAd', 'd dh p3 Ah4hKs', 'd dh p4 JdJc6c', 'd dh p5 8s6d6s', 'p3 pb', 'p4 f', 'p5 f', 'p1 f', 'p2 cbr 200000', 'p3 f']
 event = 'WSOP 2024 Bracelet Events ｜ Event #58 $50K Poker Players Championship'
 city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
 hand = 3
-players = ['YOCKEY', 'BREWER', 'NEGREANU']
-finishing_stacks = [9875000, 4300000, 8800000]
-_time = '0:55:48'
+players = ['YOCKEY', 'BREWER', 'BENYAMINE', 'NEGREANU', 'SMITH']
+finishing_stacks = [4050000, 8925000, 1100000, 9875000, 2700000]
+_time = '0:10:00'
 
 [4]
-variant = 'N2L1D'
+variant = 'FR'
 ante_trimming_status = false
-antes = [0, 225000, 0]
-blinds_or_straddles = [75000, 150000, 0]
-min_bet = 150000
-starting_stacks = [4300000, 8800000, 13550000]
-actions = ['d dh p1 KdTh8d2s??', 'd dh p2 QhJc9h7d??', 'd dh p3 Qd9d9c8s??', 'p3 f', 'p1 cc', 'p2 cbr 500000', 'p1 f']
+antes = [50000, 50000, 50000, 50000, 50000]
+bring_in = 50000
+small_bet = 200000
+big_bet = 400000
+starting_stacks = [4050000, 8925000, 1100000, 9875000, 2700000]
+actions = ['d dh p1 4h3h2c', 'd dh p2 As7c7d', 'd dh p3 8c3d2s', 'd dh p4 Kh2hTs', 'd dh p5 AhKsTc', 'p4 pb', 'p5 f', 'p1 cbr 200000', 'p2 f', 'p3 cc', 'p4 f', 'd dh p1 Kd', 'd dh p3 5s', 'p3 cbr 200000', 'p1 cc', 'd dh p1 9d', 'd dh p3 9c', 'p3 cc', 'p1 cc', 'd dh p1 Td', 'd dh p3 Jd', 'p3 cc', 'p1 cbr 400000', 'p3 cbr 650000', 'p1 cc', 'p3 sm 8c3d2s5s9cJd', 'p1 sm 4h3h2cKd9dTd', 'd dh p1 8s', 'd dh p3 Qc', 'p1 sm 4h3h2cKd9dTd8s', 'p3 sm 8c3d2s5s9cJdQc']
 event = 'WSOP 2024 Bracelet Events ｜ Event #58 $50K Poker Players Championship'
 city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
 hand = 4
-players = ['BREWER', 'NEGREANU', 'YOCKEY']
-finishing_stacks = [4150000, 8950000, 13550000]
-_time = '0:58:24'
+players = ['YOCKEY', 'BREWER', 'BENYAMINE', 'NEGREANU', 'SMITH']
+finishing_stacks = [5350000, 8875000, 0, 9775000, 2650000]
+_time = '0:11:00'
 
 [5]
-variant = 'N2L1D'
+variant = 'FR'
 ante_trimming_status = false
-antes = [0, 225000, 0]
-blinds_or_straddles = [75000, 150000, 0]
-min_bet = 150000
-starting_stacks = [8950000, 13550000, 4150000]
-actions = ['d dh p1 AdQdTh6s??', 'd dh p2 AcTc7c6c??', 'd dh p3 ??????????', 'p3 f', 'p1 f']
+antes = [50000, 50000, 50000, 50000]
+bring_in = 50000
+small_bet = 200000
+big_bet = 400000
+starting_stacks = [5350000, 8875000, 9775000, 2650000]
+actions = ['d dh p1 6d3d8c', 'd dh p2 Ad5d3s', 'd dh p3 Th2cAc', 'd dh p4 7s6c8s', 'p4 pb', 'p1 cbr 200000', 'p2 cbr 400000', 'p3 f', 'p4 cc', 'p1 cc', 'd dh p1 Qd', 'd dh p2 Kc', 'd dh p4 5h', 'p4 cbr 200000', 'p1 cc', 'p2 cc', 'd dh p1 As', 'd dh p2 Ks', 'd dh p4 Ts', 'p4 cbr 400000', 'p1 cc', 'p2 f', 'd dh p1 3h', 'd dh p4 Qh', 'p1 cbr 400000', 'p4 f']
 event = 'WSOP 2024 Bracelet Events ｜ Event #58 $50K Poker Players Championship'
 city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
 hand = 5
-players = ['NEGREANU', 'YOCKEY', 'BREWER']
-finishing_stacks = [8875000, 13625000, 4150000]
-_time = '0:59:42'
+players = ['YOCKEY', 'BREWER', 'NEGREANU', 'SMITH']
+finishing_stacks = [7100000, 8225000, 9725000, 1600000]
+_time = '0:14:10'
 
 [6]
-variant = 'N2L1D'
+variant = 'FR'
 ante_trimming_status = false
-antes = [0, 225000, 0]
-blinds_or_straddles = [75000, 150000, 0]
-min_bet = 150000
-starting_stacks = [13625000, 4150000, 8875000]
-actions = ['d dh p1 JcTc7c6s??', 'd dh p2 AsKcQc????', 'd dh p3 QhTh9h3s??', 'p3 cbr 400000', 'p1 cbr 1500000', 'p2 f', 'p3 f']
+antes = [50000, 50000, 50000, 50000]
+bring_in = 50000
+small_bet = 200000
+big_bet = 400000
+starting_stacks = [7100000, 8225000, 9725000, 1600000]
+actions = ['d dh p1 4s4hQh', 'd dh p2 Qd7c8d', 'd dh p3 KhJh4c', 'd dh p4 Tc5h8c', 'p1 pb', 'p2 f', 'p3 cbr 200000', 'p4 cc', 'p1 f', 'd dh p3 4d', 'd dh p4 Jd', 'p4 cc', 'p3 cc', 'd dh p3 3d', 'd dh p4 8h', 'p3 cbr 400000', 'p4 f']
 event = 'WSOP 2024 Bracelet Events ｜ Event #58 $50K Poker Players Championship'
 city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
 hand = 6
+players = ['YOCKEY', 'BREWER', 'NEGREANU', 'SMITH']
+finishing_stacks = [7000000, 8175000, 10125000, 1350000]
+_time = '0:16:24'
+
+[7]
+variant = 'FR'
+ante_trimming_status = false
+antes = [50000, 50000, 50000, 50000]
+bring_in = 50000
+small_bet = 200000
+big_bet = 400000
+starting_stacks = [7000000, 8175000, 10125000, 1350000]
+actions = ['d dh p1 7s5sAc', 'd dh p2 Kd8sTs', 'd dh p3 AdKcJh', 'd dh p4 6h4c3s', 'p3 pb', 'p4 cbr 200000', 'p1 cbr 400000', 'p2 f', 'p3 f', 'p4 cbr 600000', 'p1 cc', 'd dh p1 2h', 'd dh p4 Jd', 'p1 cbr 200000', 'p4 cc', 'd dh p1 9d', 'd dh p4 8h', 'p1 cbr 400000', 'p4 cbr 500000', 'p1 cc', 'p4 sm 6h4c3sJd8h', 'p1 sm 7s5sAc2h9d', 'd dh p1 4s', 'd dh p4 3d', 'd dh p1 4h', 'd dh p4 ??', 'p1 sm 7s5sAc2h9d4s4h', 'p4 sm ??????????????']
+event = 'WSOP 2024 Bracelet Events ｜ Event #58 $50K Poker Players Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 7
+players = ['YOCKEY', 'BREWER', 'NEGREANU', 'SMITH']
+finishing_stacks = [8500000, 8125000, 10025000, 0]
+_time = '0:18:18'
+
+[8]
+variant = 'FR'
+ante_trimming_status = false
+antes = [50000, 50000, 50000]
+bring_in = 75000
+small_bet = 250000
+big_bet = 500000
+starting_stacks = [8500000, 8125000, 10025000]
+actions = ['d dh p1 Jc3cTc', 'd dh p2 4c2h9c', 'd dh p3 Qs6hTs', 'p3 pb', 'p1 f', 'p2 cbr 250000', 'p3 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #58 $50K Poker Players Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 8
+players = ['YOCKEY', 'BREWER', 'NEGREANU']
+finishing_stacks = [8450000, 8300000, 9900000]
+_time = '0:20:54'
+
+[9]
+variant = 'PO'
+ante_trimming_status = false
+antes = [150000, 0, 0]
+blinds_or_straddles = [150000, 0, 0]
+min_bet = 150000
+starting_stacks = [9900000, 8450000, 8300000]
+actions = ['d dh p1 KsKd7c5h', 'd dh p2 AhQhTs9d', 'd dh p3 Ac7d6s2d', 'p2 cbr 400000', 'p3 f', 'p1 cc', 'd db JdJsAs', 'p1 cc', 'p2 cbr 250000', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #58 $50K Poker Players Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 9
+players = ['NEGREANU', 'YOCKEY', 'BREWER']
+finishing_stacks = [9350000, 9000000, 8300000]
+_time = '0:22:06'
+
+[10]
+variant = 'PO'
+ante_trimming_status = false
+antes = [0, 150000, 0]
+blinds_or_straddles = [75000, 150000, 0]
+min_bet = 150000
+starting_stacks = [9350000, 9000000, 8300000]
+actions = ['d dh p1 Ac7h6s2h', 'd dh p2 Td9s7d5s', 'd dh p3 Ah9d6c4c', 'p3 f', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #58 $50K Poker Players Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 10
+players = ['NEGREANU', 'YOCKEY', 'BREWER']
+finishing_stacks = [9275000, 9075000, 8300000]
+_time = '0:24:18'
+
+[11]
+variant = 'PO'
+ante_trimming_status = false
+antes = [0, 150000, 0]
+blinds_or_straddles = [75000, 150000, 0]
+min_bet = 150000
+starting_stacks = [9075000, 8300000, 9275000]
+actions = ['d dh p1 AcQdJdTc', 'd dh p2 KdJc6h3h', 'd dh p3 QhJh9d8c', 'p3 cbr 450000', 'p1 cbr 1500000', 'p2 f', 'p3 cc', 'd db Ah8h3c', 'p1 cbr 1500000', 'p3 cc', 'd db 5s', 'p1 cc', 'p3 cc', 'd db 7s', 'p1 cc', 'p3 cc', 'p1 sm AcQdJdTc', 'p3 sm']
+event = 'WSOP 2024 Bracelet Events ｜ Event #58 $50K Poker Players Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 11
+players = ['YOCKEY', 'BREWER', 'NEGREANU']
+finishing_stacks = [12375000, 8000000, 6275000]
+_time = '0:25:02'
+
+[12]
+variant = 'PO'
+ante_trimming_status = false
+antes = [0, 150000, 0]
+blinds_or_straddles = [75000, 150000, 0]
+min_bet = 150000
+starting_stacks = [8000000, 6275000, 12375000]
+actions = ['d dh p1 Kh8s5h5c', 'd dh p2 QsJd8d6d', 'd dh p3 AsAc7h6h', 'p3 cbr 400000', 'p1 f', 'p2 cc', 'd db Qc9d3s', 'p2 cc', 'p3 cbr 350000', 'p2 cc', 'd db Th', 'p2 cc', 'p3 cc', 'd db Qd', 'p2 cc', 'p3 cc', 'p2 sm QsJd8d6d', 'p3 sm']
+event = 'WSOP 2024 Bracelet Events ｜ Event #58 $50K Poker Players Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 12
+players = ['BREWER', 'NEGREANU', 'YOCKEY']
+finishing_stacks = [7925000, 7100000, 11625000]
+_time = '0:29:46'
+
+[13]
+variant = 'PO'
+ante_trimming_status = false
+antes = [0, 150000, 0]
+blinds_or_straddles = [75000, 150000, 0]
+min_bet = 150000
+starting_stacks = [7100000, 11625000, 7925000]
+actions = ['d dh p1 QdJh4h4c', 'd dh p2 AdQh2d2c', 'd dh p3 ????????', 'p3 f', 'p1 cc', 'p2 cbr 450000', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #58 $50K Poker Players Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 13
+players = ['NEGREANU', 'YOCKEY', 'BREWER']
+finishing_stacks = [6950000, 11775000, 7925000]
+_time = '0:32:12'
+
+[14]
+variant = 'PO'
+ante_trimming_status = false
+antes = [0, 150000, 0]
+blinds_or_straddles = [75000, 150000, 0]
+min_bet = 150000
+starting_stacks = [11775000, 7925000, 6950000]
+actions = ['d dh p1 QdQcJd5c', 'd dh p2 JhTh9s6c', 'd dh p3 7h5s2h2d', 'p3 f', 'p1 cbr 450000', 'p2 cc', 'd db Kc5h9d', 'p1 cbr 350000', 'p2 cc', 'd db Td', 'p1 cbr 1100000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #58 $50K Poker Players Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 14
+players = ['YOCKEY', 'BREWER', 'NEGREANU']
+finishing_stacks = [12725000, 6975000, 6950000]
+_time = '0:33:24'
+
+[15]
+variant = 'PO'
+ante_trimming_status = false
+antes = [0, 150000, 0]
+blinds_or_straddles = [75000, 150000, 0]
+min_bet = 150000
+starting_stacks = [6975000, 6950000, 12725000]
+actions = ['d dh p1 AcKdJc5h', 'd dh p2 7s7d4d3h', 'd dh p3 Th7c4h3d', 'p3 f', 'p1 cbr 450000', 'p2 cc', 'd db JsQd5c', 'p1 cbr 350000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #58 $50K Poker Players Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 15
+players = ['BREWER', 'NEGREANU', 'YOCKEY']
+finishing_stacks = [7575000, 6350000, 12725000]
+_time = '0:35:58'
+
+[16]
+variant = 'PO'
+ante_trimming_status = false
+antes = [0, 150000, 0]
+blinds_or_straddles = [75000, 150000, 0]
+min_bet = 150000
+starting_stacks = [6350000, 12725000, 7575000]
+actions = ['d dh p1 ThTc7d6d', 'd dh p2 AsKd8h4d', 'd dh p3 KhQcTd9c', 'p3 cc', 'p1 cc', 'p2 cc', 'd db Ah5h6c', 'p1 cc', 'p2 cc', 'p3 cc', 'd db 3d', 'p1 cc', 'p2 cbr 150000', 'p3 f', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #58 $50K Poker Players Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 16
+players = ['NEGREANU', 'YOCKEY', 'BREWER']
+finishing_stacks = [6200000, 13025000, 7425000]
+_time = '0:37:10'
+
+[17]
+variant = 'FT'
+ante_trimming_status = false
+antes = [0, 0, 0]
+blinds_or_straddles = [125000, 250000, 0]
+small_bet = 250000
+big_bet = 500000
+starting_stacks = [13025000, 7425000, 6200000]
+actions = ['d dh p1 Jc7s', 'd dh p2 Qh6d', 'd dh p3 Ah2s', 'p3 cbr 500000', 'p1 f', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #58 $50K Poker Players Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 17
+players = ['YOCKEY', 'BREWER', 'NEGREANU']
+finishing_stacks = [12900000, 7175000, 6575000]
+_time = '0:39:26'
+
+[18]
+variant = 'FT'
+ante_trimming_status = false
+antes = [0, 0, 0]
+blinds_or_straddles = [125000, 250000, 0]
+small_bet = 250000
+big_bet = 500000
+starting_stacks = [7175000, 6575000, 12900000]
+actions = ['d dh p1 4h4c', 'd dh p2 QhQc', 'd dh p3 As2s', 'p3 cbr 500000', 'p1 cc', 'p2 cbr 750000', 'p3 cc', 'p1 cc', 'd db 5h6c5s', 'p1 cc', 'p2 cbr 250000', 'p3 cc', 'p1 cc', 'd db 6h', 'p1 cc', 'p2 cbr 500000', 'p3 cc', 'p1 f', 'd db 9h', 'p2 cbr 500000', 'p3 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #58 $50K Poker Players Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 18
+players = ['BREWER', 'NEGREANU', 'YOCKEY']
+finishing_stacks = [6175000, 9075000, 11400000]
+_time = '0:40:08'
+
+[19]
+variant = 'FT'
+ante_trimming_status = false
+antes = [0, 0, 0]
+blinds_or_straddles = [125000, 250000, 0]
+small_bet = 250000
+big_bet = 500000
+starting_stacks = [9075000, 11400000, 6175000]
+actions = ['d dh p1 Tc5h', 'd dh p2 8d7c', 'd dh p3 6c2s', 'p3 f', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #58 $50K Poker Players Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 19
+players = ['NEGREANU', 'YOCKEY', 'BREWER']
+finishing_stacks = [8950000, 11525000, 6175000]
+_time = '0:43:14'
+
+[20]
+variant = 'FT'
+ante_trimming_status = false
+antes = [0, 0, 0]
+blinds_or_straddles = [125000, 250000, 0]
+small_bet = 250000
+big_bet = 500000
+starting_stacks = [11525000, 6175000, 8950000]
+actions = ['d dh p1 QdJs', 'd dh p2 Kh3s', 'd dh p3 7c6d', 'p3 f', 'p1 cbr 500000', 'p2 cc', 'd db 7h6c6s', 'p1 cbr 250000', 'p2 cc', 'd db Jc', 'p1 cbr 500000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #58 $50K Poker Players Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 20
+players = ['YOCKEY', 'BREWER', 'NEGREANU']
+finishing_stacks = [12275000, 5425000, 8950000]
+_time = '0:44:00'
+
+[21]
+variant = 'FT'
+ante_trimming_status = false
+antes = [0, 0, 0]
+blinds_or_straddles = [125000, 250000, 0]
+small_bet = 250000
+big_bet = 500000
+starting_stacks = [5425000, 8950000, 12275000]
+actions = ['d dh p1 6h5h', 'd dh p2 Ad3h', 'd dh p3 7c2c', 'p3 f', 'p1 cbr 500000', 'p2 cc', 'd db JhQh8h', 'p1 cbr 250000', 'p2 cc', 'd db 3c', 'p1 cbr 500000', 'p2 cc', 'd db 4c', 'p1 cbr 500000', 'p2 cc', 'p1 sm 6h5h', 'p2 sm']
+event = 'WSOP 2024 Bracelet Events ｜ Event #58 $50K Poker Players Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 21
+players = ['BREWER', 'NEGREANU', 'YOCKEY']
+finishing_stacks = [7175000, 7200000, 12275000]
+_time = '0:45:12'
+
+[22]
+variant = 'FT'
+ante_trimming_status = false
+antes = [0, 0, 0]
+blinds_or_straddles = [125000, 250000, 0]
+small_bet = 250000
+big_bet = 500000
+starting_stacks = [7200000, 12275000, 7175000]
+actions = ['d dh p1 Kh5s', 'd dh p2 Jh2h', 'd dh p3 Qs2s', 'p3 f', 'p1 cc', 'p2 cc', 'd db Td9d5h', 'p1 cbr 250000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #58 $50K Poker Players Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 22
+players = ['NEGREANU', 'YOCKEY', 'BREWER']
+finishing_stacks = [7450000, 12025000, 7175000]
+_time = '0:47:16'
+
+[23]
+variant = 'FT'
+ante_trimming_status = false
+antes = [0, 0, 0]
+blinds_or_straddles = [125000, 250000, 0]
+small_bet = 250000
+big_bet = 500000
+starting_stacks = [12025000, 7175000, 7450000]
+actions = ['d dh p1 7s5c', 'd dh p2 Ah8d', 'd dh p3 9s9d', 'p3 cbr 500000', 'p1 f', 'p2 cc', 'd db Jh2d5h', 'p2 cc', 'p3 cbr 250000', 'p2 cc', 'd db Th', 'p2 cc', 'p3 cbr 500000', 'p2 cc', 'd db Ts', 'p2 cc', 'p3 cbr 500000', 'p2 cc', 'p3 sm 9s9d', 'p2 sm']
+event = 'WSOP 2024 Bracelet Events ｜ Event #58 $50K Poker Players Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 23
+players = ['YOCKEY', 'BREWER', 'NEGREANU']
+finishing_stacks = [11900000, 5425000, 9325000]
+_time = '0:48:20'
+
+[24]
+variant = 'N2L1D'
+ante_trimming_status = false
+antes = [0, 225000, 0]
+blinds_or_straddles = [75000, 150000, 0]
+min_bet = 150000
+starting_stacks = [5425000, 9325000, 11900000]
+actions = ['d dh p1 Qh9s7h6c4d', 'd dh p2 QcJh8s6s5c', 'd dh p3 Ah9c4h2s2d', 'p3 cbr 300000', 'p1 cc', 'p2 f', 'p1 sd Qh', 'p3 sd Ah2s', 'd dh p1 Kh', 'd dh p3 KsJd', 'p1 cbr 150000', 'p3 cc', 'p1 sm 9s7h6c4dKh', 'p3 sm']
+event = 'WSOP 2024 Bracelet Events ｜ Event #58 $50K Poker Players Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 24
+players = ['BREWER', 'NEGREANU', 'YOCKEY']
+finishing_stacks = [6250000, 8950000, 11450000]
+_time = '0:51:58'
+
+[25]
+variant = 'N2L1D'
+ante_trimming_status = false
+antes = [0, 225000, 0]
+blinds_or_straddles = [75000, 150000, 0]
+min_bet = 150000
+starting_stacks = [8950000, 11450000, 6250000]
+actions = ['d dh p1 KhJh9h7d2d', 'd dh p2 KcQs7h5c3h', 'd dh p3 KsTh6d3s3c', 'p3 f', 'p1 cc', 'p2 cbr 450000', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #58 $50K Poker Players Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 25
+players = ['NEGREANU', 'YOCKEY', 'BREWER']
+finishing_stacks = [8800000, 11600000, 6250000]
+_time = '0:55:16'
+
+[26]
+variant = 'N2L1D'
+ante_trimming_status = false
+antes = [0, 225000, 0]
+blinds_or_straddles = [75000, 150000, 0]
+min_bet = 150000
+starting_stacks = [11600000, 6250000, 8800000]
+actions = ['d dh p1 Ad8h7d6h3h', 'd dh p2 Qc9c7s5h2s', 'd dh p3 KsJcTs3s3d', 'p3 f', 'p1 cbr 475000', 'p2 cc', 'p1 sd Ad', 'p2 sd Qc', 'd dh p1 2d', 'd dh p2 Js', 'p1 cbr 1250000', 'p2 cc', 'p1 sm 8h7d6h3h2d', 'p2 sm']
+event = 'WSOP 2024 Bracelet Events ｜ Event #58 $50K Poker Players Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 26
+players = ['YOCKEY', 'BREWER', 'NEGREANU']
+finishing_stacks = [13550000, 4300000, 8800000]
+_time = '0:56:12'
+
+[27]
+variant = 'N2L1D'
+ante_trimming_status = false
+antes = [0, 225000, 0]
+blinds_or_straddles = [75000, 150000, 0]
+min_bet = 150000
+starting_stacks = [4300000, 8800000, 13550000]
+actions = ['d dh p1 KdTh8d2s2h', 'd dh p2 QhJc9h7d3s', 'd dh p3 Qd9d9c8s6s', 'p3 f', 'p1 cc', 'p2 cbr 500000', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #58 $50K Poker Players Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 27
+players = ['BREWER', 'NEGREANU', 'YOCKEY']
+finishing_stacks = [4150000, 8950000, 13550000]
+_time = '0:59:00'
+
+[28]
+variant = 'N2L1D'
+ante_trimming_status = false
+antes = [0, 225000, 0]
+blinds_or_straddles = [75000, 150000, 0]
+min_bet = 150000
+starting_stacks = [8950000, 13550000, 4150000]
+actions = ['d dh p1 AdQdTh6s2s', 'd dh p2 AcTc7c6c5h', 'd dh p3 ??????????', 'p3 f', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #58 $50K Poker Players Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 28
+players = ['NEGREANU', 'YOCKEY', 'BREWER']
+finishing_stacks = [8875000, 13625000, 4150000]
+_time = '1:00:06'
+
+[29]
+variant = 'N2L1D'
+ante_trimming_status = false
+antes = [0, 225000, 0]
+blinds_or_straddles = [75000, 150000, 0]
+min_bet = 150000
+starting_stacks = [13625000, 4150000, 8875000]
+actions = ['d dh p1 JcTc7c6s4s', 'd dh p2 ??????????', 'd dh p3 QhTh9h3s2s', 'p3 cbr 400000', 'p1 cbr 1500000', 'p2 f', 'p3 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #58 $50K Poker Players Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 29
 players = ['YOCKEY', 'BREWER', 'NEGREANU']
 finishing_stacks = [14400000, 3775000, 8475000]
 _time = '1:01:10'
 
-[7]
+[30]
 variant = 'F7S/8'
 ante_trimming_status = false
 antes = [50000, 50000, 50000]
@@ -121,12 +549,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 7
+hand = 30
 players = ['YOCKEY', 'BREWER', 'NEGREANU']
 finishing_stacks = [14350000, 3650000, 8650000]
 _time = '1:02:36'
 
-[8]
+[31]
 variant = 'F7S/8'
 ante_trimming_status = false
 antes = [50000, 50000, 50000]
@@ -140,12 +568,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 8
+hand = 31
 players = ['YOCKEY', 'BREWER', 'NEGREANU']
 finishing_stacks = [14225000, 3825000, 8600000]
-_time = '1:03:00'
+_time = '1:03:34'
 
-[9]
+[32]
 variant = 'F7S/8'
 ante_trimming_status = false
 antes = [50000, 50000, 50000]
@@ -153,18 +581,18 @@ bring_in = 75000
 small_bet = 250000
 big_bet = 500000
 starting_stacks = [14225000, 3825000, 8600000]
-actions = ['d dh p1 5c4s3d', 'd dh p2 ????4c', 'd dh p3 Kd2s2h', 'p3 pb', 'p1 cbr 250000', 'p2 f', 'p3 cc', 'd dh p1 9c', 'd dh p3 6d', 'p1 cc', 'p3 cbr 250000', 'p1 cc', 'd dh p1 2c', 'd dh p3 Tc', 'p3 cc', 'p1 cbr 500000', 'p3 cc', 'd dh p1 9d', 'd dh p3 Th', 'p3 cbr 500000', 'p1 cc', 'd dh p1 2d', 'd dh p3 9h', 'p3 cc', 'p1 cc', 'p3 sm Kd2s2h6dTcTh9h', 'p1 sm']
+actions = ['d dh p1 5c4s3d', 'd dh p2 Kc7s4c', 'd dh p3 Kd2s2h', 'p3 pb', 'p1 cbr 250000', 'p2 f', 'p3 cc', 'd dh p1 9c', 'd dh p3 6d', 'p1 cc', 'p3 cbr 250000', 'p1 cc', 'd dh p1 2c', 'd dh p3 Tc', 'p3 cc', 'p1 cbr 500000', 'p3 cc', 'd dh p1 9d', 'd dh p3 Th', 'p3 cbr 500000', 'p1 cc', 'd dh p1 2d', 'd dh p3 9h', 'p3 cc', 'p1 cc', 'p3 sm Kd2s2h6dTcTh9h', 'p1 sm']
 event = 'WSOP 2024 Bracelet Events ｜ Event #58 $50K Poker Players Championship'
 city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 9
+hand = 32
 players = ['YOCKEY', 'BREWER', 'NEGREANU']
 finishing_stacks = [12675000, 3775000, 10200000]
 _time = '1:04:06'
 
-[10]
+[33]
 variant = 'F7S/8'
 ante_trimming_status = false
 antes = [50000, 50000, 50000]
@@ -178,12 +606,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 10
+hand = 33
 players = ['YOCKEY', 'BREWER', 'NEGREANU']
 finishing_stacks = [12550000, 3725000, 10375000]
 _time = '1:06:18'
 
-[11]
+[34]
 variant = 'F7S/8'
 ante_trimming_status = false
 antes = [50000, 50000, 50000]
@@ -197,12 +625,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 11
+hand = 34
 players = ['YOCKEY', 'BREWER', 'NEGREANU']
 finishing_stacks = [12425000, 3900000, 10325000]
 _time = '1:07:06'
 
-[12]
+[35]
 variant = 'F7S/8'
 ante_trimming_status = false
 antes = [50000, 50000, 50000]
@@ -216,12 +644,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 12
+hand = 35
 players = ['YOCKEY', 'BREWER', 'NEGREANU']
 finishing_stacks = [12600000, 3850000, 10200000]
 _time = '1:08:06'
 
-[13]
+[36]
 variant = 'F7S/8'
 ante_trimming_status = false
 antes = [50000, 50000, 50000]
@@ -235,12 +663,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 13
+hand = 36
 players = ['YOCKEY', 'BREWER', 'NEGREANU']
 finishing_stacks = [12550000, 3800000, 10300000]
 _time = '1:09:46'
 
-[14]
+[37]
 variant = 'F2L3D'
 ante_trimming_status = false
 antes = [0, 0, 0]
@@ -248,18 +676,18 @@ blinds_or_straddles = [125000, 250000, 0]
 small_bet = 250000
 big_bet = 500000
 starting_stacks = [3800000, 10300000, 12550000]
-actions = ['d dh p1 KdTc9s6s3c', 'd dh p2 Kh8d8c5s4c', 'd dh p3 QsQhQd9h??', 'p3 f', 'p1 cbr 500000', 'p2 cc', 'p1 sd KdTc9s', 'p2 sd Kh8c', 'd dh p1 Td7c??', 'd dh p2 8h??', 'p1 cc', 'p2 cbr 250000', 'p1 cbr 500000', 'p2 cc', 'p1 sd Td', 'p2 sd ??', 'd dh p1 6h', 'd dh p2 ??', 'p1 cc', 'p2 cc', 'p1 sd 6h', 'p2 sd 8h', 'd dh p1 ??', 'd dh p2 4h', 'p1 cc', 'p2 cc', 'p1 sm', 'p2 sm']
+actions = ['d dh p1 KdTc9s6s3c', 'd dh p2 Kh8d8c5s4c', 'd dh p3 QsQhQd9h3d', 'p3 f', 'p1 cbr 500000', 'p2 cc', 'p1 sd KdTc9s', 'p2 sd Kh8c', 'd dh p1 Td7c2s', 'd dh p2 8h2c', 'p1 cc', 'p2 cbr 250000', 'p1 cbr 500000', 'p2 cc', 'p1 sd Td', 'p2 sd 8h', 'd dh p1 6h', 'd dh p2 ??', 'p1 cc', 'p2 cc', 'p1 sd 6h', 'p2 sd ??', 'd dh p1 2d', 'd dh p2 4h', 'p1 cc', 'p2 cc', 'p1 sm 6s3c7c2s2d', 'p2 sm']
 event = 'WSOP 2024 Bracelet Events ｜ Event #58 $50K Poker Players Championship'
 city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 14
+hand = 37
 players = ['BREWER', 'NEGREANU', 'YOCKEY']
-finishing_stacks = [2800000, 9300000, 12550000]
+finishing_stacks = [4800000, 9300000, 12550000]
 _time = '1:10:36'
 
-[15]
+[38]
 variant = 'F2L3D'
 ante_trimming_status = false
 antes = [0, 0, 0]
@@ -267,18 +695,18 @@ blinds_or_straddles = [125000, 250000, 0]
 small_bet = 250000
 big_bet = 500000
 starting_stacks = [9300000, 12550000, 4800000]
-actions = ['d dh p1 JhTsTd9d??', 'd dh p2 Kc9s8s8h??', 'd dh p3 ??????????', 'p3 cbr 500000', 'p1 f', 'p2 f']
+actions = ['d dh p1 JhTsTd9d3d', 'd dh p2 Kc9s8s8h4h', 'd dh p3 ??????????', 'p3 cbr 500000', 'p1 f', 'p2 f']
 event = 'WSOP 2024 Bracelet Events ｜ Event #58 $50K Poker Players Championship'
 city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 15
+hand = 38
 players = ['NEGREANU', 'YOCKEY', 'BREWER']
 finishing_stacks = [9175000, 12300000, 5175000]
 _time = '1:12:48'
 
-[16]
+[39]
 variant = 'F2L3D'
 ante_trimming_status = false
 antes = [0, 0, 0]
@@ -286,18 +714,18 @@ blinds_or_straddles = [125000, 250000, 0]
 small_bet = 250000
 big_bet = 500000
 starting_stacks = [12300000, 5175000, 9175000]
-actions = ['d dh p1 AcQs8s5d??', 'd dh p2 AdKsKd9d??', 'd dh p3 ThTd7s6c??', 'p3 f', 'p1 cbr 500000', 'p2 f']
+actions = ['d dh p1 AcQs8s5d4d', 'd dh p2 AdKsKd9d5h', 'd dh p3 ThTd7s6c5c', 'p3 f', 'p1 cbr 500000', 'p2 f']
 event = 'WSOP 2024 Bracelet Events ｜ Event #58 $50K Poker Players Championship'
 city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 16
+hand = 39
 players = ['YOCKEY', 'BREWER', 'NEGREANU']
 finishing_stacks = [12550000, 4925000, 9175000]
 _time = '1:13:48'
 
-[17]
+[40]
 variant = 'F2L3D'
 ante_trimming_status = false
 antes = [0, 0, 0]
@@ -305,18 +733,18 @@ blinds_or_straddles = [125000, 250000, 0]
 small_bet = 250000
 big_bet = 500000
 starting_stacks = [4925000, 9175000, 12550000]
-actions = ['d dh p1 AcKd??????', 'd dh p2 AsTh8h5h??', 'd dh p3 Ks5d4c2h??', 'p3 cbr 500000', 'p1 f', 'p2 cc', 'p2 sd AsTh', 'p3 sd Ks??', 'd dh p2 7c6d', 'd dh p3 Ts9c', 'p2 cbr 250000', 'p3 cc', 'p2 sd', 'p3 sd Ts9c', 'd dh p3 8c5c', 'p2 cbr 500000', 'p3 cc', 'p2 sd', 'p3 sd 5d', 'd dh p3 6h', 'p2 cc', 'p3 cbr 500000', 'p2 cc', 'p3 sm 4c2h8c5c6h', 'p2 sm']
+actions = ['d dh p1 AcKdQsQd4d', 'd dh p2 AsTh8h5h3c', 'd dh p3 Ks5d4c2h2d', 'p3 cbr 500000', 'p1 f', 'p2 cc', 'p2 sd AsTh', 'p3 sd Ks2d', 'd dh p2 7c6d', 'd dh p3 Ts9c', 'p2 cbr 250000', 'p3 cc', 'p2 sd', 'p3 sd Ts9c', 'd dh p3 8c5c', 'p2 cbr 500000', 'p3 cc', 'p2 sd', 'p3 sd 5d', 'd dh p3 6h', 'p2 cc', 'p3 cbr 500000', 'p2 cc', 'p3 sm 4c2h8c5c6h', 'p2 sm']
 event = 'WSOP 2024 Bracelet Events ｜ Event #58 $50K Poker Players Championship'
 city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 17
+hand = 40
 players = ['BREWER', 'NEGREANU', 'YOCKEY']
 finishing_stacks = [4800000, 7425000, 14425000]
 _time = '1:14:42'
 
-[18]
+[41]
 variant = 'F2L3D'
 ante_trimming_status = false
 antes = [0, 0, 0]
@@ -324,18 +752,18 @@ blinds_or_straddles = [125000, 250000, 0]
 small_bet = 250000
 big_bet = 500000
 starting_stacks = [7425000, 14425000, 4800000]
-actions = ['d dh p1 AsKdJs8s8h', 'd dh p2 Ah9h9d8d??', 'd dh p3 AdTs8c4d??', 'p3 cbr 500000', 'p1 f', 'p2 f']
+actions = ['d dh p1 AsKsJs8s8h', 'd dh p2 Ah9h9d8d5c', 'd dh p3 AdTs8c4d2d', 'p3 cbr 500000', 'p1 f', 'p2 f']
 event = 'WSOP 2024 Bracelet Events ｜ Event #58 $50K Poker Players Championship'
 city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 18
+hand = 41
 players = ['NEGREANU', 'YOCKEY', 'BREWER']
 finishing_stacks = [7300000, 14175000, 5175000]
 _time = '1:17:36'
 
-[19]
+[42]
 variant = 'F2L3D'
 ante_trimming_status = false
 antes = [0, 0, 0]
@@ -343,18 +771,18 @@ blinds_or_straddles = [125000, 250000, 0]
 small_bet = 250000
 big_bet = 500000
 starting_stacks = [14175000, 5175000, 7300000]
-actions = ['d dh p1 KsQs8d????', 'd dh p2 KhJhTc9d??', 'd dh p3 QcTh8h7d??', 'p3 cbr 500000', 'p1 f', 'p2 f']
+actions = ['d dh p1 KsQs8d7h6c', 'd dh p2 KhJhTc9d3h', 'd dh p3 QcTh8h7d3s', 'p3 cbr 500000', 'p1 f', 'p2 f']
 event = 'WSOP 2024 Bracelet Events ｜ Event #58 $50K Poker Players Championship'
 city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 19
+hand = 42
 players = ['YOCKEY', 'BREWER', 'NEGREANU']
 finishing_stacks = [14050000, 4925000, 7675000]
 _time = '1:18:30'
 
-[20]
+[43]
 variant = 'F2L3D'
 ante_trimming_status = false
 antes = [0, 0, 0]
@@ -362,18 +790,18 @@ blinds_or_straddles = [125000, 250000, 0]
 small_bet = 250000
 big_bet = 500000
 starting_stacks = [4925000, 7675000, 14050000]
-actions = ['d dh p1 9d8d6d5s??', 'd dh p2 Kc9c4d3s??', 'd dh p3 AsQc9s????', 'p3 f', 'p1 cbr 500000', 'p2 cc', 'p1 sd 9d', 'p2 sd Kc9c??', 'd dh p1 4h', 'd dh p2 5h3h??', 'p1 cbr 250000', 'p2 cbr 500000', 'p1 cbr 750000', 'p2 cc', 'p1 sd', 'p2 sd 3s', 'd dh p2 Jh', 'p1 cbr 500000', 'p2 cc', 'p1 sd', 'p2 sd Jh', 'd dh p2 6s', 'p1 cbr 500000', 'p2 f']
+actions = ['d dh p1 9d8d6d5s2s', 'd dh p2 Kc9c4d3s3d', 'd dh p3 AsQc9s3c2h', 'p3 f', 'p1 cbr 500000', 'p2 cc', 'p1 sd 9d', 'p2 sd Kc9c3d', 'd dh p1 4h', 'd dh p2 5h3h2d', 'p1 cbr 250000', 'p2 cbr 500000', 'p1 cbr 750000', 'p2 cc', 'p1 sd', 'p2 sd 3s', 'd dh p2 Jh', 'p1 cbr 500000', 'p2 cc', 'p1 sd', 'p2 sd Jh', 'd dh p2 6s', 'p1 cbr 500000', 'p2 f']
 event = 'WSOP 2024 Bracelet Events ｜ Event #58 $50K Poker Players Championship'
 city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 20
+hand = 43
 players = ['BREWER', 'NEGREANU', 'YOCKEY']
 finishing_stacks = [6675000, 5925000, 14050000]
 _time = '1:19:18'
 
-[21]
+[44]
 variant = 'NT'
 ante_trimming_status = false
 antes = [0, 225000, 0]
@@ -386,12 +814,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 21
+hand = 44
 players = ['NEGREANU', 'YOCKEY', 'BREWER']
 finishing_stacks = [5850000, 14125000, 6675000]
 _time = '1:22:18'
 
-[22]
+[45]
 variant = 'NT'
 ante_trimming_status = false
 antes = [0, 225000, 0]
@@ -404,12 +832,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 22
+hand = 45
 players = ['YOCKEY', 'BREWER', 'NEGREANU']
 finishing_stacks = [14050000, 5350000, 7250000]
 _time = '1:23:24'
 
-[23]
+[46]
 variant = 'NT'
 ante_trimming_status = false
 antes = [0, 225000, 0]
@@ -422,12 +850,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 23
+hand = 46
 players = ['BREWER', 'NEGREANU', 'YOCKEY']
 finishing_stacks = [5275000, 7825000, 13550000]
 _time = '1:27:36'
 
-[24]
+[47]
 variant = 'NT'
 ante_trimming_status = false
 antes = [0, 225000, 0]
@@ -440,12 +868,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 24
+hand = 47
 players = ['NEGREANU', 'YOCKEY', 'BREWER']
 finishing_stacks = [7525000, 15200000, 3925000]
 _time = '1:30:06'
 
-[25]
+[48]
 variant = 'NT'
 ante_trimming_status = false
 antes = [0, 225000, 0]
@@ -458,12 +886,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 25
+hand = 48
 players = ['YOCKEY', 'BREWER', 'NEGREANU']
 finishing_stacks = [15050000, 4075000, 7525000]
 _time = '1:37:42'
 
-[26]
+[49]
 variant = 'NT'
 ante_trimming_status = false
 antes = [0, 225000, 0]
@@ -476,12 +904,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 26
+hand = 49
 players = ['BREWER', 'NEGREANU', 'YOCKEY']
 finishing_stacks = [4800000, 7150000, 14700000]
 _time = '1:39:06'
 
-[27]
+[50]
 variant = 'NT'
 ante_trimming_status = false
 antes = [0, 225000, 0]
@@ -494,12 +922,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 27
+hand = 50
 players = ['NEGREANU', 'YOCKEY', 'BREWER']
 finishing_stacks = [7975000, 13875000, 4800000]
 _time = '1:40:24'
 
-[28]
+[51]
 variant = 'F7S'
 ante_trimming_status = false
 antes = [50000, 50000, 50000]
@@ -513,12 +941,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 28
+hand = 51
 players = ['YOCKEY', 'BREWER', 'NEGREANU']
 finishing_stacks = [13750000, 4975000, 7925000]
-_time = '1:43:10'
+_time = '1:43:12'
 
-[29]
+[52]
 variant = 'F7S'
 ante_trimming_status = false
 antes = [50000, 50000, 50000]
@@ -532,12 +960,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 29
+hand = 52
 players = ['YOCKEY', 'BREWER', 'NEGREANU']
 finishing_stacks = [13625000, 4925000, 8100000]
-_time = '1:44:04'
+_time = '1:43:36'
 
-[30]
+[53]
 variant = 'F7S'
 ante_trimming_status = false
 antes = [50000, 50000, 50000]
@@ -551,12 +979,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 30
+hand = 53
 players = ['YOCKEY', 'BREWER', 'NEGREANU']
 finishing_stacks = [11075000, 4875000, 10700000]
-_time = '1:44:36'
+_time = '1:44:12'
 
-[31]
+[54]
 variant = 'F7S'
 ante_trimming_status = false
 antes = [50000, 50000, 50000]
@@ -570,12 +998,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 31
+hand = 54
 players = ['YOCKEY', 'BREWER', 'NEGREANU']
 finishing_stacks = [11025000, 3325000, 12300000]
-_time = '1:47:22'
+_time = '1:46:48'
 
-[32]
+[55]
 variant = 'F7S'
 ante_trimming_status = false
 antes = [50000, 50000, 50000]
@@ -589,12 +1017,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 32
+hand = 55
 players = ['YOCKEY', 'BREWER', 'NEGREANU']
 finishing_stacks = [10900000, 3275000, 12475000]
 _time = '1:49:18'
 
-[33]
+[56]
 variant = 'F7S'
 ante_trimming_status = false
 antes = [50000, 50000, 50000]
@@ -602,18 +1030,18 @@ bring_in = 75000
 small_bet = 250000
 big_bet = 500000
 starting_stacks = [10900000, 3275000, 12475000]
-actions = ['d dh p1 4s3h5c', 'd dh p2 ??????', 'd dh p3 9s5dTh', 'p1 pb', 'p2 f', 'p3 cbr 250000', 'p1 cc', 'd dh p1 As', 'd dh p3 6s', 'p1 cbr 250000', 'p3 f']
+actions = ['d dh p1 4s3h5c', 'd dh p2 Jh9c5s', 'd dh p3 9s5dTh', 'p1 pb', 'p2 f', 'p3 cbr 250000', 'p1 cc', 'd dh p1 As', 'd dh p3 6s', 'p1 cbr 250000', 'p3 f']
 event = 'WSOP 2024 Bracelet Events ｜ Event #58 $50K Poker Players Championship'
 city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 33
+hand = 56
 players = ['YOCKEY', 'BREWER', 'NEGREANU']
 finishing_stacks = [11250000, 3225000, 12175000]
-_time = '1:49:54'
+_time = '1:49:30'
 
-[34]
+[57]
 variant = 'F7S'
 ante_trimming_status = false
 antes = [50000, 50000, 50000]
@@ -621,18 +1049,18 @@ bring_in = 75000
 small_bet = 250000
 big_bet = 500000
 starting_stacks = [11250000, 3225000, 12175000]
-actions = ['d dh p1 Ks8s7c', 'd dh p2 ??????', 'd dh p3 Qc9s3c', 'p3 pb', 'p1 f', 'p2 cbr 250000', 'p3 f']
+actions = ['d dh p1 Ks8s7c', 'd dh p2 4d2dAs', 'd dh p3 Qc9s3c', 'p3 pb', 'p1 f', 'p2 cbr 250000', 'p3 f']
 event = 'WSOP 2024 Bracelet Events ｜ Event #58 $50K Poker Players Championship'
 city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 34
+hand = 57
 players = ['YOCKEY', 'BREWER', 'NEGREANU']
 finishing_stacks = [11200000, 3400000, 12050000]
-_time = '1:50:56'
+_time = '1:50:30'
 
-[35]
+[58]
 variant = 'FO/8'
 ante_trimming_status = false
 antes = [0, 0, 0]
@@ -646,12 +1074,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 35
+hand = 58
 players = ['BREWER', 'NEGREANU', 'YOCKEY']
 finishing_stacks = [3025000, 12550000, 11075000]
-_time = '1:52:16'
+_time = '1:52:12'
 
-[36]
+[59]
 variant = 'FO/8'
 ante_trimming_status = false
 antes = [0, 0, 0]
@@ -665,12 +1093,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 36
+hand = 59
 players = ['NEGREANU', 'YOCKEY', 'BREWER']
 finishing_stacks = [12800000, 10825000, 3025000]
-_time = '1:53:36'
+_time = '1:53:12'
 
-[37]
+[60]
 variant = 'FO/8'
 ante_trimming_status = false
 antes = [0, 0, 0]
@@ -678,18 +1106,18 @@ blinds_or_straddles = [125000, 250000, 0]
 small_bet = 250000
 big_bet = 500000
 starting_stacks = [10825000, 3025000, 12800000]
-actions = ['d dh p1 AsKs6d2c', 'd dh p2 ????????', 'd dh p3 Ah9d6h4c', 'p3 cbr 500000', 'p1 cbr 750000', 'p2 f', 'p3 cc', 'd db 3d3h6c', 'p1 cbr 250000', 'p3 cc', 'd db 4s', 'p1 cbr 500000', 'p3 f']
+actions = ['d dh p1 AsKs6d2c', 'd dh p2 Qc9s8h7s', 'd dh p3 Ah9d6h4c', 'p3 cbr 500000', 'p1 cbr 750000', 'p2 f', 'p3 cc', 'd db 3d3h6c', 'p1 cbr 250000', 'p3 cc', 'd db 4s', 'p1 cbr 500000', 'p3 f']
 event = 'WSOP 2024 Bracelet Events ｜ Event #58 $50K Poker Players Championship'
 city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 37
+hand = 60
 players = ['YOCKEY', 'BREWER', 'NEGREANU']
 finishing_stacks = [12075000, 2775000, 11800000]
-_time = '1:54:18'
+_time = '1:54:00'
 
-[38]
+[61]
 variant = 'FO/8'
 ante_trimming_status = false
 antes = [0, 0, 0]
@@ -703,12 +1131,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 38
+hand = 61
 players = ['NEGREANU', 'YOCKEY', 'BREWER']
 finishing_stacks = [11300000, 12575000, 2775000]
-_time = '1:57:40'
+_time = '1:57:18'
 
-[39]
+[62]
 variant = 'FO/8'
 ante_trimming_status = false
 antes = [0, 0, 0]
@@ -722,31 +1150,31 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 39
+hand = 62
 players = ['YOCKEY', 'BREWER', 'NEGREANU']
 finishing_stacks = [11575000, 5275000, 9800000]
-_time = '1:58:52'
+_time = '1:58:18'
 
-[40]
+[63]
 variant = 'FR'
 ante_trimming_status = false
 antes = [100000, 100000, 100000]
 bring_in = 100000
 small_bet = 300000
 big_bet = 600000
-starting_stacks = [11575000, 5325000, 9800000]
+starting_stacks = [11575000, 5275000, 9800000]
 actions = ['d dh p1 Qs4hAs', 'd dh p2 Jh4c3d', 'd dh p3 Kd7dTh', 'p3 pb', 'p1 cbr 300000', 'p2 cc', 'p3 f', 'd dh p1 Ts', 'd dh p2 Ks', 'p1 cbr 300000', 'p2 f']
 event = 'WSOP 2024 Bracelet Events ｜ Event #58 $50K Poker Players Championship'
 city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 40
+hand = 63
 players = ['YOCKEY', 'BREWER', 'NEGREANU']
-finishing_stacks = [12175000, 4925000, 9600000]
-_time = '2:03:20'
+finishing_stacks = [12175000, 4875000, 9600000]
+_time = '2:03:18'
 
-[41]
+[64]
 variant = 'FR'
 ante_trimming_status = false
 antes = [100000, 100000, 100000]
@@ -754,18 +1182,18 @@ bring_in = 100000
 small_bet = 300000
 big_bet = 600000
 starting_stacks = [12175000, 4925000, 9600000]
-actions = ['d dh p1 ??????', 'd dh p2 8h6h4h', 'd dh p3 Qc8s7d', 'p3 pb', 'p1 f', 'p2 cbr 300000', 'p3 f']
+actions = ['d dh p1 Qh2c2h', 'd dh p2 8h6h4h', 'd dh p3 Qc8s7d', 'p3 pb', 'p1 f', 'p2 cbr 300000', 'p3 f']
 event = 'WSOP 2024 Bracelet Events ｜ Event #58 $50K Poker Players Championship'
 city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 41
+hand = 64
 players = ['YOCKEY', 'BREWER', 'NEGREANU']
 finishing_stacks = [12075000, 5225000, 9400000]
 _time = '2:04:12'
 
-[42]
+[65]
 variant = 'FR'
 ante_trimming_status = false
 antes = [100000, 100000, 100000]
@@ -779,12 +1207,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 42
+hand = 65
 players = ['YOCKEY', 'BREWER', 'NEGREANU']
 finishing_stacks = [11675000, 5025000, 10000000]
-_time = '2:04:50'
+_time = '2:04:24'
 
-[43]
+[66]
 variant = 'FR'
 ante_trimming_status = false
 antes = [100000, 100000, 100000]
@@ -798,12 +1226,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 43
+hand = 66
 players = ['YOCKEY', 'BREWER', 'NEGREANU']
 finishing_stacks = [11575000, 4825000, 10300000]
-_time = '2:05:42'
+_time = '2:05:18'
 
-[44]
+[67]
 variant = 'FR'
 ante_trimming_status = false
 antes = [100000, 100000, 100000]
@@ -817,12 +1245,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 44
+hand = 67
 players = ['YOCKEY', 'BREWER', 'NEGREANU']
 finishing_stacks = [11175000, 5325000, 10200000]
-_time = '2:06:20'
+_time = '2:05:54'
 
-[45]
+[68]
 variant = 'FR'
 ante_trimming_status = false
 antes = [100000, 100000, 100000]
@@ -836,12 +1264,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 45
+hand = 68
 players = ['YOCKEY', 'BREWER', 'NEGREANU']
 finishing_stacks = [10975000, 5225000, 10500000]
-_time = '2:07:14'
+_time = '2:06:54'
 
-[46]
+[69]
 variant = 'FR'
 ante_trimming_status = false
 antes = [100000, 100000, 100000]
@@ -855,30 +1283,30 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 46
+hand = 69
 players = ['YOCKEY', 'BREWER', 'NEGREANU']
 finishing_stacks = [11475000, 5125000, 10100000]
-_time = '2:07:54'
+_time = '2:07:24'
 
-[47]
+[70]
 variant = 'PO'
 ante_trimming_status = false
 antes = [0, 150000, 0]
 blinds_or_straddles = [100000, 150000, 0]
 min_bet = 150000
 starting_stacks = [5125000, 10100000, 11475000]
-actions = ['d dh p1 JsTh8h3s', 'd dh p2 KcTc8c7s', 'd dh p3 ????????', 'p3 f', 'p1 cbr 450000', 'p2 cc', 'd db 2sQh6h', 'p1 cbr 350000', 'p2 f']
+actions = ['d dh p1 JsTh8h3s', 'd dh p2 KcTc8c7s', 'd dh p3 KdJc3c2h', 'p3 f', 'p1 cbr 450000', 'p2 cc', 'd db 2sQh6h', 'p1 cbr 350000', 'p2 f']
 event = 'WSOP 2024 Bracelet Events ｜ Event #58 $50K Poker Players Championship'
 city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 47
+hand = 70
 players = ['BREWER', 'NEGREANU', 'YOCKEY']
 finishing_stacks = [5725000, 9500000, 11475000]
-_time = '2:08:56'
+_time = '2:08:24'
 
-[48]
+[71]
 variant = 'PO'
 ante_trimming_status = false
 antes = [0, 150000, 0]
@@ -891,12 +1319,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 48
+hand = 71
 players = ['NEGREANU', 'YOCKEY', 'BREWER']
 finishing_stacks = [9050000, 11925000, 5725000]
-_time = '2:10:08'
+_time = '2:09:36'
 
-[49]
+[72]
 variant = 'PO'
 ante_trimming_status = false
 antes = [0, 150000, 0]
@@ -909,12 +1337,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 49
+hand = 72
 players = ['YOCKEY', 'BREWER', 'NEGREANU']
 finishing_stacks = [11775000, 5875000, 9050000]
-_time = '2:11:22'
+_time = '2:10:54'
 
-[50]
+[73]
 variant = 'PO'
 ante_trimming_status = false
 antes = [0, 150000, 0]
@@ -927,30 +1355,30 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 50
+hand = 73
 players = ['BREWER', 'NEGREANU', 'YOCKEY']
 finishing_stacks = [5775000, 9850000, 11075000]
-_time = '2:12:14'
+_time = '2:11:48'
 
-[51]
+[74]
 variant = 'PO'
 ante_trimming_status = false
 antes = [0, 150000, 0]
 blinds_or_straddles = [100000, 150000, 0]
 min_bet = 150000
 starting_stacks = [9850000, 11075000, 5775000]
-actions = ['d dh p1 Ac8s3h2h', 'd dh p2 Kc9c7c5c', 'd dh p3 ????????', 'p3 f', 'p1 cc', 'p2 cc', 'd db Ah5s5d', 'p1 cc', 'p2 cc', 'd db 7h', 'p1 cc', 'p2 cbr 350000', 'p1 cc', 'd db 6d', 'p1 cc', 'p2 cbr 1150000', 'p1 f']
+actions = ['d dh p1 Ac8s3h2h', 'd dh p2 Kc9c7c5c', 'd dh p3 Jc9h7d4h', 'p3 f', 'p1 cc', 'p2 cc', 'd db Ah5s5d', 'p1 cc', 'p2 cc', 'd db 7h', 'p1 cc', 'p2 cbr 350000', 'p1 cc', 'd db 6d', 'p1 cc', 'p2 cbr 1150000', 'p1 f']
 event = 'WSOP 2024 Bracelet Events ｜ Event #58 $50K Poker Players Championship'
 city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 51
+hand = 74
 players = ['NEGREANU', 'YOCKEY', 'BREWER']
 finishing_stacks = [9350000, 11575000, 5775000]
-_time = '2:14:30'
+_time = '2:14:06'
 
-[52]
+[75]
 variant = 'PO'
 ante_trimming_status = false
 antes = [0, 150000, 0]
@@ -963,12 +1391,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 52
+hand = 75
 players = ['YOCKEY', 'BREWER', 'NEGREANU']
 finishing_stacks = [10225000, 7125000, 9350000]
-_time = '2:17:08'
+_time = '2:16:30'
 
-[53]
+[76]
 variant = 'PO'
 ante_trimming_status = false
 antes = [0, 150000, 0]
@@ -981,12 +1409,31 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 53
+hand = 76
 players = ['BREWER', 'NEGREANU', 'YOCKEY']
 finishing_stacks = [6975000, 9500000, 10225000]
-_time = '2:20:06'
+_time = '2:19:42'
 
-[54]
+[77]
+variant = 'FT'
+ante_trimming_status = false
+antes = [0, 0, 0]
+blinds_or_straddles = [150000, 300000, 0]
+small_bet = 300000
+big_bet = 600000
+starting_stacks = [9500000, 10225000, 6975000]
+actions = ['d dh p1 AcJc', 'd dh p2 ????', 'd dh p3 8s7s', 'p3 cbr 600000', 'p1 cbr 900000', 'p2 f', 'p3 cc', 'd db Qd6s9s', 'p1 cbr 300000', 'p3 cbr 600000', 'p1 cc', 'd db 9d', 'p1 cc', 'p3 cbr 600000', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #58 $50K Poker Players Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 77
+players = ['NEGREANU', 'YOCKEY', 'BREWER']
+finishing_stacks = [8000000, 9925000, 8775000]
+_time = '2:20:42'
+
+[78]
 variant = 'FT'
 ante_trimming_status = false
 antes = [0, 0, 0]
@@ -1000,12 +1447,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 54
+hand = 78
 players = ['YOCKEY', 'BREWER', 'NEGREANU']
 finishing_stacks = [9775000, 8475000, 8450000]
-_time = '2:22:46'
+_time = '2:22:30'
 
-[55]
+[79]
 variant = 'FT'
 ante_trimming_status = false
 antes = [0, 0, 0]
@@ -1019,12 +1466,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 55
+hand = 79
 players = ['BREWER', 'NEGREANU', 'YOCKEY']
 finishing_stacks = [8325000, 9500000, 8875000]
-_time = '2:23:24'
+_time = '2:23:06'
 
-[56]
+[80]
 variant = 'FT'
 ante_trimming_status = false
 antes = [0, 0, 0]
@@ -1038,12 +1485,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 56
+hand = 80
 players = ['NEGREANU', 'YOCKEY', 'BREWER']
 finishing_stacks = [11900000, 6475000, 8325000]
-_time = '2:24:50'
+_time = '2:24:36'
 
-[57]
+[81]
 variant = 'FT'
 ante_trimming_status = false
 antes = [0, 0, 0]
@@ -1057,12 +1504,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 57
+hand = 81
 players = ['YOCKEY', 'BREWER', 'NEGREANU']
 finishing_stacks = [6325000, 8475000, 11900000]
-_time = '2:26:42'
+_time = '2:26:12'
 
-[58]
+[82]
 variant = 'FT'
 ante_trimming_status = false
 antes = [0, 0, 0]
@@ -1076,12 +1523,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 58
+hand = 82
 players = ['BREWER', 'NEGREANU', 'YOCKEY']
 finishing_stacks = [6075000, 11600000, 9025000]
 _time = '2:27:10'
 
-[59]
+[83]
 variant = 'FT'
 ante_trimming_status = false
 antes = [0, 0, 0]
@@ -1095,12 +1542,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 59
+hand = 83
 players = ['NEGREANU', 'YOCKEY', 'BREWER']
 finishing_stacks = [11900000, 8725000, 6075000]
-_time = '2:29:24'
+_time = '2:29:00'
 
-[60]
+[84]
 variant = 'FT'
 ante_trimming_status = false
 antes = [0, 0, 0]
@@ -1114,121 +1561,121 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 60
+hand = 84
 players = ['YOCKEY', 'BREWER', 'NEGREANU']
 finishing_stacks = [7525000, 8175000, 11000000]
 _time = '2:30:12'
 
-[61]
+[85]
 variant = 'N2L1D'
 ante_trimming_status = false
 antes = [0, 250000, 0]
 blinds_or_straddles = [100000, 150000, 0]
 min_bet = 150000
 starting_stacks = [8175000, 11000000, 7525000]
-actions = ['d dh p1 ??????????', 'd dh p2 KhQdTs8h??', 'd dh p3 ??????????', 'p3 f', 'p1 cc', 'p2 cc', 'p1 sd ??', 'p2 sd KhQd??', 'd dh p1 ??', 'd dh p2 Qh9s??', 'p1 cc', 'p2 cc', 'p1 sm', 'p2 sm']
+actions = ['d dh p1 ??????????', 'd dh p2 KhQdTs8h8c', 'd dh p3 AdAc7h6s6d', 'p3 f', 'p1 cc', 'p2 cc', 'p1 sd ??', 'p2 sd KhQd8c', 'd dh p1 ??', 'd dh p2 Qh9s5s', 'p1 cc', 'p2 cc', 'p1 sm', 'p2 sm Ts8hQh9s5s']
 event = 'WSOP 2024 Bracelet Events ｜ Event #58 $50K Poker Players Championship'
 city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 61
+hand = 85
 players = ['BREWER', 'NEGREANU', 'YOCKEY']
-finishing_stacks = [8025000, 10600000, 7525000]
-_time = '2:32:12'
+finishing_stacks = [8025000, 11150000, 7525000]
+_time = '2:32:06'
 
-[62]
+[86]
 variant = 'N2L1D'
 ante_trimming_status = false
 antes = [0, 250000, 0]
 blinds_or_straddles = [100000, 150000, 0]
 min_bet = 150000
 starting_stacks = [11150000, 7525000, 8025000]
-actions = ['d dh p1 ??????????', 'd dh p2 AdAcTh6h??', 'd dh p3 ??????????', 'p3 cbr 300000', 'p1 f', 'p2 cc', 'p2 sd AdAc', 'p3 sd ????', 'd dh p2 9c8h', 'd dh p3 ????', 'p2 cc', 'p3 cbr 925000', 'p2 cc', 'p3 sm', 'p2 sm']
+actions = ['d dh p1 ??????????', 'd dh p2 AdAcTh6h5d', 'd dh p3 ??????????', 'p3 cbr 300000', 'p1 f', 'p2 cc', 'p2 sd AdAc', 'p3 sd ????', 'd dh p2 9c8h', 'd dh p3 ????', 'p2 cc', 'p3 cbr 925000', 'p2 cc', 'p3 sm', 'p2 sm Th6h5d9c8h']
 event = 'WSOP 2024 Bracelet Events ｜ Event #58 $50K Poker Players Championship'
 city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 62
+hand = 86
 players = ['NEGREANU', 'YOCKEY', 'BREWER']
-finishing_stacks = [11050000, 6050000, 6800000]
-_time = '2:34:12'
+finishing_stacks = [11050000, 8850000, 6800000]
+_time = '2:34:06'
 
-[63]
+[87]
 variant = 'N2L1D'
 ante_trimming_status = false
 antes = [0, 250000, 0]
 blinds_or_straddles = [100000, 150000, 0]
 min_bet = 150000
 starting_stacks = [6400000, 11050000, 9250000]
-actions = ['d dh p1 QdJd9s5h??', 'd dh p2 TsTh9d8d4d', 'd dh p3 ??????????', 'p3 f', 'p1 cbr 500000', 'p2 cc', 'p1 sd Qd', 'p2 sd Th', 'd dh p1 5s', 'd dh p2 ??', 'p1 cc', 'p2 cbr 750000', 'p1 f']
+actions = ['d dh p1 QdJd9s5h4s', 'd dh p2 TsTh9d8d4d', 'd dh p3 AdJh7s7c2h', 'p3 f', 'p1 cbr 500000', 'p2 cc', 'p1 sd Qd', 'p2 sd Th', 'd dh p1 5s', 'd dh p2 3c', 'p1 cc', 'p2 cbr 750000', 'p1 f']
 event = 'WSOP 2024 Bracelet Events ｜ Event #58 $50K Poker Players Championship'
 city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 63
+hand = 87
 players = ['BREWER', 'NEGREANU', 'YOCKEY']
 finishing_stacks = [5900000, 11550000, 9250000]
-_time = '2:37:20'
+_time = '2:36:48'
 
-[64]
+[88]
 variant = 'N2L1D'
 ante_trimming_status = false
 antes = [0, 250000, 0]
 blinds_or_straddles = [100000, 150000, 0]
 min_bet = 150000
 starting_stacks = [11550000, 9250000, 5900000]
-actions = ['d dh p1 KhJh8h6h??', 'd dh p2 KdTc9d4s??', 'd dh p3 ??????????', 'p3 f', 'p1 cbr 450000', 'p2 f']
+actions = ['d dh p1 KhJh8h6h2h', 'd dh p2 KdTc9d4s4h', 'd dh p3 AcQcJs6d4d', 'p3 f', 'p1 cbr 450000', 'p2 f']
 event = 'WSOP 2024 Bracelet Events ｜ Event #58 $50K Poker Players Championship'
 city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 64
+hand = 88
 players = ['NEGREANU', 'YOCKEY', 'BREWER']
 finishing_stacks = [11950000, 8850000, 5900000]
-_time = '2:39:32'
+_time = '2:38:48'
 
-[65]
+[89]
 variant = 'N2L1D'
 ante_trimming_status = false
 antes = [0, 250000, 0]
 blinds_or_straddles = [100000, 150000, 0]
 min_bet = 150000
 starting_stacks = [8850000, 5900000, 11950000]
-actions = ['d dh p1 ??????????', 'd dh p2 KdKcTd6d??', 'd dh p3 AsJd9s6c??', 'p3 cbr 450000', 'p1 f', 'p2 f']
+actions = ['d dh p1 ??????????', 'd dh p2 KdKcTd6d5d', 'd dh p3 AsJd9s6c3h', 'p3 cbr 450000', 'p1 f', 'p2 f']
 event = 'WSOP 2024 Bracelet Events ｜ Event #58 $50K Poker Players Championship'
 city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 65
+hand = 89
 players = ['YOCKEY', 'BREWER', 'NEGREANU']
 finishing_stacks = [8750000, 5500000, 12450000]
 _time = '2:40:24'
 
-[66]
+[90]
 variant = 'N2L1D'
 ante_trimming_status = false
 antes = [0, 250000, 0]
 blinds_or_straddles = [100000, 150000, 0]
 min_bet = 150000
 starting_stacks = [5500000, 12450000, 8750000]
-actions = ['d dh p1 ??????????', 'd dh p2 Qs5h4c2s??', 'd dh p3 JhTc8d5c??', 'p3 cbr 350000', 'p1 f', 'p2 cc', 'p2 sd Qs2s', 'p3 sd', 'd dh p2 Ad9h', 'p2 cc', 'p3 cc', 'p2 sm', 'p3 sm']
+actions = ['d dh p1 QdJc7s6h6c', 'd dh p2 Qs5h4c2s2d', 'd dh p3 JhTc8d5c4h', 'p3 cbr 350000', 'p1 f', 'p2 cc', 'p2 sd Qs2s', 'p3 sd', 'd dh p2 Ad9h', 'p2 cc', 'p3 cc', 'p2 sm 5h4c2dAd9h', 'p3 sm JhTc8d5c4h']
 event = 'WSOP 2024 Bracelet Events ｜ Event #58 $50K Poker Players Championship'
 city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 66
+hand = 90
 players = ['BREWER', 'NEGREANU', 'YOCKEY']
-finishing_stacks = [5400000, 11850000, 8400000]
+finishing_stacks = [5400000, 11850000, 9450000]
 _time = '2:41:18'
 
-[67]
-variant = 'F7S/8'
+[91]
+variant = 'F7S'
 ante_trimming_status = false
 antes = [100000, 100000, 100000]
 bring_in = 100000
@@ -1241,13 +1688,13 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 67
+hand = 91
 players = ['YOCKEY', 'BREWER', 'NEGREANU']
 finishing_stacks = [9750000, 5300000, 11650000]
 _time = '2:44:12'
 
-[68]
-variant = 'F7S/8'
+[92]
+variant = 'F7S'
 ante_trimming_status = false
 antes = [100000, 100000, 100000]
 bring_in = 100000
@@ -1260,13 +1707,13 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 68
+hand = 92
 players = ['YOCKEY', 'BREWER', 'NEGREANU']
 finishing_stacks = [9650000, 4600000, 12450000]
 _time = '2:44:36'
 
-[69]
-variant = 'F7S/8'
+[93]
+variant = 'F7S'
 ante_trimming_status = false
 antes = [100000, 100000, 100000]
 bring_in = 100000
@@ -1279,32 +1726,32 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 69
+hand = 93
 players = ['YOCKEY', 'BREWER', 'NEGREANU']
 finishing_stacks = [9550000, 4900000, 12250000]
 _time = '2:46:18'
 
-[70]
-variant = 'F7S/8'
+[94]
+variant = 'F7S'
 ante_trimming_status = false
 antes = [100000, 100000, 100000]
 bring_in = 100000
 small_bet = 300000
 big_bet = 600000
 starting_stacks = [9550000, 4900000, 12250000]
-actions = ['d dh p1 ??????', 'd dh p2 8s7c5d', 'd dh p3 ??????', 'p2 pb', 'p3 f', 'p1 f']
+actions = ['d dh p1 KdJh5s', 'd dh p2 8s7c5d', 'd dh p3 Ks8dQc', 'p2 pb', 'p3 f', 'p1 f']
 event = 'WSOP 2024 Bracelet Events ｜ Event #58 $50K Poker Players Championship'
 city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 70
+hand = 94
 players = ['YOCKEY', 'BREWER', 'NEGREANU']
 finishing_stacks = [9450000, 5100000, 12150000]
 _time = '2:47:42'
 
-[71]
-variant = 'F7S/8'
+[95]
+variant = 'F7S'
 ante_trimming_status = false
 antes = [100000, 100000, 100000]
 bring_in = 100000
@@ -1317,12 +1764,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 71
+hand = 95
 players = ['YOCKEY', 'BREWER', 'NEGREANU']
 finishing_stacks = [12050000, 2900000, 11750000]
 _time = '2:48:30'
 
-[72]
+[96]
 variant = 'F7S/8'
 ante_trimming_status = false
 antes = [100000, 100000, 100000]
@@ -1336,12 +1783,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 72
+hand = 96
 players = ['YOCKEY', 'BREWER', 'NEGREANU']
 finishing_stacks = [11850000, 2800000, 12050000]
 _time = '2:51:46'
 
-[73]
+[97]
 variant = 'F7S/8'
 ante_trimming_status = false
 antes = [100000, 100000, 100000]
@@ -1355,12 +1802,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 73
+hand = 97
 players = ['YOCKEY', 'BREWER', 'NEGREANU']
 finishing_stacks = [11750000, 2000000, 12950000]
 _time = '2:52:00'
 
-[74]
+[98]
 variant = 'F2L3D'
 ante_trimming_status = false
 antes = [0, 0, 0]
@@ -1368,18 +1815,18 @@ blinds_or_straddles = [150000, 300000, 0]
 small_bet = 300000
 big_bet = 600000
 starting_stacks = [12950000, 11750000, 2000000]
-actions = ['d dh p1 ??????????', 'd dh p2 KsKhTd5d??', 'd dh p3 KdKc9h3c2s', 'p3 cbr 600000', 'p1 f', 'p2 cc', 'p2 sd KsKhTd', 'p3 sd KdKc9h', 'd dh p2 QsJdJc', 'd dh p3 8d6h??', 'p2 cc', 'p3 cbr 300000', 'p2 f']
+actions = ['d dh p1 QdTsTh7d4c', 'd dh p2 KsKhTd5d2c', 'd dh p3 KdKc9h3c2d', 'p3 cbr 600000', 'p1 f', 'p2 cc', 'p2 sd KsKhTd', 'p3 sd KdKc9h', 'd dh p2 QsJdJc', 'd dh p3 8d6h2s', 'p2 cc', 'p3 cbr 300000', 'p2 f']
 event = 'WSOP 2024 Bracelet Events ｜ Event #58 $50K Poker Players Championship'
 city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 74
+hand = 98
 players = ['NEGREANU', 'YOCKEY', 'BREWER']
 finishing_stacks = [12800000, 11150000, 2750000]
-_time = '2:53:54'
+_time = '2:53:36'
 
-[75]
+[99]
 variant = 'F2L3D'
 ante_trimming_status = false
 antes = [0, 0, 0]
@@ -1387,18 +1834,18 @@ blinds_or_straddles = [150000, 300000, 0]
 small_bet = 300000
 big_bet = 600000
 starting_stacks = [11150000, 2750000, 12800000]
-actions = ['d dh p1 AsKhTd6h??', 'd dh p2 ??????????', 'd dh p3 9c8h8c6c??', 'p3 cbr 600000', 'p1 f', 'p2 f']
+actions = ['d dh p1 AsKhTd6h3h', 'd dh p2 ??????????', 'd dh p3 9c8h8c6c3d', 'p3 cbr 600000', 'p1 f', 'p2 f']
 event = 'WSOP 2024 Bracelet Events ｜ Event #58 $50K Poker Players Championship'
 city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 75
+hand = 99
 players = ['YOCKEY', 'BREWER', 'NEGREANU']
 finishing_stacks = [11000000, 2450000, 13250000]
 _time = '2:55:30'
 
-[76]
+[100]
 variant = 'F2L3D'
 ante_trimming_status = false
 antes = [0, 0, 0]
@@ -1406,18 +1853,18 @@ blinds_or_straddles = [150000, 300000, 0]
 small_bet = 300000
 big_bet = 600000
 starting_stacks = [2450000, 13250000, 11000000]
-actions = ['d dh p1 KdJh6s5c3d', 'd dh p2 Qh7s6h6d??', 'd dh p3 KcJsJc9s??', 'p3 f', 'p1 cbr 600000', 'p2 cc', 'p1 sd KdJh', 'p2 sd Qh6h', 'd dh p1 2d??', 'd dh p2 Ts5s', 'p1 cbr 300000', 'p2 cc', 'p1 sd 2d', 'p2 sd Ts5s', 'd dh p1 4s', 'd dh p2 AhKh', 'p1 cbr 600000', 'p2 f']
+actions = ['d dh p1 KdJh6s5c3d', 'd dh p2 Qh7s6h6d5s', 'd dh p3 KcJsJc9s7c', 'p3 f', 'p1 cbr 600000', 'p2 cc', 'p1 sd KdJh', 'p2 sd Qh6h', 'd dh p1 2d2c', 'd dh p2 Ts5d', 'p1 cbr 300000', 'p2 cc', 'p1 sd 2c', 'p2 sd Ts5d', 'd dh p1 4s', 'd dh p2 AhKh', 'p1 cbr 600000', 'p2 f']
 event = 'WSOP 2024 Bracelet Events ｜ Event #58 $50K Poker Players Championship'
 city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 76
+hand = 100
 players = ['BREWER', 'NEGREANU', 'YOCKEY']
 finishing_stacks = [3350000, 12350000, 11000000]
 _time = '2:56:24'
 
-[77]
+[101]
 variant = 'F2L3D'
 ante_trimming_status = false
 antes = [0, 0, 0]
@@ -1425,18 +1872,18 @@ blinds_or_straddles = [150000, 300000, 0]
 small_bet = 300000
 big_bet = 600000
 starting_stacks = [12350000, 11000000, 3350000]
-actions = ['d dh p1 ??????????', 'd dh p2 Ad7s7h6d??', 'd dh p3 QdJs9d4s??', 'p3 cbr 600000', 'p1 f', 'p2 cc', 'p2 sd Ad7s', 'p3 sd QdJs9d', 'd dh p2 Ts3h', 'd dh p3 AsAh8d', 'p2 cbr 300000', 'p3 cc', 'p2 sd Ts', 'p3 sd AsAh', 'd dh p2 Th', 'd dh p3 KhJd', 'p2 cbr 600000', 'p3 f']
+actions = ['d dh p1 KsKd8c5d5c', 'd dh p2 Ad7s7h6d2s', 'd dh p3 QdJs9d4s2c', 'p3 cbr 600000', 'p1 f', 'p2 cc', 'p2 sd Ad7s', 'p3 sd QdJs9d', 'd dh p2 Ts3h', 'd dh p3 AsAh8d', 'p2 cbr 300000', 'p3 cc', 'p2 sd Ts', 'p3 sd AsAh', 'd dh p2 Th', 'd dh p3 KhJd', 'p2 cbr 600000', 'p3 f']
 event = 'WSOP 2024 Bracelet Events ｜ Event #58 $50K Poker Players Championship'
 city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 77
+hand = 101
 players = ['NEGREANU', 'YOCKEY', 'BREWER']
 finishing_stacks = [12200000, 12050000, 2450000]
 _time = '2:58:24'
 
-[78]
+[102]
 variant = 'F2L3D'
 ante_trimming_status = false
 antes = [0, 0, 0]
@@ -1444,18 +1891,18 @@ blinds_or_straddles = [150000, 300000, 0]
 small_bet = 300000
 big_bet = 600000
 starting_stacks = [12050000, 2450000, 12200000]
-actions = ['d dh p1 AdKhQs9s??', 'd dh p2 ??????????', 'd dh p3 ??????????', 'p3 f', 'p1 f']
+actions = ['d dh p1 AdKhQs9s5c', 'd dh p2 ??????????', 'd dh p3 AsJc9d8c6c', 'p3 f', 'p1 f']
 event = 'WSOP 2024 Bracelet Events ｜ Event #58 $50K Poker Players Championship'
 city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 78
+hand = 102
 players = ['YOCKEY', 'BREWER', 'NEGREANU']
 finishing_stacks = [11900000, 2600000, 12200000]
 _time = '3:00:18'
 
-[79]
+[103]
 variant = 'F2L3D'
 ante_trimming_status = false
 antes = [0, 0, 0]
@@ -1463,18 +1910,18 @@ blinds_or_straddles = [150000, 300000, 0]
 small_bet = 300000
 big_bet = 600000
 starting_stacks = [2600000, 12200000, 11900000]
-actions = ['d dh p1 QhTs7h4h??', 'd dh p2 ??????????', 'd dh p3 Ks5s5d5c??', 'p3 cbr 600000', 'p1 f', 'p2 f']
+actions = ['d dh p1 QhTs7h4h3h', 'd dh p2 AhKh9s9c2s', 'd dh p3 Ks5s5d5c3s', 'p3 cbr 600000', 'p1 f', 'p2 f']
 event = 'WSOP 2024 Bracelet Events ｜ Event #58 $50K Poker Players Championship'
 city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 79
+hand = 103
 players = ['BREWER', 'NEGREANU', 'YOCKEY']
 finishing_stacks = [2450000, 11900000, 12350000]
 _time = '3:01:06'
 
-[80]
+[104]
 variant = 'F2L3D'
 ante_trimming_status = false
 antes = [0, 0, 0]
@@ -1482,18 +1929,18 @@ blinds_or_straddles = [150000, 300000, 0]
 small_bet = 300000
 big_bet = 600000
 starting_stacks = [11900000, 12350000, 2450000]
-actions = ['d dh p1 8c7s6s6d??', 'd dh p2 JsJd4s4d??', 'd dh p3 ??????????', 'p3 f', 'p1 cbr 600000', 'p2 cc', 'p1 sd 6s', 'p2 sd JsJd4s', 'd dh p1 9c', 'd dh p2 Ad7h7d', 'p1 cbr 300000', 'p2 cc', 'p1 sd', 'p2 sd Ad7d', 'd dh p2 Qd5h', 'p1 cbr 600000', 'p2 f']
+actions = ['d dh p1 8c7s6s6d3h', 'd dh p2 JsJd4s4d3s', 'd dh p3 ??????????', 'p3 f', 'p1 cbr 600000', 'p2 cc', 'p1 sd 6s', 'p2 sd JsJd4s', 'd dh p1 9c', 'd dh p2 Ad7h7d', 'p1 cbr 300000', 'p2 cc', 'p1 sd', 'p2 sd Ad7d', 'd dh p2 Qd5h', 'p1 cbr 600000', 'p2 f']
 event = 'WSOP 2024 Bracelet Events ｜ Event #58 $50K Poker Players Championship'
 city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 80
+hand = 104
 players = ['NEGREANU', 'YOCKEY', 'BREWER']
 finishing_stacks = [12800000, 11450000, 2450000]
 _time = '3:02:12'
 
-[81]
+[105]
 variant = 'NT'
 ante_trimming_status = false
 antes = [0, 250000, 0]
@@ -1506,12 +1953,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 81
+hand = 105
 players = ['YOCKEY', 'BREWER', 'NEGREANU']
 finishing_stacks = [11575000, 2325000, 12800000]
-_time = '3:04:54'
+_time = '3:04:18'
 
-[82]
+[106]
 variant = 'NT'
 ante_trimming_status = false
 antes = [0, 250000, 0]
@@ -1524,12 +1971,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 82
+hand = 106
 players = ['BREWER', 'NEGREANU', 'YOCKEY']
 finishing_stacks = [2725000, 12400000, 11575000]
 _time = '3:07:30'
 
-[83]
+[107]
 variant = 'NT'
 ante_trimming_status = false
 antes = [0, 250000, 0]
@@ -1542,12 +1989,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 83
+hand = 107
 players = ['NEGREANU', 'YOCKEY', 'BREWER']
 finishing_stacks = [12300000, 11175000, 3225000]
 _time = '3:08:30'
 
-[84]
+[108]
 variant = 'NT'
 ante_trimming_status = false
 antes = [0, 250000, 0]
@@ -1560,12 +2007,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 84
+hand = 108
 players = ['YOCKEY', 'BREWER', 'NEGREANU']
 finishing_stacks = [11025000, 3525000, 12150000]
 _time = '3:10:12'
 
-[85]
+[109]
 variant = 'NT'
 ante_trimming_status = false
 antes = [0, 250000, 0]
@@ -1578,12 +2025,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 85
+hand = 109
 players = ['BREWER', 'NEGREANU', 'YOCKEY']
 finishing_stacks = [3425000, 11600000, 11675000]
 _time = '3:11:36'
 
-[86]
+[110]
 variant = 'NT'
 ante_trimming_status = false
 antes = [0, 250000, 0]
@@ -1596,12 +2043,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 86
+hand = 110
 players = ['NEGREANU', 'YOCKEY', 'BREWER']
 finishing_stacks = [11500000, 11775000, 3425000]
 _time = '3:13:20'
 
-[87]
+[111]
 variant = 'F7S'
 ante_trimming_status = false
 antes = [100000, 100000]
@@ -1615,12 +2062,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 87
+hand = 111
 players = ['YOCKEY', 'NEGREANU']
 finishing_stacks = [17050000, 9650000]
 _time = '3:22:08'
 
-[88]
+[112]
 variant = 'F7S'
 ante_trimming_status = false
 antes = [100000, 100000]
@@ -1634,12 +2081,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 88
+hand = 112
 players = ['YOCKEY', 'NEGREANU']
 finishing_stacks = [16550000, 10150000]
 _time = '3:24:00'
 
-[89]
+[113]
 variant = 'F7S'
 ante_trimming_status = false
 antes = [100000, 100000]
@@ -1653,12 +2100,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 89
+hand = 113
 players = ['YOCKEY', 'NEGREANU']
 finishing_stacks = [16750000, 9950000]
 _time = '3:25:36'
 
-[90]
+[114]
 variant = 'FO/8'
 ante_trimming_status = false
 antes = [0, 0]
@@ -1672,12 +2119,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 90
+hand = 114
 players = ['YOCKEY', 'NEGREANU']
 finishing_stacks = [17650000, 9050000]
 _time = '3:27:18'
 
-[91]
+[115]
 variant = 'FO/8'
 ante_trimming_status = false
 antes = [0, 0]
@@ -1691,12 +2138,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 91
+hand = 115
 players = ['YOCKEY', 'NEGREANU']
 finishing_stacks = [19150000, 7550000]
 _time = '3:27:54'
 
-[92]
+[116]
 variant = 'FO/8'
 ante_trimming_status = false
 antes = [0, 0]
@@ -1710,12 +2157,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 92
+hand = 116
 players = ['NEGREANU', 'YOCKEY']
 finishing_stacks = [7250000, 19450000]
 _time = '3:29:54'
 
-[93]
+[117]
 variant = 'FO/8'
 ante_trimming_status = false
 antes = [0, 0]
@@ -1729,12 +2176,31 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 93
+hand = 117
 players = ['YOCKEY', 'NEGREANU']
 finishing_stacks = [18550000, 8150000]
 _time = '3:31:00'
 
-[94]
+[118]
+variant = 'FR'
+ante_trimming_status = false
+antes = [100000, 100000]
+bring_in = 100000
+small_bet = 300000
+big_bet = 600000
+starting_stacks = [18550000, 8150000]
+actions = ['d dh p1 AdQd7s', 'd dh p2 Ks6dKd', 'p2 pb', 'p1 cbr 300000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #58 $50K Poker Players Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 118
+players = ['YOCKEY', 'NEGREANU']
+finishing_stacks = [18750000, 7950000]
+_time = '3:33:24'
+
+[119]
 variant = 'FR'
 ante_trimming_status = false
 antes = [100000, 100000]
@@ -1748,12 +2214,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 94
+hand = 119
 players = ['YOCKEY', 'NEGREANU']
 finishing_stacks = [18550000, 8150000]
 _time = '3:33:48'
 
-[95]
+[120]
 variant = 'FR'
 ante_trimming_status = false
 antes = [100000, 100000]
@@ -1767,12 +2233,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 95
+hand = 120
 players = ['YOCKEY', 'NEGREANU']
 finishing_stacks = [18350000, 8350000]
 _time = '3:34:18'
 
-[96]
+[121]
 variant = 'FR'
 ante_trimming_status = false
 antes = [100000, 100000]
@@ -1786,12 +2252,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 96
+hand = 121
 players = ['YOCKEY', 'NEGREANU']
 finishing_stacks = [18150000, 8550000]
-_time = '3:34:50'
+_time = '3:34:48'
 
-[97]
+[122]
 variant = 'PO'
 ante_trimming_status = false
 antes = [0, 150000]
@@ -1804,12 +2270,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 97
+hand = 122
 players = ['NEGREANU', 'YOCKEY']
 finishing_stacks = [9500000, 17200000]
 _time = '3:35:42'
 
-[98]
+[123]
 variant = 'PO'
 ante_trimming_status = false
 antes = [0, 150000]
@@ -1822,12 +2288,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 98
+hand = 123
 players = ['YOCKEY', 'NEGREANU']
 finishing_stacks = [16750000, 9950000]
 _time = '3:38:18'
 
-[99]
+[124]
 variant = 'PO'
 ante_trimming_status = false
 antes = [0, 150000]
@@ -1840,12 +2306,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 99
+hand = 124
 players = ['NEGREANU', 'YOCKEY']
 finishing_stacks = [10400000, 16300000]
-_time = '3:40:42'
+_time = '3:40:18'
 
-[100]
+[125]
 variant = 'PO'
 ante_trimming_status = false
 antes = [0, 150000]
@@ -1858,31 +2324,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 100
+hand = 125
 players = ['YOCKEY', 'NEGREANU']
 finishing_stacks = [15600000, 11100000]
 _time = '3:42:16'
 
-[101]
-variant = 'FT'
-ante_trimming_status = false
-antes = [0, 0]
-blinds_or_straddles = [150000, 300000]
-small_bet = 300000
-big_bet = 600000
-starting_stacks = [11100000, 15600000]
-actions = ['d dh p1 9d4h', 'd dh p2 6s5h', 'p2 cbr 600000', 'p1 f']
-event = 'WSOP 2024 Bracelet Events ｜ Event #58 $50K Poker Players Championship'
-city = 'Las Vegas'
-region = 'Nevada'
-country = 'United States of America'
-year = 2024
-hand = 101
-players = ['NEGREANU', 'YOCKEY']
-finishing_stacks = [10800000, 15900000]
-_time = '3:45:04'
-
-[102]
+[126]
 variant = 'FT'
 ante_trimming_status = false
 antes = [0, 0]
@@ -1896,12 +2343,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 102
+hand = 126
 players = ['YOCKEY', 'NEGREANU']
 finishing_stacks = [14100000, 12600000]
-_time = '3:45:28'
+_time = '3:45:12'
 
-[103]
+[127]
 variant = 'FT'
 ante_trimming_status = false
 antes = [0, 0]
@@ -1915,12 +2362,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 103
+hand = 127
 players = ['NEGREANU', 'YOCKEY']
 finishing_stacks = [11700000, 15000000]
-_time = '3:49:28'
+_time = '3:48:24'
 
-[104]
+[128]
 variant = 'FT'
 ante_trimming_status = false
 antes = [0, 0]
@@ -1934,84 +2381,84 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 104
+hand = 128
 players = ['YOCKEY', 'NEGREANU']
 finishing_stacks = [17400000, 9300000]
-_time = '3:50:10'
+_time = '3:49:54'
 
-[105]
+[129]
 variant = 'N2L1D'
 ante_trimming_status = false
 antes = [0, 300000]
 blinds_or_straddles = [100000, 200000]
 min_bet = 200000
 starting_stacks = [9300000, 17400000]
-actions = ['d dh p1 ??????????', 'd dh p2 ??????????', 'p2 cbr 400000', 'p1 f']
+actions = ['d dh p1 KcTh7d7c6h', 'd dh p2 AhKsJh8d3h', 'p2 cbr 400000', 'p1 f']
 event = 'WSOP 2024 Bracelet Events ｜ Event #58 $50K Poker Players Championship'
 city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 105
+hand = 129
 players = ['NEGREANU', 'YOCKEY']
 finishing_stacks = [8800000, 17900000]
-_time = '3:52:00'
+_time = '3:51:24'
 
-[106]
+[130]
 variant = 'N2L1D'
 ante_trimming_status = false
 antes = [0, 300000]
 blinds_or_straddles = [100000, 200000]
 min_bet = 200000
 starting_stacks = [17900000, 8800000]
-actions = ['d dh p1 ??????????', 'd dh p2 ??????????', 'p2 cbr 600000', 'p1 f']
+actions = ['d dh p1 QsQcJc7d7c', 'd dh p2 AhAc9c4d2c', 'p2 cbr 600000', 'p1 f']
 event = 'WSOP 2024 Bracelet Events ｜ Event #58 $50K Poker Players Championship'
 city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 106
+hand = 130
 players = ['YOCKEY', 'NEGREANU']
 finishing_stacks = [17400000, 9300000]
-_time = '3:52:46'
+_time = '3:52:24'
 
-[107]
+[131]
 variant = 'N2L1D'
 ante_trimming_status = false
 antes = [0, 300000]
 blinds_or_straddles = [100000, 200000]
 min_bet = 200000
 starting_stacks = [9300000, 17400000]
-actions = ['d dh p1 KhKc7s3d??', 'd dh p2 Jc6c5h4d??', 'p2 cbr 400000', 'p1 cc', 'p1 sd KhKc', 'p2 sd', 'd dh p1 9s6h', 'p1 cc', 'p2 cbr 600000', 'p1 cbr 2100000', 'p2 cc', 'p1 sm', 'p2 sm']
+actions = ['d dh p1 KhKc7s3d2h', 'd dh p2 Jc6c5h4d2c', 'p2 cbr 400000', 'p1 cc', 'p1 sd KhKc', 'p2 sd', 'd dh p1 9s6h', 'p1 cc', 'p2 cbr 600000', 'p1 cbr 2100000', 'p2 cc', 'p1 sm 7s3d2h9s6h', 'p2 sm']
 event = 'WSOP 2024 Bracelet Events ｜ Event #58 $50K Poker Players Championship'
 city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 107
+hand = 131
 players = ['NEGREANU', 'YOCKEY']
-finishing_stacks = [6500000, 14900000]
-_time = '3:53:30'
+finishing_stacks = [11800000, 14900000]
+_time = '3:53:06'
 
-[108]
+[132]
 variant = 'N2L1D'
 ante_trimming_status = false
 antes = [0, 300000]
 blinds_or_straddles = [100000, 200000]
 min_bet = 200000
 starting_stacks = [14900000, 11800000]
-actions = ['d dh p1 AcQhTc5h??', 'd dh p2 ??????????', 'p2 cbr 600000', 'p1 f']
+actions = ['d dh p1 AcQhTc5h3c', 'd dh p2 ??????????', 'p2 cbr 600000', 'p1 f']
 event = 'WSOP 2024 Bracelet Events ｜ Event #58 $50K Poker Players Championship'
 city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 108
+hand = 132
 players = ['YOCKEY', 'NEGREANU']
 finishing_stacks = [14400000, 12300000]
-_time = '3:55:58'
+_time = '3:55:30'
 
-[109]
+[133]
 variant = 'F7S/8'
 ante_trimming_status = false
 antes = [100000, 100000]
@@ -2025,12 +2472,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 109
+hand = 133
 players = ['YOCKEY', 'NEGREANU']
 finishing_stacks = [14600000, 12100000]
-_time = '3:56:50'
+_time = '3:56:24'
 
-[110]
+[134]
 variant = 'F7S/8'
 ante_trimming_status = false
 antes = [100000, 100000]
@@ -2044,12 +2491,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 110
+hand = 134
 players = ['YOCKEY', 'NEGREANU']
 finishing_stacks = [14800000, 11900000]
-_time = '3:57:28'
+_time = '3:57:06'
 
-[111]
+[135]
 variant = 'F7S/8'
 ante_trimming_status = false
 antes = [100000, 100000]
@@ -2063,12 +2510,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 111
+hand = 135
 players = ['YOCKEY', 'NEGREANU']
 finishing_stacks = [12600000, 14100000]
-_time = '3:58:14'
+_time = '3:57:54'
 
-[112]
+[136]
 variant = 'F7S/8'
 ante_trimming_status = false
 antes = [100000, 100000]
@@ -2082,12 +2529,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 112
+hand = 136
 players = ['YOCKEY', 'NEGREANU']
 finishing_stacks = [13500000, 13200000]
-_time = '4:00:42'
+_time = '4:00:36'
 
-[113]
+[137]
 variant = 'F2L3D'
 ante_trimming_status = false
 antes = [0, 0]
@@ -2095,18 +2542,18 @@ blinds_or_straddles = [200000, 400000]
 small_bet = 400000
 big_bet = 800000
 starting_stacks = [13200000, 13500000]
-actions = ['d dh p1 ??????????', 'd dh p2 KsKhQhQdJd', 'p2 f']
+actions = ['d dh p1 Ah8c6d5d4h', 'd dh p2 KsKhQhQdJc', 'p2 f']
 event = 'WSOP 2024 Bracelet Events ｜ Event #58 $50K Poker Players Championship'
 city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 113
+hand = 137
 players = ['NEGREANU', 'YOCKEY']
 finishing_stacks = [13400000, 13300000]
-_time = '4:02:12'
+_time = '4:01:48'
 
-[114]
+[138]
 variant = 'F2L3D'
 ante_trimming_status = false
 antes = [0, 0]
@@ -2114,18 +2561,18 @@ blinds_or_straddles = [200000, 400000]
 small_bet = 400000
 big_bet = 800000
 starting_stacks = [13300000, 13400000]
-actions = ['d dh p1 8c4h4d2s??', 'd dh p2 Kh7d7c5s??', 'p2 cbr 800000', 'p1 cbr 1200000', 'p2 cc', 'p1 sd 4d??', 'p2 sd Kh7c', 'd dh p1 As6s', 'd dh p2 Qc9h', 'p1 cbr 400000', 'p2 cc', 'p1 sd As', 'p2 sd Qc9h', 'd dh p1 8d', 'd dh p2 QsJc', 'p1 cbr 800000', 'p2 f']
+actions = ['d dh p1 8c4h4d2s2c', 'd dh p2 Kh7d7c5s3s', 'p2 cbr 800000', 'p1 cbr 1200000', 'p2 cc', 'p1 sd 4d2c', 'p2 sd Kh7c', 'd dh p1 As6s', 'd dh p2 Qc9h', 'p1 cbr 400000', 'p2 cc', 'p1 sd As', 'p2 sd Qc9h', 'd dh p1 8d', 'd dh p2 QsJc', 'p1 cbr 800000', 'p2 f']
 event = 'WSOP 2024 Bracelet Events ｜ Event #58 $50K Poker Players Championship'
 city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 114
+hand = 138
 players = ['YOCKEY', 'NEGREANU']
 finishing_stacks = [14900000, 11800000]
-_time = '4:02:46'
+_time = '4:02:24'
 
-[115]
+[139]
 variant = 'F2L3D'
 ante_trimming_status = false
 antes = [0, 0]
@@ -2133,18 +2580,18 @@ blinds_or_straddles = [200000, 400000]
 small_bet = 400000
 big_bet = 800000
 starting_stacks = [11800000, 14900000]
-actions = ['d dh p1 Td6d5h4h??', 'd dh p2 Ah5s4d3c??', 'p2 cbr 800000', 'p1 cbr 1200000', 'p2 cbr 1600000', 'p1 cbr 2000000', 'p2 cc', 'p1 sd', 'p2 sd Ah', 'd dh p2 7d', 'p1 cbr 400000', 'p2 cbr 800000', 'p1 cc', 'p1 sd', 'p2 sd', 'p1 cc', 'p2 cbr 800000', 'p1 f']
+actions = ['d dh p1 Td6d5h4h3s', 'd dh p2 Ah5s4d3c2d', 'p2 cbr 800000', 'p1 cbr 1200000', 'p2 cbr 1600000', 'p1 cbr 2000000', 'p2 cc', 'p1 sd', 'p2 sd Ah', 'd dh p2 7d', 'p1 cbr 400000', 'p2 cbr 800000', 'p1 cc', 'p1 sd', 'p2 sd', 'p1 cc', 'p2 cbr 800000', 'p1 f']
 event = 'WSOP 2024 Bracelet Events ｜ Event #58 $50K Poker Players Championship'
 city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 115
+hand = 139
 players = ['NEGREANU', 'YOCKEY']
 finishing_stacks = [9000000, 17700000]
-_time = '4:04:30'
+_time = '4:04:00'
 
-[116]
+[140]
 variant = 'F2L3D'
 ante_trimming_status = false
 antes = [0, 0]
@@ -2152,18 +2599,18 @@ blinds_or_straddles = [200000, 400000]
 small_bet = 400000
 big_bet = 800000
 starting_stacks = [17700000, 9000000]
-actions = ['d dh p1 Kc8s8c6d??', 'd dh p2 AsQh7h4c3s', 'p2 cbr 800000', 'p1 cbr 1200000', 'p2 cc', 'p1 sd Kc8s', 'p2 sd AsQh', 'd dh p1 Qs7s', 'd dh p2 9s4s', 'p1 cc', 'p2 cbr 400000', 'p1 cc', 'p1 sd Qs', 'p2 sd 4s', 'd dh p1 2h', 'd dh p2 ??', 'p1 cc', 'p2 cbr 800000', 'p1 cc', 'p1 sd ??', 'p2 sd', 'd dh p1 6s', 'p1 cc', 'p2 cbr 800000', 'p1 f']
+actions = ['d dh p1 Kc8s8c6d2d', 'd dh p2 AsQh7h4c3s', 'p2 cbr 800000', 'p1 cbr 1200000', 'p2 cc', 'p1 sd Kc8s', 'p2 sd AsQh', 'd dh p1 Qs7s', 'd dh p2 9s4s', 'p1 cc', 'p2 cbr 400000', 'p1 cc', 'p1 sd Qs', 'p2 sd 4s', 'd dh p1 2h', 'd dh p2 2c', 'p1 cc', 'p2 cbr 800000', 'p1 cc', 'p1 sd 2h', 'p2 sd', 'd dh p1 6s', 'p1 cc', 'p2 cbr 800000', 'p1 f']
 event = 'WSOP 2024 Bracelet Events ｜ Event #58 $50K Poker Players Championship'
 city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 116
+hand = 140
 players = ['YOCKEY', 'NEGREANU']
 finishing_stacks = [15300000, 11400000]
-_time = '4:06:18'
+_time = '4:05:54'
 
-[117]
+[141]
 variant = 'NT'
 ante_trimming_status = false
 antes = [0, 300000]
@@ -2176,12 +2623,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 117
+hand = 141
 players = ['NEGREANU', 'YOCKEY']
 finishing_stacks = [12150000, 14550000]
 _time = '4:09:12'
 
-[118]
+[142]
 variant = 'NT'
 ante_trimming_status = false
 antes = [0, 300000]
@@ -2194,12 +2641,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 118
+hand = 142
 players = ['YOCKEY', 'NEGREANU']
 finishing_stacks = [12650000, 14050000]
-_time = '4:13:18'
+_time = '4:12:48'
 
-[119]
+[143]
 variant = 'NT'
 ante_trimming_status = false
 antes = [0, 300000]
@@ -2212,12 +2659,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 119
+hand = 143
 players = ['NEGREANU', 'YOCKEY']
 finishing_stacks = [14250000, 12450000]
-_time = '4:16:32'
+_time = '4:16:06'
 
-[120]
+[144]
 variant = 'NT'
 ante_trimming_status = false
 antes = [0, 300000]
@@ -2230,12 +2677,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 120
+hand = 144
 players = ['YOCKEY', 'NEGREANU']
 finishing_stacks = [11350000, 15350000]
-_time = '4:17:34'
+_time = '4:17:12'
 
-[121]
+[145]
 variant = 'F7S'
 ante_trimming_status = false
 antes = [100000, 100000]
@@ -2249,12 +2696,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 121
+hand = 145
 players = ['YOCKEY', 'NEGREANU']
 finishing_stacks = [11150000, 15550000]
-_time = '4:18:58'
+_time = '4:18:24'
 
-[122]
+[146]
 variant = 'F7S'
 ante_trimming_status = false
 antes = [100000, 100000]
@@ -2268,12 +2715,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 122
+hand = 146
 players = ['YOCKEY', 'NEGREANU']
 finishing_stacks = [10250000, 16450000]
-_time = '4:20:34'
+_time = '4:20:06'
 
-[123]
+[147]
 variant = 'F7S'
 ante_trimming_status = false
 antes = [100000, 100000]
@@ -2287,12 +2734,31 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 123
+hand = 147
 players = ['YOCKEY', 'NEGREANU']
 finishing_stacks = [10050000, 16650000]
-_time = '4:23:20'
+_time = '4:22:54'
 
-[124]
+[148]
+variant = 'F7S'
+ante_trimming_status = false
+antes = [100000, 100000]
+bring_in = 100000
+small_bet = 400000
+big_bet = 800000
+starting_stacks = [10050000, 16650000]
+actions = ['d dh p1 Js2s9d', 'd dh p2 Th5d2d', 'p2 pb', 'p1 cbr 400000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #58 $50K Poker Players Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 148
+players = ['YOCKEY', 'NEGREANU']
+finishing_stacks = [10250000, 16450000]
+_time = '4:23:36'
+
+[149]
 variant = 'FO/8'
 ante_trimming_status = false
 antes = [0, 0]
@@ -2306,12 +2772,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 124
+hand = 149
 players = ['NEGREANU', 'YOCKEY']
 finishing_stacks = [16650000, 10050000]
-_time = '4:24:52'
+_time = '4:24:42'
 
-[125]
+[150]
 variant = 'FO/8'
 ante_trimming_status = false
 antes = [0, 0]
@@ -2325,12 +2791,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 125
+hand = 150
 players = ['YOCKEY', 'NEGREANU']
 finishing_stacks = [10850000, 15850000]
-_time = '4:25:36'
+_time = '4:25:12'
 
-[126]
+[151]
 variant = 'FO/8'
 ante_trimming_status = false
 antes = [0, 0]
@@ -2344,12 +2810,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 126
+hand = 151
 players = ['NEGREANU', 'YOCKEY']
 finishing_stacks = [17850000, 8850000]
-_time = '4:26:38'
+_time = '4:26:12'
 
-[127]
+[152]
 variant = 'FO/8'
 ante_trimming_status = false
 antes = [0, 0]
@@ -2363,12 +2829,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 127
+hand = 152
 players = ['YOCKEY', 'NEGREANU']
 finishing_stacks = [9050000, 17650000]
-_time = '4:28:40'
+_time = '4:28:12'
 
-[128]
+[153]
 variant = 'FR'
 ante_trimming_status = false
 antes = [100000, 100000]
@@ -2382,12 +2848,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 128
+hand = 153
 players = ['YOCKEY', 'NEGREANU']
 finishing_stacks = [9550000, 17150000]
-_time = '4:29:38'
+_time = '4:28:54'
 
-[129]
+[154]
 variant = 'FR'
 ante_trimming_status = false
 antes = [100000, 100000]
@@ -2401,12 +2867,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 129
+hand = 154
 players = ['YOCKEY', 'NEGREANU']
 finishing_stacks = [9050000, 17650000]
-_time = '4:30:34'
+_time = '4:29:54'
 
-[130]
+[155]
 variant = 'FR'
 ante_trimming_status = false
 antes = [100000, 100000]
@@ -2420,12 +2886,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 130
+hand = 155
 players = ['YOCKEY', 'NEGREANU']
 finishing_stacks = [8550000, 18150000]
-_time = '4:31:02'
+_time = '4:30:42'
 
-[131]
+[156]
 variant = 'FR'
 ante_trimming_status = false
 antes = [100000, 100000]
@@ -2439,12 +2905,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 131
+hand = 156
 players = ['YOCKEY', 'NEGREANU']
 finishing_stacks = [11850000, 14850000]
-_time = '4:31:46'
+_time = '4:31:24'
 
-[132]
+[157]
 variant = 'PO'
 ante_trimming_status = false
 antes = [0, 200000]
@@ -2457,12 +2923,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 132
+hand = 157
 players = ['NEGREANU', 'YOCKEY']
 finishing_stacks = [13550000, 13150000]
 _time = '4:35:18'
 
-[133]
+[158]
 variant = 'PO'
 ante_trimming_status = false
 antes = [0, 200000]
@@ -2475,12 +2941,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 133
+hand = 158
 players = ['YOCKEY', 'NEGREANU']
 finishing_stacks = [13350000, 13350000]
 _time = '4:36:48'
 
-[134]
+[159]
 variant = 'PO'
 ante_trimming_status = false
 antes = [0, 200000]
@@ -2493,12 +2959,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 134
+hand = 159
 players = ['NEGREANU', 'YOCKEY']
 finishing_stacks = [15550000, 11150000]
 _time = '4:37:54'
 
-[135]
+[160]
 variant = 'PO'
 ante_trimming_status = false
 antes = [0, 200000]
@@ -2511,12 +2977,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 135
+hand = 160
 players = ['YOCKEY', 'NEGREANU']
 finishing_stacks = [11750000, 14950000]
 _time = '4:41:12'
 
-[136]
+[161]
 variant = 'FT'
 ante_trimming_status = false
 antes = [0, 0]
@@ -2530,31 +2996,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 136
+hand = 161
 players = ['NEGREANU', 'YOCKEY']
 finishing_stacks = [12150000, 14550000]
 _time = '4:43:00'
 
-[137]
-variant = 'FT'
-ante_trimming_status = false
-antes = [0, 0]
-blinds_or_straddles = [200000, 400000]
-small_bet = 400000
-big_bet = 800000
-starting_stacks = [14550000, 12150000]
-actions = ['d dh p1 Ac8h', 'd dh p2 7d6d', 'p2 cbr 800000', 'p1 cc', 'd db Kd9d2h', 'p1 cc', 'p2 cbr 400000', 'p1 cc', 'd db As', 'p1 cc', 'p2 cbr 800000', 'p1 cbr 1600000', 'p2 cc', 'd db 4h', 'p1 cbr 800000', 'p2 f']
-event = 'WSOP 2024 Bracelet Events ｜ Event #58 $50K Poker Players Championship'
-city = 'Las Vegas'
-region = 'Nevada'
-country = 'United States of America'
-year = 2024
-hand = 137
-players = ['YOCKEY', 'NEGREANU']
-finishing_stacks = [17350000, 9350000]
-_time = '4:45:00'
-
-[138]
+[162]
 variant = 'FT'
 ante_trimming_status = false
 antes = [0, 0]
@@ -2568,160 +3015,84 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 138
+hand = 162
 players = ['YOCKEY', 'NEGREANU']
 finishing_stacks = [15150000, 11550000]
 _time = '4:47:54'
 
-[139]
+[163]
 variant = 'N2L1D'
 ante_trimming_status = false
 antes = [0, 300000]
 blinds_or_straddles = [100000, 200000]
 min_bet = 200000
 starting_stacks = [11550000, 15150000]
-actions = ['d dh p1 AsAd5d4s??', 'd dh p2 Jh7d5s2d??', 'p2 cbr 400000', 'p1 cc', 'p1 sd AsAd', 'p2 sd Jh2d', 'd dh p1 Qd7h', 'd dh p2 Kh4h', 'p1 cc', 'p2 cc', 'p1 sm', 'p2 sm']
+actions = ['d dh p1 AsAd5d4s2h', 'd dh p2 Jh7d5s2d2c', 'p2 cbr 400000', 'p1 cc', 'p1 sd AsAd', 'p2 sd Jh2c', 'd dh p1 Qd7h', 'd dh p2 Kh4h', 'p1 cc', 'p2 cc', 'p1 sm 5d4s2hQd7h', 'p2 sm']
 event = 'WSOP 2024 Bracelet Events ｜ Event #58 $50K Poker Players Championship'
 city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 139
+hand = 163
 players = ['NEGREANU', 'YOCKEY']
-finishing_stacks = [10850000, 14750000]
+finishing_stacks = [11950000, 14750000]
 _time = '4:50:26'
 
-[140]
+[164]
 variant = 'N2L1D'
 ante_trimming_status = false
 antes = [0, 300000]
 blinds_or_straddles = [100000, 200000]
 min_bet = 200000
 starting_stacks = [14750000, 11950000]
-actions = ['d dh p1 5h4h3s????', 'd dh p2 8c7h7c6h??', 'p2 cbr 600000', 'p1 cc', 'p1 sd ????', 'p2 sd 7h', 'd dh p1 3h??', 'd dh p2 Qs', 'p1 cc', 'p2 cc', 'p1 sm', 'p2 sm']
+actions = ['d dh p1 ??????????', 'd dh p2 8c7h7c6h3d', 'p2 cbr 600000', 'p1 cc', 'p1 sd ????', 'p2 sd 7h', 'd dh p1 ????', 'd dh p2 Qs', 'p1 cc', 'p2 cc', 'p1 sm', 'p2 sm 8c7c6h3dQs']
 event = 'WSOP 2024 Bracelet Events ｜ Event #58 $50K Poker Players Championship'
 city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 140
+hand = 164
 players = ['YOCKEY', 'NEGREANU']
-finishing_stacks = [13850000, 11350000]
+finishing_stacks = [13850000, 12850000]
 _time = '4:51:18'
 
-[141]
+[165]
 variant = 'N2L1D'
 ante_trimming_status = false
 antes = [0, 300000]
 blinds_or_straddles = [100000, 200000]
 min_bet = 200000
 starting_stacks = [12850000, 13850000]
-actions = ['d dh p1 Ks9h8h7h??', 'd dh p2 QdTh9c6s??', 'p2 cbr 400000', 'p1 cbr 1400000', 'p2 f']
+actions = ['d dh p1 Ks9h8h7h2s', 'd dh p2 QdTh9c6s6c', 'p2 cbr 400000', 'p1 cbr 1400000', 'p2 f']
 event = 'WSOP 2024 Bracelet Events ｜ Event #58 $50K Poker Players Championship'
 city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 141
+hand = 165
 players = ['NEGREANU', 'YOCKEY']
 finishing_stacks = [13250000, 13450000]
 _time = '4:53:00'
 
-[142]
+[166]
 variant = 'N2L1D'
 ante_trimming_status = false
 antes = [0, 300000]
 blinds_or_straddles = [100000, 200000]
 min_bet = 200000
 starting_stacks = [13450000, 13250000]
-actions = ['d dh p1 AcKh9s7s4h', 'd dh p2 Qs9c6d4s??', 'p2 cbr 600000', 'p1 cc', 'p1 sd AcKh', 'p2 sd Qs', 'd dh p1 5h??', 'd dh p2 8c', 'p1 cbr 1500000', 'p2 cc', 'p1 sm', 'p2 sm']
+actions = ['d dh p1 AcKh9s7s4h', 'd dh p2 Qs9c6d4s2s', 'p2 cbr 600000', 'p1 cc', 'p1 sd AcKh', 'p2 sd Qs', 'd dh p1 5h2h', 'd dh p2 8c', 'p1 cbr 1500000', 'p2 cc', 'p1 sm 9s7s4h5h2h', 'p2 sm']
 event = 'WSOP 2024 Bracelet Events ｜ Event #58 $50K Poker Players Championship'
 city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 142
+hand = 166
 players = ['YOCKEY', 'NEGREANU']
-finishing_stacks = [11050000, 11150000]
+finishing_stacks = [15550000, 11150000]
 _time = '4:54:18'
 
-[143]
-variant = 'F7S/8'
-ante_trimming_status = false
-antes = [100000, 100000]
-bring_in = 100000
-small_bet = 400000
-big_bet = 800000
-starting_stacks = [15550000, 11150000]
-actions = ['d dh p1 AhJc2h', 'd dh p2 8s6d3h', 'p1 pb', 'p2 cbr 400000', 'p1 cc', 'd dh p1 Ac', 'd dh p2 8d', 'p1 cbr 400000', 'p2 cc', 'd dh p1 Kd', 'd dh p2 Qh', 'p1 cbr 800000', 'p2 cc', 'd dh p1 9h', 'd dh p2 3c', 'p2 cbr 800000', 'p1 cc', 'd dh p1 4c', 'd dh p2 5c', 'p2 cc', 'p1 cc', 'p2 sm 8s6d3h8dQh3c5c', 'p1 sm']
-event = 'WSOP 2024 Bracelet Events ｜ Event #58 $50K Poker Players Championship'
-city = 'Las Vegas'
-region = 'Nevada'
-country = 'United States of America'
-year = 2024
-hand = 143
-players = ['YOCKEY', 'NEGREANU']
-finishing_stacks = [13050000, 13650000]
-_time = '4:56:36'
-
-[144]
-variant = 'F7S/8'
-ante_trimming_status = false
-antes = [100000, 100000]
-bring_in = 100000
-small_bet = 400000
-big_bet = 800000
-starting_stacks = [13050000, 13650000]
-actions = ['d dh p1 7h4c2c', 'd dh p2 QhQc5d', 'p1 pb', 'p2 cbr 400000', 'p1 cc', 'd dh p1 9c', 'd dh p2 Ks', 'p2 cbr 400000', 'p1 cc', 'd dh p1 Ac', 'd dh p2 9h', 'p1 cbr 800000', 'p2 cc', 'd dh p1 4s', 'd dh p2 4d', 'p1 cbr 800000', 'p2 cc', 'd dh p1 As', 'd dh p2 Jh', 'p1 cbr 800000', 'p2 cc', 'p1 sm 7h4c2c9cAc4sAs', 'p2 sm']
-event = 'WSOP 2024 Bracelet Events ｜ Event #58 $50K Poker Players Championship'
-city = 'Las Vegas'
-region = 'Nevada'
-country = 'United States of America'
-year = 2024
-hand = 144
-players = ['YOCKEY', 'NEGREANU']
-finishing_stacks = [16350000, 10350000]
-_time = '4:58:24'
-
-[145]
-variant = 'F7S/8'
-ante_trimming_status = false
-antes = [100000, 100000]
-bring_in = 100000
-small_bet = 400000
-big_bet = 800000
-starting_stacks = [16350000, 10350000]
-actions = ['d dh p1 Jc4s8s', 'd dh p2 9d6c7d', 'p2 pb', 'p1 cc', 'd dh p1 9h', 'd dh p2 Ts', 'p2 cc', 'p1 cc', 'd dh p1 3d', 'd dh p2 5h', 'p2 cbr 800000', 'p1 f']
-event = 'WSOP 2024 Bracelet Events ｜ Event #58 $50K Poker Players Championship'
-city = 'Las Vegas'
-region = 'Nevada'
-country = 'United States of America'
-year = 2024
-hand = 145
-players = ['YOCKEY', 'NEGREANU']
-finishing_stacks = [16150000, 10550000]
-_time = '5:00:30'
-
-[146]
-variant = 'F7S/8'
-ante_trimming_status = false
-antes = [100000, 100000]
-bring_in = 100000
-small_bet = 400000
-big_bet = 800000
-starting_stacks = [16150000, 10550000]
-actions = ['d dh p1 8s4d4h', 'd dh p2 Td6c3h', 'p2 pb', 'p1 cbr 400000', 'p2 f']
-event = 'WSOP 2024 Bracelet Events ｜ Event #58 $50K Poker Players Championship'
-city = 'Las Vegas'
-region = 'Nevada'
-country = 'United States of America'
-year = 2024
-hand = 146
-players = ['YOCKEY', 'NEGREANU']
-finishing_stacks = [16350000, 10350000]
-_time = '5:01:42'
-
-[147]
+[167]
 variant = 'F2L3D'
 ante_trimming_status = false
 antes = [0, 0]
@@ -2729,18 +3100,18 @@ blinds_or_straddles = [200000, 400000]
 small_bet = 400000
 big_bet = 800000
 starting_stacks = [10350000, 16350000]
-actions = ['d dh p1 QhJh8d3s??', 'd dh p2 ??????????', 'p2 cbr 800000', 'p1 f']
+actions = ['d dh p1 QhJh8d3s3c', 'd dh p2 ??????????', 'p2 cbr 800000', 'p1 f']
 event = 'WSOP 2024 Bracelet Events ｜ Event #58 $50K Poker Players Championship'
 city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 147
+hand = 167
 players = ['NEGREANU', 'YOCKEY']
 finishing_stacks = [9950000, 16750000]
 _time = '5:02:42'
 
-[148]
+[168]
 variant = 'F2L3D'
 ante_trimming_status = false
 antes = [0, 0]
@@ -2748,18 +3119,18 @@ blinds_or_straddles = [200000, 400000]
 small_bet = 400000
 big_bet = 800000
 starting_stacks = [16750000, 9950000]
-actions = ['d dh p1 KhKd5d3d??', 'd dh p2 Ts8h7c5s5c', 'p2 cbr 800000', 'p1 cbr 1200000', 'p2 cc', 'p1 sd KhKd', 'p2 sd Ts5s', 'd dh p1 Ks7s', 'd dh p2 9s6c', 'p1 cbr 400000', 'p2 cc', 'p1 sd Ks', 'p2 sd 9s', 'd dh p1 4c', 'd dh p2 7h', 'p1 cbr 800000', 'p2 f']
+actions = ['d dh p1 KhKd5d3d2s', 'd dh p2 Ts8h7c5s5c', 'p2 cbr 800000', 'p1 cbr 1200000', 'p2 cc', 'p1 sd KhKd', 'p2 sd Ts5s', 'd dh p1 Ks7s', 'd dh p2 9s6c', 'p1 cbr 400000', 'p2 cc', 'p1 sd Ks', 'p2 sd 9s', 'd dh p1 4c', 'd dh p2 7h', 'p1 cbr 800000', 'p2 f']
 event = 'WSOP 2024 Bracelet Events ｜ Event #58 $50K Poker Players Championship'
 city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 148
+hand = 168
 players = ['YOCKEY', 'NEGREANU']
 finishing_stacks = [18350000, 8350000]
 _time = '5:03:00'
 
-[149]
+[169]
 variant = 'F2L3D'
 ante_trimming_status = false
 antes = [0, 0]
@@ -2767,18 +3138,18 @@ blinds_or_straddles = [200000, 400000]
 small_bet = 400000
 big_bet = 800000
 starting_stacks = [8350000, 18350000]
-actions = ['d dh p1 AsQh9s4h??', 'd dh p2 KsJc6s6d??', 'p2 f']
+actions = ['d dh p1 AsQh9s4h2d', 'd dh p2 KsJc6s6d5d', 'p2 f']
 event = 'WSOP 2024 Bracelet Events ｜ Event #58 $50K Poker Players Championship'
 city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 149
+hand = 169
 players = ['NEGREANU', 'YOCKEY']
 finishing_stacks = [8550000, 18150000]
 _time = '5:05:12'
 
-[150]
+[170]
 variant = 'F2L3D'
 ante_trimming_status = false
 antes = [0, 0]
@@ -2786,36 +3157,36 @@ blinds_or_straddles = [200000, 400000]
 small_bet = 400000
 big_bet = 800000
 starting_stacks = [18150000, 8550000]
-actions = ['d dh p1 QsJsTc8h??', 'd dh p2 7d5s4d3h??', 'p2 cbr 800000', 'p1 f']
+actions = ['d dh p1 QsJsTc8h4h', 'd dh p2 7d5s4d3h3d', 'p2 cbr 800000', 'p1 f']
 event = 'WSOP 2024 Bracelet Events ｜ Event #58 $50K Poker Players Championship'
 city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 150
+hand = 170
 players = ['YOCKEY', 'NEGREANU']
 finishing_stacks = [17750000, 8950000]
 _time = '5:05:54'
 
-[151]
+[171]
 variant = 'NT'
 ante_trimming_status = false
 antes = [0, 300000]
 blinds_or_straddles = [100000, 200000]
 min_bet = 200000
 starting_stacks = [8950000, 17750000]
-actions = ['d dh p1 Jh4c', 'd dh p2 Tc9s', 'p2 cbr 400000', 'p1 cc', 'd db 6hAsKd', 'p1 cc', 'p2 cc', 'd db Qc', 'p1 cc', 'p2 cbr 600000', 'p1 f']
+actions = ['d dh p1 Jh4c', 'd dh p2 Tc9s', 'p2 cbr 400000', 'p1 cc', 'd db 6hAdKd', 'p1 cc', 'p2 cc', 'd db Qc', 'p1 cc', 'p2 cbr 600000', 'p1 f']
 event = 'WSOP 2024 Bracelet Events ｜ Event #58 $50K Poker Players Championship'
 city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 151
+hand = 171
 players = ['NEGREANU', 'YOCKEY']
 finishing_stacks = [8250000, 18450000]
 _time = '5:06:54'
 
-[152]
+[172]
 variant = 'NT'
 ante_trimming_status = false
 antes = [0, 300000]
@@ -2828,12 +3199,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 152
+hand = 172
 players = ['YOCKEY', 'NEGREANU']
 finishing_stacks = [16450000, 10250000]
 _time = '5:08:28'
 
-[153]
+[173]
 variant = 'NT'
 ante_trimming_status = false
 antes = [0, 300000]
@@ -2846,12 +3217,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 153
+hand = 173
 players = ['NEGREANU', 'YOCKEY']
 finishing_stacks = [9550000, 17150000]
 _time = '5:09:54'
 
-[154]
+[174]
 variant = 'NT'
 ante_trimming_status = false
 antes = [0, 300000]
@@ -2864,88 +3235,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 154
+hand = 174
 players = ['YOCKEY', 'NEGREANU']
 finishing_stacks = [17650000, 9050000]
 _time = '5:11:36'
 
-[155]
-variant = 'F7S'
-ante_trimming_status = false
-antes = [100000, 100000]
-bring_in = 100000
-small_bet = 400000
-big_bet = 800000
-starting_stacks = [17650000, 9050000]
-actions = ['d dh p1 Qs4c8s', 'd dh p2 7h2dQh', 'p1 pb', 'p2 cbr 400000', 'p1 cc', 'd dh p1 As', 'd dh p2 9s', 'p1 cbr 400000', 'p2 f']
-event = 'WSOP 2024 Bracelet Events ｜ Event #58 $50K Poker Players Championship'
-city = 'Las Vegas'
-region = 'Nevada'
-country = 'United States of America'
-year = 2024
-hand = 155
-players = ['YOCKEY', 'NEGREANU']
-finishing_stacks = [18150000, 8550000]
-_time = '5:13:18'
-
-[156]
-variant = 'F7S'
-ante_trimming_status = false
-antes = [100000, 100000]
-bring_in = 100000
-small_bet = 400000
-big_bet = 800000
-starting_stacks = [18150000, 8550000]
-actions = ['d dh p1 Th7c7s', 'd dh p2 KcJs4d', 'p2 pb', 'p1 cbr 400000', 'p2 cc', 'd dh p1 Jc', 'd dh p2 3d', 'p1 cc', 'p2 cbr 400000', 'p1 cc', 'd dh p1 4h', 'd dh p2 5c', 'p1 cc', 'p2 cbr 800000', 'p1 cc', 'd dh p1 Td', 'd dh p2 6h', 'p1 cc', 'p2 cbr 800000', 'p1 cc', 'd dh p1 2d', 'd dh p2 9h', 'p1 cbr 800000', 'p2 f']
-event = 'WSOP 2024 Bracelet Events ｜ Event #58 $50K Poker Players Championship'
-city = 'Las Vegas'
-region = 'Nevada'
-country = 'United States of America'
-year = 2024
-hand = 156
-players = ['YOCKEY', 'NEGREANU']
-finishing_stacks = [20650000, 6050000]
-_time = '5:14:36'
-
-[157]
-variant = 'F7S'
-ante_trimming_status = false
-antes = [100000, 100000]
-bring_in = 100000
-small_bet = 400000
-big_bet = 800000
-starting_stacks = [20650000, 6050000]
-actions = ['d dh p1 AhQh2d', 'd dh p2 Ks7cQc', 'p1 pb', 'p2 cbr 400000', 'p1 cbr 800000', 'p2 cc', 'd dh p1 7h', 'd dh p2 Qs', 'p2 cbr 400000', 'p1 f']
-event = 'WSOP 2024 Bracelet Events ｜ Event #58 $50K Poker Players Championship'
-city = 'Las Vegas'
-region = 'Nevada'
-country = 'United States of America'
-year = 2024
-hand = 157
-players = ['YOCKEY', 'NEGREANU']
-finishing_stacks = [19750000, 6950000]
-_time = '5:17:18'
-
-[158]
-variant = 'F7S'
-ante_trimming_status = false
-antes = [100000, 100000]
-bring_in = 100000
-small_bet = 400000
-big_bet = 800000
-starting_stacks = [19750000, 6950000]
-actions = ['d dh p1 9d2s5c', 'd dh p2 4c2c4s', 'p2 pb', 'p1 f']
-event = 'WSOP 2024 Bracelet Events ｜ Event #58 $50K Poker Players Championship'
-city = 'Las Vegas'
-region = 'Nevada'
-country = 'United States of America'
-year = 2024
-hand = 158
-players = ['YOCKEY', 'NEGREANU']
-finishing_stacks = [19650000, 7050000]
-_time = '5:18:32'
-
-[159]
+[175]
 variant = 'FO/8'
 ante_trimming_status = false
 antes = [0, 0]
@@ -2959,12 +3254,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 159
+hand = 175
 players = ['NEGREANU', 'YOCKEY']
 finishing_stacks = [6650000, 20050000]
 _time = '5:19:06'
 
-[160]
+[176]
 variant = 'FO/8'
 ante_trimming_status = false
 antes = [0, 0]
@@ -2978,12 +3273,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 160
+hand = 176
 players = ['NEGREANU', 'YOCKEY']
 finishing_stacks = [6850000, 19850000]
 _time = '5:21:30'
 
-[161]
+[177]
 variant = 'FO/8'
 ante_trimming_status = false
 antes = [0, 0]
@@ -2997,91 +3292,15 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 161
+hand = 177
 players = ['YOCKEY', 'NEGREANU']
 finishing_stacks = [18250000, 8450000]
 _time = '5:21:42'
 
-[162]
-variant = 'FR'
-ante_trimming_status = false
-antes = [100000, 100000]
-bring_in = 100000
-small_bet = 400000
-big_bet = 800000
-starting_stacks = [18250000, 8450000]
-actions = ['d dh p1 Ah6hKd', 'd dh p2 Tc9c3h', 'p1 pb', 'p2 cbr 400000', 'p1 cc', 'd dh p1 Ad', 'd dh p2 8s', 'p2 cbr 400000', 'p1 cc', 'd dh p1 Qc', 'd dh p2 Jd', 'p2 cbr 800000', 'p1 f']
-event = 'WSOP 2024 Bracelet Events ｜ Event #58 $50K Poker Players Championship'
-city = 'Las Vegas'
-region = 'Nevada'
-country = 'United States of America'
-year = 2024
-hand = 162
-players = ['YOCKEY', 'NEGREANU']
-finishing_stacks = [17350000, 9350000]
-_time = '5:24:54'
-
-[163]
-variant = 'FR'
-ante_trimming_status = false
-antes = [100000, 100000]
-bring_in = 100000
-small_bet = 400000
-big_bet = 800000
-starting_stacks = [17350000, 9350000]
-actions = ['d dh p1 Kc7c9s', 'd dh p2 Jh2c6c', 'p1 pb', 'p2 cbr 400000', 'p1 f']
-event = 'WSOP 2024 Bracelet Events ｜ Event #58 $50K Poker Players Championship'
-city = 'Las Vegas'
-region = 'Nevada'
-country = 'United States of America'
-year = 2024
-hand = 163
-players = ['YOCKEY', 'NEGREANU']
-finishing_stacks = [17150000, 9550000]
-_time = '5:26:06'
-
-[164]
-variant = 'FR'
-ante_trimming_status = false
-antes = [100000, 100000]
-bring_in = 100000
-small_bet = 400000
-big_bet = 800000
-starting_stacks = [17150000, 9550000]
-actions = ['d dh p1 7d6cTd', 'd dh p2 5c3d6s', 'p1 pb', 'p2 cbr 400000', 'p1 cc', 'd dh p1 5s', 'd dh p2 3c', 'p2 cc', 'p1 cbr 400000', 'p2 cc', 'd dh p1 7h', 'd dh p2 Kd', 'p1 cbr 800000', 'p2 f']
-event = 'WSOP 2024 Bracelet Events ｜ Event #58 $50K Poker Players Championship'
-city = 'Las Vegas'
-region = 'Nevada'
-country = 'United States of America'
-year = 2024
-hand = 164
-players = ['YOCKEY', 'NEGREANU']
-finishing_stacks = [18050000, 8650000]
-_time = '5:26:42'
-
-[165]
-variant = 'FR'
-ante_trimming_status = false
-antes = [100000, 100000]
-bring_in = 100000
-small_bet = 400000
-big_bet = 800000
-starting_stacks = [18050000, 8650000]
-actions = ['d dh p1 5s2s5h', 'd dh p2 Ad7sTh', 'p2 pb', 'p1 cbr 400000', 'p2 cc', 'd dh p1 2c', 'd dh p2 9h', 'p1 cbr 400000', 'p2 cc', 'd dh p1 6s', 'd dh p2 Qc', 'p1 cbr 800000', 'p2 f']
-event = 'WSOP 2024 Bracelet Events ｜ Event #58 $50K Poker Players Championship'
-city = 'Las Vegas'
-region = 'Nevada'
-country = 'United States of America'
-year = 2024
-hand = 165
-players = ['YOCKEY', 'NEGREANU']
-finishing_stacks = [18950000, 7750000]
-_time = '5:27:54'
-
-[166]
+[178]
 variant = 'PO'
 ante_trimming_status = false
-antes = [200000, 0]
+antes = [0, 200000]
 blinds_or_straddles = [100000, 200000]
 min_bet = 200000
 starting_stacks = [7750000, 18950000]
@@ -3091,15 +3310,15 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 166
+hand = 178
 players = ['NEGREANU', 'YOCKEY']
-finishing_stacks = [7550000, 19150000]
+finishing_stacks = [7350000, 19350000]
 _time = '5:29:06'
 
-[167]
+[179]
 variant = 'PO'
 ante_trimming_status = false
-antes = [250000, 0]
+antes = [0, 250000]
 blinds_or_straddles = [100000, 250000]
 min_bet = 250000
 starting_stacks = [14950000, 11750000]
@@ -3109,15 +3328,15 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 167
+hand = 179
 players = ['NEGREANU', 'YOCKEY']
-finishing_stacks = [20700000, 6000000]
+finishing_stacks = [20450000, 6250000]
 _time = '5:35:14'
 
-[168]
+[180]
 variant = 'PO'
 ante_trimming_status = false
-antes = [250000, 0]
+antes = [0, 250000]
 blinds_or_straddles = [100000, 250000]
 min_bet = 250000
 starting_stacks = [6250000, 20450000]
@@ -3127,12 +3346,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 168
+hand = 180
 players = ['YOCKEY', 'NEGREANU']
-finishing_stacks = [8750000, 17950000]
-_time = '5:39:02'
+finishing_stacks = [8500000, 18200000]
+_time = '5:38:42'
 
-[169]
+[181]
 variant = 'FT'
 ante_trimming_status = false
 antes = [0, 0]
@@ -3146,12 +3365,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 169
+hand = 181
 players = ['YOCKEY', 'NEGREANU']
 finishing_stacks = [6000000, 20700000]
-_time = '5:42:48'
+_time = '5:42:06'
 
-[170]
+[182]
 variant = 'FT'
 ante_trimming_status = false
 antes = [0, 0]
@@ -3165,12 +3384,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 170
+hand = 182
 players = ['NEGREANU', 'YOCKEY']
 finishing_stacks = [20200000, 6500000]
-_time = '5:44:48'
+_time = '5:44:24'
 
-[171]
+[183]
 variant = 'FT'
 ante_trimming_status = false
 antes = [0, 0]
@@ -3184,12 +3403,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 171
+hand = 183
 players = ['YOCKEY', 'NEGREANU']
 finishing_stacks = [5500000, 21200000]
-_time = '5:45:30'
+_time = '5:45:06'
 
-[172]
+[184]
 variant = 'FT'
 ante_trimming_status = false
 antes = [0, 0]
@@ -3203,84 +3422,160 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 172
+hand = 184
 players = ['NEGREANU', 'YOCKEY']
 finishing_stacks = [20200000, 6500000]
 _time = '5:46:32'
 
-[173]
+[185]
 variant = 'N2L1D'
 ante_trimming_status = false
-antes = [350000, 0]
+antes = [0, 350000]
 blinds_or_straddles = [100000, 250000]
 min_bet = 250000
 starting_stacks = [6500000, 20200000]
-actions = ['d dh p1 Ac9d4s3c??', 'd dh p2 QdThTc7h??', 'p2 cbr 600000', 'p1 cbr 6150000', 'p2 f']
+actions = ['d dh p1 Ac9d4s3c2c', 'd dh p2 QdThTc7h6d', 'p2 cbr 600000', 'p1 cbr 6150000', 'p2 f']
 event = 'WSOP 2024 Bracelet Events ｜ Event #58 $50K Poker Players Championship'
 city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 173
+hand = 185
 players = ['YOCKEY', 'NEGREANU']
-finishing_stacks = [7450000, 19250000]
+finishing_stacks = [7100000, 19600000]
 _time = '5:47:48'
 
-[174]
+[186]
 variant = 'N2L1D'
 ante_trimming_status = false
-antes = [350000, 0]
+antes = [0, 350000]
 blinds_or_straddles = [100000, 250000]
 min_bet = 250000
 starting_stacks = [19600000, 7100000]
-actions = ['d dh p1 KsJd9d7h??', 'd dh p2 AcQc9s8d??', 'p2 cbr 500000', 'p1 cc', 'p1 sd Ks', 'p2 sd AcQc', 'd dh p1 Kd', 'd dh p2 6s5d', 'p1 cc', 'p2 cbr 1100000', 'p1 f']
+actions = ['d dh p1 KsJd9d7h6h', 'd dh p2 AcQc9s8d2c', 'p2 cbr 500000', 'p1 cc', 'p1 sd Ks', 'p2 sd AcQc', 'd dh p1 Kd', 'd dh p2 6s5d', 'p1 cc', 'p2 cbr 1100000', 'p1 f']
 event = 'WSOP 2024 Bracelet Events ｜ Event #58 $50K Poker Players Championship'
 city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 174
+hand = 186
 players = ['NEGREANU', 'YOCKEY']
-finishing_stacks = [19100000, 7600000]
-_time = '5:48:56'
+finishing_stacks = [18750000, 7950000]
+_time = '5:48:36'
 
-[175]
+[187]
 variant = 'N2L1D'
 ante_trimming_status = false
-antes = [350000, 0]
+antes = [0, 350000]
 blinds_or_straddles = [100000, 250000]
 min_bet = 250000
 starting_stacks = [7950000, 18750000]
-actions = ['d dh p1 AcKd4d3h??', 'd dh p2 As8c7c6s??', 'p2 f']
+actions = ['d dh p1 AcKd4d3h3c', 'd dh p2 As8c7c6s6c', 'p2 f']
 event = 'WSOP 2024 Bracelet Events ｜ Event #58 $50K Poker Players Championship'
 city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 175
+hand = 187
 players = ['YOCKEY', 'NEGREANU']
-finishing_stacks = [8400000, 18300000]
-_time = '5:51:20'
+finishing_stacks = [8050000, 18650000]
+_time = '5:50:54'
 
-[176]
+[188]
 variant = 'N2L1D'
 ante_trimming_status = false
-antes = [350000, 0]
+antes = [0, 350000]
 blinds_or_straddles = [100000, 250000]
 min_bet = 250000
 starting_stacks = [18650000, 8050000]
-actions = ['d dh p1 QhJc8s4h??', 'd dh p2 KcQdJh3d??', 'p2 f']
+actions = ['d dh p1 QhJc8s4h4c', 'd dh p2 KcQdJh3d3c', 'p2 f']
 event = 'WSOP 2024 Bracelet Events ｜ Event #58 $50K Poker Players Championship'
 city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 176
+hand = 188
 players = ['NEGREANU', 'YOCKEY']
-finishing_stacks = [19100000, 7600000]
-_time = '5:52:02'
+finishing_stacks = [18750000, 7950000]
+_time = '5:51:36'
 
-[177]
+[189]
+variant = 'F7S/8'
+ante_trimming_status = false
+antes = [100000, 100000]
+bring_in = 150000
+small_bet = 500000
+big_bet = 1000000
+starting_stacks = [7950000, 18750000]
+actions = ['d dh p1 Qc6s2s', 'd dh p2 Kc6h7h', 'p1 pb', 'p2 cc', 'd dh p1 5h', 'd dh p2 7s', 'p2 cbr 500000', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #58 $50K Poker Players Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 189
+players = ['YOCKEY', 'NEGREANU']
+finishing_stacks = [7700000, 19000000]
+_time = '5:52:30'
+
+[190]
+variant = 'F7S/8'
+ante_trimming_status = false
+antes = [100000, 100000]
+bring_in = 150000
+small_bet = 500000
+big_bet = 1000000
+starting_stacks = [7700000, 19000000]
+actions = ['d dh p1 Qh5d8d', 'd dh p2 Js6s7s', 'p2 pb', 'p1 cc', 'd dh p1 Ks', 'd dh p2 Ad', 'p2 cbr 500000', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #58 $50K Poker Players Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 190
+players = ['YOCKEY', 'NEGREANU']
+finishing_stacks = [7450000, 19250000]
+_time = '5:53:30'
+
+[191]
+variant = 'F7S/8'
+ante_trimming_status = false
+antes = [100000, 100000]
+bring_in = 150000
+small_bet = 500000
+big_bet = 1000000
+starting_stacks = [7450000, 19250000]
+actions = ['d dh p1 7c6h3d', 'd dh p2 JhThAc', 'p1 pb', 'p2 cbr 500000', 'p1 cbr 1000000', 'p2 cc', 'd dh p1 6d', 'd dh p2 2d', 'p2 cc', 'p1 cbr 500000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #58 $50K Poker Players Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 191
+players = ['YOCKEY', 'NEGREANU']
+finishing_stacks = [8550000, 18150000]
+_time = '5:54:24'
+
+[192]
+variant = 'F7S/8'
+ante_trimming_status = false
+antes = [100000, 100000]
+bring_in = 150000
+small_bet = 500000
+big_bet = 1000000
+starting_stacks = [8550000, 18150000]
+actions = ['d dh p1 AsThJd', 'd dh p2 3h2s4s', 'p2 pb', 'p1 cc', 'd dh p1 6c', 'd dh p2 3d', 'p1 cc', 'p2 cbr 500000', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #58 $50K Poker Players Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 192
+players = ['YOCKEY', 'NEGREANU']
+finishing_stacks = [8300000, 18400000]
+_time = '5:55:06'
+
+[193]
 variant = 'F2L3D'
 ante_trimming_status = false
 antes = [0, 0]
@@ -3288,18 +3583,18 @@ blinds_or_straddles = [250000, 500000]
 small_bet = 500000
 big_bet = 1000000
 starting_stacks = [8300000, 18400000]
-actions = ['d dh p1 KsQhTh7d??', 'd dh p2 AsQsQd6h??', 'p2 f']
+actions = ['d dh p1 KsQhTh7d5s', 'd dh p2 AsQsQd6h3c', 'p2 f']
 event = 'WSOP 2024 Bracelet Events ｜ Event #58 $50K Poker Players Championship'
 city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 177
+hand = 193
 players = ['YOCKEY', 'NEGREANU']
 finishing_stacks = [8550000, 18150000]
-_time = '5:56:18'
+_time = '5:56:00'
 
-[178]
+[194]
 variant = 'F2L3D'
 ante_trimming_status = false
 antes = [0, 0]
@@ -3307,18 +3602,18 @@ blinds_or_straddles = [250000, 500000]
 small_bet = 500000
 big_bet = 1000000
 starting_stacks = [18150000, 8550000]
-actions = ['d dh p1 KdQsQhJc??', 'd dh p2 Kc3s3d3c??', 'p2 cbr 1000000', 'p1 f']
+actions = ['d dh p1 KdQsQhJc9c', 'd dh p2 Kc3s3d3c2d', 'p2 cbr 1000000', 'p1 f']
 event = 'WSOP 2024 Bracelet Events ｜ Event #58 $50K Poker Players Championship'
 city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 178
+hand = 194
 players = ['NEGREANU', 'YOCKEY']
 finishing_stacks = [17650000, 9050000]
-_time = '5:56:52'
+_time = '5:56:36'
 
-[179]
+[195]
 variant = 'F2L3D'
 ante_trimming_status = false
 antes = [0, 0]
@@ -3326,18 +3621,18 @@ blinds_or_straddles = [250000, 500000]
 small_bet = 500000
 big_bet = 1000000
 starting_stacks = [9050000, 17650000]
-actions = ['d dh p1 QhQd7s5c??', 'd dh p2 Jc9d9c6h??', 'p2 cbr 1000000', 'p1 cc', 'p1 sd QhQd', 'p2 sd Jc9d', 'd dh p1 8h7d', 'd dh p2 6s??', 'p1 cbr 500000', 'p2 cbr 1000000', 'p1 cc', 'p1 sd 7d', 'p2 sd', 'd dh p1 4s', 'p1 cc', 'p2 cbr 1000000', 'p1 cc', 'p1 sd', 'p2 sd', 'p1 cc', 'p2 cbr 1000000', 'p1 cc', 'p2 sm', 'p1 sm']
+actions = ['d dh p1 QhQd7s5c3c', 'd dh p2 Jc9d9c6h2c', 'p2 cbr 1000000', 'p1 cc', 'p1 sd QhQd', 'p2 sd Jc9d', 'd dh p1 8h7d', 'd dh p2 6s2h', 'p1 cbr 500000', 'p2 cbr 1000000', 'p1 cc', 'p1 sd 7d', 'p2 sd', 'd dh p1 4s', 'p1 cc', 'p2 cbr 1000000', 'p1 cc', 'p1 sd', 'p2 sd', 'p1 cc', 'p2 cbr 1000000', 'p1 cc', 'p2 sm 9c6h2c6s2h', 'p1 sm 7s5c3c8h4s']
 event = 'WSOP 2024 Bracelet Events ｜ Event #58 $50K Poker Players Championship'
 city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 179
+hand = 195
 players = ['YOCKEY', 'NEGREANU']
-finishing_stacks = [5050000, 13650000]
+finishing_stacks = [13050000, 13650000]
 _time = '5:57:12'
 
-[180]
+[196]
 variant = 'F2L3D'
 ante_trimming_status = false
 antes = [0, 0]
@@ -3345,21 +3640,21 @@ blinds_or_straddles = [250000, 500000]
 small_bet = 500000
 big_bet = 1000000
 starting_stacks = [13650000, 13050000]
-actions = ['d dh p1 Jh9d6d6c??', 'd dh p2 AcQsTc7h3c', 'p2 cbr 1000000', 'p1 cc', 'p1 sd Jh9d6c', 'p2 sd AcQsTc', 'd dh p1 Qd4s4c', 'd dh p2 JsJd3h', 'p1 cc', 'p2 cc', 'p1 sd Qd4s', 'p2 sd JsJd3h', 'd dh p1 9c3d', 'd dh p2 Qh8d7d', 'p1 cbr 1000000', 'p2 cc', 'p1 sd', 'p2 sd Qh7h', 'd dh p2 2h??', 'p1 cbr 1000000', 'p2 cc', 'p1 sm', 'p2 sm']
+actions = ['d dh p1 Jh9d6d6c2s', 'd dh p2 AcQsTc7h3c', 'p2 cbr 1000000', 'p1 cc', 'p1 sd Jh9d6c', 'p2 sd AcQsTc', 'd dh p1 Qd4s4c', 'd dh p2 JsJd3h', 'p1 cc', 'p2 cc', 'p1 sd Qd4s', 'p2 sd JsJd3h', 'd dh p1 9c3d', 'd dh p2 Qh8d7d', 'p1 cbr 1000000', 'p2 cc', 'p1 sd', 'p2 sd Qh7h', 'd dh p2 2h2c', 'p1 cbr 1000000', 'p2 cc', 'p1 sm 6d2s4c9c3d', 'p2 sm']
 event = 'WSOP 2024 Bracelet Events ｜ Event #58 $50K Poker Players Championship'
 city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 180
+hand = 196
 players = ['NEGREANU', 'YOCKEY']
-finishing_stacks = [10650000, 10050000]
-_time = '5:59:26'
+finishing_stacks = [16650000, 10050000]
+_time = '5:59:06'
 
-[181]
+[197]
 variant = 'NT'
 ante_trimming_status = false
-antes = [350000, 0]
+antes = [0, 350000]
 blinds_or_straddles = [100000, 250000]
 min_bet = 250000
 starting_stacks = [10050000, 16650000]
@@ -3369,15 +3664,15 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 181
+hand = 197
 players = ['YOCKEY', 'NEGREANU']
-finishing_stacks = [10500000, 16200000]
-_time = '6:02:02'
+finishing_stacks = [10150000, 16550000]
+_time = '6:01:30'
 
-[182]
+[198]
 variant = 'NT'
 ante_trimming_status = false
-antes = [350000, 0]
+antes = [0, 350000]
 blinds_or_straddles = [100000, 250000]
 min_bet = 250000
 starting_stacks = [16550000, 10150000]
@@ -3387,15 +3682,15 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 182
+hand = 198
 players = ['NEGREANU', 'YOCKEY']
-finishing_stacks = [16300000, 10400000]
-_time = '6:02:28'
+finishing_stacks = [15950000, 10750000]
+_time = '6:02:12'
 
-[183]
+[199]
 variant = 'NT'
 ante_trimming_status = false
-antes = [350000, 0]
+antes = [0, 350000]
 blinds_or_straddles = [100000, 250000]
 min_bet = 250000
 starting_stacks = [10750000, 15950000]
@@ -3405,15 +3700,15 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 183
+hand = 199
 players = ['YOCKEY', 'NEGREANU']
-finishing_stacks = [10150000, 16550000]
-_time = '6:03:06'
+finishing_stacks = [9800000, 16900000]
+_time = '6:02:54'
 
-[184]
+[200]
 variant = 'NT'
 ante_trimming_status = false
-antes = [350000, 0]
+antes = [0, 350000]
 blinds_or_straddles = [100000, 250000]
 min_bet = 250000
 starting_stacks = [16900000, 9800000]
@@ -3423,12 +3718,88 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 184
+hand = 200
 players = ['NEGREANU', 'YOCKEY']
-finishing_stacks = [17750000, 8950000]
-_time = '6:04:52'
+finishing_stacks = [17400000, 9300000]
+_time = '6:04:36'
 
-[185]
+[201]
+variant = 'F7S'
+ante_trimming_status = false
+antes = [100000, 100000]
+bring_in = 150000
+small_bet = 500000
+big_bet = 1000000
+starting_stacks = [9300000, 17400000]
+actions = ['d dh p1 Qc2c4s', 'd dh p2 KdJc8c', 'p1 pb', 'p2 cbr 500000', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #58 $50K Poker Players Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 201
+players = ['YOCKEY', 'NEGREANU']
+finishing_stacks = [9050000, 17650000]
+_time = '6:06:18'
+
+[202]
+variant = 'F7S'
+ante_trimming_status = false
+antes = [100000, 100000]
+bring_in = 150000
+small_bet = 500000
+big_bet = 1000000
+starting_stacks = [9050000, 17650000]
+actions = ['d dh p1 7h4hQc', 'd dh p2 Ts2d3h', 'p2 pb', 'p1 cbr 500000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #58 $50K Poker Players Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 202
+players = ['YOCKEY', 'NEGREANU']
+finishing_stacks = [9300000, 17400000]
+_time = '6:07:30'
+
+[203]
+variant = 'F7S'
+ante_trimming_status = false
+antes = [100000, 100000]
+bring_in = 150000
+small_bet = 500000
+big_bet = 1000000
+starting_stacks = [9300000, 17400000]
+actions = ['d dh p1 8d7h2d', 'd dh p2 Qd3s2c', 'p2 pb', 'p1 cc', 'd dh p1 7c', 'd dh p2 9h', 'p2 cbr 500000', 'p1 cc', 'd dh p1 6h', 'd dh p2 Jd', 'p2 cc', 'p1 cbr 1000000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #58 $50K Poker Players Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 203
+players = ['YOCKEY', 'NEGREANU']
+finishing_stacks = [10050000, 16650000]
+_time = '6:07:48'
+
+[204]
+variant = 'F7S'
+ante_trimming_status = false
+antes = [100000, 100000]
+bring_in = 150000
+small_bet = 500000
+big_bet = 1000000
+starting_stacks = [10050000, 16650000]
+actions = ['d dh p1 8d8c2s', 'd dh p2 TsTdQs', 'p1 pb', 'p2 cbr 500000', 'p1 cbr 1000000', 'p2 cbr 1500000', 'p1 cc', 'd dh p1 9h', 'd dh p2 6c', 'p2 cbr 500000', 'p1 cc', 'd dh p1 3c', 'd dh p2 5h', 'p2 cbr 1000000', 'p1 cc', 'd dh p1 3h', 'd dh p2 9c', 'p1 cbr 1000000', 'p2 cc', 'd dh p1 2c', 'd dh p2 5d', 'p1 cc', 'p2 cbr 1000000', 'p1 cc', 'p2 sm TsTdQs6c5h9c5d', 'p1 sm']
+event = 'WSOP 2024 Bracelet Events ｜ Event #58 $50K Poker Players Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 204
+players = ['YOCKEY', 'NEGREANU']
+finishing_stacks = [4950000, 21750000]
+_time = '6:09:18'
+
+[205]
 variant = 'FO/8'
 ante_trimming_status = false
 antes = [0, 0]
@@ -3442,12 +3813,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 185
+hand = 205
 players = ['YOCKEY', 'NEGREANU']
 finishing_stacks = [2450000, 24250000]
 _time = '6:13:36'
 
-[186]
+[206]
 variant = 'FO/8'
 ante_trimming_status = false
 antes = [0, 0]
@@ -3461,31 +3832,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 186
+hand = 206
 players = ['NEGREANU', 'YOCKEY']
 finishing_stacks = [24750000, 1950000]
 _time = '6:16:12'
 
-[187]
-variant = 'FO/8'
-ante_trimming_status = false
-antes = [0, 0]
-blinds_or_straddles = [250000, 500000]
-small_bet = 500000
-big_bet = 1000000
-starting_stacks = [1950000, 24750000]
-actions = ['d dh p1 JsJhTd6c', 'd dh p2 Qd4s3h2h', 'p2 cbr 1000000', 'p1 cc', 'd db 4h2dJd', 'p1 cbr 500000', 'p2 cbr 1000000', 'p1 cc', 'p2 sm Qd4s3h2h', 'p1 sm JsJhTd6c', 'd db Qc', 'd db 5s']
-event = 'WSOP 2024 Bracelet Events ｜ Event #58 $50K Poker Players Championship'
-city = 'Las Vegas'
-region = 'Nevada'
-country = 'United States of America'
-year = 2024
-hand = 187
-players = ['YOCKEY', 'NEGREANU']
-finishing_stacks = [3900000, 22800000]
-_time = '6:17:24'
-
-[188]
+[207]
 variant = 'FO/8'
 ante_trimming_status = false
 antes = [0, 0]
@@ -3499,7 +3851,83 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 188
+hand = 207
 players = ['NEGREANU', 'YOCKEY']
 finishing_stacks = [20800000, 5900000]
 _time = '6:19:18'
+
+[208]
+variant = 'FR'
+ante_trimming_status = false
+antes = [100000, 100000]
+bring_in = 150000
+small_bet = 500000
+big_bet = 1000000
+starting_stacks = [5900000, 20800000]
+actions = ['d dh p1 9d2c7s', 'd dh p2 AhAcAd', 'p1 pb', 'p2 cbr 500000', 'p1 cbr 1000000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #58 $50K Poker Players Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 208
+players = ['YOCKEY', 'NEGREANU']
+finishing_stacks = [6500000, 20200000]
+_time = '6:22:12'
+
+[209]
+variant = 'FR'
+ante_trimming_status = false
+antes = [100000, 100000]
+bring_in = 150000
+small_bet = 500000
+big_bet = 1000000
+starting_stacks = [6500000, 20200000]
+actions = ['d dh p1 4s3s4h', 'd dh p2 Ac8hQs', 'p2 pb', 'p1 cbr 500000', 'p2 cc', 'd dh p1 8s', 'd dh p2 8d', 'p1 cbr 500000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #58 $50K Poker Players Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 209
+players = ['YOCKEY', 'NEGREANU']
+finishing_stacks = [7100000, 19600000]
+_time = '6:23:00'
+
+[210]
+variant = 'FR'
+ante_trimming_status = false
+antes = [100000, 100000]
+bring_in = 150000
+small_bet = 500000
+big_bet = 1000000
+starting_stacks = [7100000, 19600000]
+actions = ['d dh p1 9d7cKs', 'd dh p2 ??????', 'p1 pb', 'p2 cbr 500000', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #58 $50K Poker Players Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 210
+players = ['YOCKEY', 'NEGREANU']
+finishing_stacks = [6850000, 19850000]
+_time = '6:23:48'
+
+[211]
+variant = 'FR'
+ante_trimming_status = false
+antes = [100000, 100000]
+bring_in = 150000
+small_bet = 500000
+big_bet = 1000000
+starting_stacks = [6850000, 19850000]
+actions = ['d dh p1 Th6cQd', 'd dh p2 Js2hKc', 'p2 pb', 'p1 cc', 'd dh p1 As', 'd dh p2 2d', 'p1 cbr 500000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #58 $50K Poker Players Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 211
+players = ['YOCKEY', 'NEGREANU']
+finishing_stacks = [7100000, 19600000]
+_time = '6:24:18'

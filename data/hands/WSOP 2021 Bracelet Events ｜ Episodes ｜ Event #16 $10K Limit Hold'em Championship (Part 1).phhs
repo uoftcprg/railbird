@@ -58,6 +58,25 @@ _time = '0:08:30'
 [4]
 variant = 'FT'
 ante_trimming_status = false
+antes = [0, 0, 0, 0, 0, 0]
+blinds_or_straddles = [15000, 30000, 0, 0, 0, 0]
+small_bet = 30000
+big_bet = 60000
+starting_stacks = [240000, 1090000, 525000, 180000, 1560000, 1925000]
+actions = ['d dh p1 JhJd', 'd dh p2 Td7d', 'd dh p3 ????', 'd dh p4 ????', 'd dh p5 Kh8h', 'd dh p6 6h4c', 'p3 f', 'p4 f', 'p5 cbr 60000', 'p6 f', 'p1 cbr 90000', 'p2 f', 'p5 cc', 'd db QcQh8d', 'p1 cbr 30000', 'p5 cbr 60000', 'p1 cbr 90000', 'p5 cbr 120000', 'p1 cbr 150000', 'p5 cc', 'p1 sm JhJd', 'p5 sm Kh8h', 'd db 5d', 'd db Ks']
+event = '''WSOP 2021 Bracelet Events ｜ Episodes ｜ Event #16 $10K Limit Hold'em Championship (Part 1)'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2021
+hand = 4
+players = ['RACENER', 'MONNETTE', 'SILVER', 'SOMERVILLE', 'KURTZMAN', 'CHAN']
+finishing_stacks = [0, 1060000, 525000, 180000, 1830000, 1925000]
+_time = '0:11:00'
+
+[5]
+variant = 'FT'
+ante_trimming_status = false
 antes = [0, 0, 0, 0, 0]
 blinds_or_straddles = [15000, 30000, 0, 0, 0]
 small_bet = 30000
@@ -69,12 +88,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2021
-hand = 4
+hand = 5
 players = ['SOMERVILLE', 'KURTZMAN', 'CHAN', 'MONNETTE', 'SILVER']
 finishing_stacks = [330000, 1800000, 1970000, 970000, 450000]
 _time = '0:14:06'
 
-[5]
+[6]
 variant = 'FT'
 ante_trimming_status = false
 antes = [0, 0, 0, 0, 0]
@@ -88,12 +107,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2021
-hand = 5
+hand = 6
 players = ['SOMERVILLE', 'KURTZMAN', 'CHAN', 'MONNETTE', 'SILVER']
 finishing_stacks = [405000, 1680000, 1670000, 1180000, 585000]
 _time = '0:19:06'
 
-[6]
+[7]
 variant = 'FT'
 ante_trimming_status = false
 antes = [0, 0, 0, 0, 0]
@@ -107,12 +126,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2021
-hand = 6
+hand = 7
 players = ['SILVER', 'SOMERVILLE', 'KURTZMAN', 'CHAN', 'MONNETTE']
 finishing_stacks = [915000, 725000, 1620000, 1200000, 1060000]
 _time = '0:22:40'
 
-[7]
+[8]
 variant = 'FT'
 ante_trimming_status = false
 antes = [0, 0, 0, 0, 0]
@@ -126,12 +145,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2021
-hand = 7
+hand = 8
 players = ['SOMERVILLE', 'KURTZMAN', 'CHAN', 'MONNETTE', 'SILVER']
 finishing_stacks = [705000, 1340000, 1200000, 1060000, 1215000]
 _time = '0:24:36'
 
-[8]
+[9]
 variant = 'FT'
 ante_trimming_status = false
 antes = [0, 0, 0, 0, 0]
@@ -145,12 +164,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2021
-hand = 8
+hand = 9
 players = ['SOMERVILLE', 'KURTZMAN', 'CHAN', 'MONNETTE', 'SILVER']
 finishing_stacks = [225000, 1620000, 860000, 1420000, 1395000]
 _time = '0:27:54'
 
-[9]
+[10]
 variant = 'FT'
 ante_trimming_status = false
 antes = [0, 0, 0, 0, 0]
@@ -164,12 +183,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2021
-hand = 9
+hand = 10
 players = ['CHAN', 'MONNETTE', 'SILVER', 'SOMERVILLE', 'KURTZMAN']
 finishing_stacks = [760000, 1380000, 1395000, 205000, 1780000]
 _time = '0:30:04'
 
-[10]
+[11]
 variant = 'FT'
 ante_trimming_status = false
 antes = [0, 0, 0, 0, 0]
@@ -183,12 +202,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2021
-hand = 10
+hand = 11
 players = ['SOMERVILLE', 'KURTZMAN', 'CHAN', 'MONNETTE', 'SILVER']
 finishing_stacks = [145000, 1540000, 760000, 1280000, 1795000]
 _time = '0:31:38'
 
-[11]
+[12]
 variant = 'FT'
 ante_trimming_status = false
 antes = [0, 0, 0, 0, 0]
@@ -202,12 +221,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2021
-hand = 11
+hand = 12
 players = ['SILVER', 'SOMERVILLE', 'KURTZMAN', 'CHAN', 'MONNETTE']
 finishing_stacks = [1735000, 165000, 1900000, 280000, 1440000]
 _time = '0:34:06'
 
-[12]
+[13]
 variant = 'FT'
 ante_trimming_status = false
 antes = [0, 0, 0, 0, 0]
@@ -221,12 +240,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2021
-hand = 12
+hand = 13
 players = ['SOMERVILLE', 'KURTZMAN', 'CHAN', 'MONNETTE', 'SILVER']
 finishing_stacks = [0, 1860000, 280000, 1440000, 1940000]
 _time = '0:36:06'
 
-[13]
+[14]
 variant = 'FT'
 ante_trimming_status = false
 antes = [0, 0, 0]
@@ -240,7 +259,7 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2021
-hand = 13
+hand = 14
 players = ['MONNETTE', 'SILVER', 'KURTZMAN']
 finishing_stacks = [1820000, 1740000, 1960000]
 _time = '0:42:06'

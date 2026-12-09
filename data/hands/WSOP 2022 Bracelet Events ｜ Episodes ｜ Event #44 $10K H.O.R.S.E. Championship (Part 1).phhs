@@ -170,6 +170,25 @@ finishing_stacks = [1160000, 0, 3557500, 7827500]
 _time = '0:33:42'
 
 [10]
+variant = 'FT'
+ante_trimming_status = false
+antes = [0, 0, 0]
+blinds_or_straddles = [75000, 150000, 0]
+small_bet = 150000
+big_bet = 300000
+starting_stacks = [1835000, 3110000, 7600000]
+actions = ['d dh p1 JcTc', 'd dh p2 Th5s', 'd dh p3 9c8c', 'p3 cbr 300000', 'p1 cbr 450000', 'p2 f', 'p3 cc', 'd db 8d6dQh', 'p1 cbr 150000', 'p3 cc', 'd db 9h', 'p1 cbr 300000', 'p3 cbr 600000', 'p1 cbr 900000', 'p3 cbr 1200000', 'p1 cbr 1235000', 'p3 cc', 'p1 sm JcTc', 'p3 sm 9c8c', 'd db Jd']
+event = 'WSOP 2022 Bracelet Events ｜ Episodes ｜ Event #44 $10K H.O.R.S.E. Championship (Part 1)'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2022
+hand = 10
+players = ['LONG', 'CHAIT', 'YEH']
+finishing_stacks = [3820000, 2960000, 5765000]
+_time = '0:38:20'
+
+[11]
 variant = 'FO/8'
 ante_trimming_status = false
 antes = [0, 0, 0]
@@ -183,7 +202,7 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2022
-hand = 10
+hand = 11
 players = ['YEH', 'LONG', 'CHAIT']
 finishing_stacks = [4940000, 3895000, 3710000]
 _time = '0:41:38'

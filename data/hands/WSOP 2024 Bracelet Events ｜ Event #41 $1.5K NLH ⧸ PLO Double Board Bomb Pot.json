@@ -716,7 +716,7 @@
    "d db Th"
   ],
   "pot": 1590000,
-  "error": null
+  "error": "ValueError('the hand is unfinished')"
  },
  {
   "time": "0:42:48",
@@ -2172,7 +2172,7 @@
    "d db 4dJdQs"
   ],
   "pot": 1090000,
-  "error": null
+  "error": "ValueError('the hand is unfinished')"
  },
  {
   "time": "2:18:24",
@@ -6429,7 +6429,7 @@
    "d db 7c4sJh"
   ],
   "pot": 1200000,
-  "error": null
+  "error": "ValueError('the hand is unfinished')"
  },
  {
   "time": "7:03:00",
@@ -7552,7 +7552,7 @@
    "d db 9h"
   ],
   "pot": 5400000,
-  "error": null
+  "error": "ValueError('the hand is unfinished')"
  },
  {
   "time": "8:56:26",

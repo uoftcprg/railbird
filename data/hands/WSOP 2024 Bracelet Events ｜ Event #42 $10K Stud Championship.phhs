@@ -229,6 +229,25 @@ _time = '0:25:54'
 [13]
 variant = 'F7S'
 ante_trimming_status = false
+antes = [5000, 5000, 5000, 5000, 5000]
+bring_in = 7000
+small_bet = 25000
+big_bet = 50000
+starting_stacks = [3310000, 624000, 112000, 512000, 1868000]
+actions = ['d dh p1 JsJh9d', 'd dh p2 5h4hTd', 'd dh p3 TsTc4c', 'd dh p4 Qs4s8h', 'd dh p5 Qc2dQh', 'p3 pb', 'p4 f', 'p5 cbr 25000', 'p1 cbr 50000', 'p2 f', 'p3 cbr 75000', 'p5 cbr 100000', 'p1 cc', 'p3 cbr 107000', 'p5 cc', 'p1 cc', 'd dh p1 9s', 'd dh p3 9c', 'd dh p5 5s', 'p1 cbr 25000', 'p5 cc', 'd dh p1 Kc', 'd dh p3 Ac', 'd dh p5 8d', 'p1 cbr 50000', 'p5 f', 'p1 sm JsJh9d9sKc', 'p3 sm TsTc4c9cAc', 'd dh p1 Qd', 'd dh p3 6h', 'd dh p1 2h', 'd dh p3 7d', 'p3 sm TsTc4c9cAc6h7d', 'p1 sm JsJh9d9sKcQd2h']
+event = 'WSOP 2024 Bracelet Events ｜ Event #42 $10K Stud Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 13
+players = ['OBST', 'DALY', 'MIZRACHI', 'LANG', 'VOLPE']
+finishing_stacks = [3569000, 619000, 0, 507000, 1731000]
+_time = '0:28:18'
+
+[14]
+variant = 'F7S'
+ante_trimming_status = false
 antes = [7000, 7000, 7000, 7000]
 bring_in = 10000
 small_bet = 30000
@@ -240,12 +259,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 13
+hand = 14
 players = ['OBST', 'DALY', 'LANG', 'VOLPE']
 finishing_stacks = [3392000, 547000, 495000, 1992000]
 _time = '0:33:42'
 
-[14]
+[15]
 variant = 'F7S'
 ante_trimming_status = false
 antes = [7000, 7000, 7000, 7000]
@@ -259,12 +278,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 14
+hand = 15
 players = ['OBST', 'DALY', 'LANG', 'VOLPE']
 finishing_stacks = [3375000, 540000, 488000, 2023000]
 _time = '0:37:24'
 
-[15]
+[16]
 variant = 'F7S'
 ante_trimming_status = false
 antes = [7000, 7000, 7000, 7000]
@@ -278,12 +297,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 15
+hand = 16
 players = ['OBST', 'DALY', 'LANG', 'VOLPE']
 finishing_stacks = [3338000, 533000, 549000, 2006000]
 _time = '0:38:30'
 
-[16]
+[17]
 variant = 'F7S'
 ante_trimming_status = false
 antes = [7000, 7000, 7000, 7000]
@@ -297,12 +316,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 16
+hand = 17
 players = ['OBST', 'DALY', 'LANG', 'VOLPE']
 finishing_stacks = [3489000, 516000, 422000, 1999000]
 _time = '0:39:42'
 
-[17]
+[18]
 variant = 'F7S'
 ante_trimming_status = false
 antes = [7000, 7000, 7000, 7000]
@@ -316,12 +335,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 17
+hand = 18
 players = ['OBST', 'DALY', 'LANG', 'VOLPE']
 finishing_stacks = [3212000, 509000, 385000, 2320000]
 _time = '0:41:42'
 
-[18]
+[19]
 variant = 'F7S'
 ante_trimming_status = false
 antes = [7000, 7000, 7000, 7000]
@@ -335,12 +354,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 18
+hand = 19
 players = ['OBST', 'DALY', 'LANG', 'VOLPE']
 finishing_stacks = [3195000, 540000, 378000, 2313000]
 _time = '0:45:24'
 
-[19]
+[20]
 variant = 'F7S'
 ante_trimming_status = false
 antes = [7000, 7000, 7000, 7000]
@@ -354,12 +373,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 19
+hand = 20
 players = ['OBST', 'DALY', 'LANG', 'VOLPE']
 finishing_stacks = [3336000, 473000, 371000, 2246000]
 _time = '0:46:18'
 
-[20]
+[21]
 variant = 'F7S'
 ante_trimming_status = false
 antes = [7000, 7000, 7000, 7000]
@@ -373,12 +392,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 20
+hand = 21
 players = ['OBST', 'DALY', 'LANG', 'VOLPE']
 finishing_stacks = [3329000, 456000, 402000, 2239000]
 _time = '0:48:36'
 
-[21]
+[22]
 variant = 'F7S'
 ante_trimming_status = false
 antes = [7000, 7000, 7000, 7000]
@@ -392,12 +411,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 21
+hand = 22
 players = ['OBST', 'DALY', 'LANG', 'VOLPE']
 finishing_stacks = [3322000, 487000, 395000, 2222000]
 _time = '0:50:00'
 
-[22]
+[23]
 variant = 'F7S'
 ante_trimming_status = false
 antes = [7000, 7000, 7000, 7000]
@@ -411,12 +430,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 22
+hand = 23
 players = ['OBST', 'DALY', 'LANG', 'VOLPE']
 finishing_stacks = [3353000, 480000, 378000, 2215000]
 _time = '0:51:24'
 
-[23]
+[24]
 variant = 'F7S'
 ante_trimming_status = false
 antes = [7000, 7000, 7000, 7000]
@@ -430,12 +449,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 23
+hand = 24
 players = ['OBST', 'DALY', 'LANG', 'VOLPE']
 finishing_stacks = [3286000, 463000, 371000, 2306000]
 _time = '0:51:48'
 
-[24]
+[25]
 variant = 'F7S'
 ante_trimming_status = false
 antes = [7000, 7000, 7000, 7000]
@@ -449,12 +468,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 24
+hand = 25
 players = ['OBST', 'DALY', 'LANG', 'VOLPE']
 finishing_stacks = [2949000, 824000, 354000, 2299000]
 _time = '0:53:30'
 
-[25]
+[26]
 variant = 'F7S'
 ante_trimming_status = false
 antes = [7000, 7000, 7000, 7000]
@@ -468,12 +487,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 25
+hand = 26
 players = ['OBST', 'DALY', 'LANG', 'VOLPE']
 finishing_stacks = [2942000, 817000, 385000, 2282000]
 _time = '0:57:18'
 
-[26]
+[27]
 variant = 'F7S'
 ante_trimming_status = false
 antes = [7000, 7000, 7000, 7000]
@@ -487,12 +506,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 26
+hand = 27
 players = ['OBST', 'DALY', 'LANG', 'VOLPE']
 finishing_stacks = [2993000, 780000, 378000, 2275000]
 _time = '0:58:00'
 
-[27]
+[28]
 variant = 'F7S'
 ante_trimming_status = false
 antes = [7000, 7000, 7000, 7000]
@@ -506,12 +525,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 27
+hand = 28
 players = ['OBST', 'DALY', 'LANG', 'VOLPE']
 finishing_stacks = [2986000, 811000, 371000, 2258000]
 _time = '0:59:12'
 
-[28]
+[29]
 variant = 'F7S'
 ante_trimming_status = false
 antes = [7000, 7000, 7000, 7000]
@@ -525,12 +544,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 28
+hand = 29
 players = ['OBST', 'DALY', 'LANG', 'VOLPE']
 finishing_stacks = [2969000, 804000, 364000, 2289000]
 _time = '1:00:18'
 
-[29]
+[30]
 variant = 'F7S'
 ante_trimming_status = false
 antes = [7000, 7000, 7000, 7000]
@@ -544,12 +563,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 29
+hand = 30
 players = ['OBST', 'DALY', 'LANG', 'VOLPE']
 finishing_stacks = [2932000, 855000, 357000, 2282000]
 _time = '1:01:18'
 
-[30]
+[31]
 variant = 'F7S'
 ante_trimming_status = false
 antes = [7000, 7000, 7000, 7000]
@@ -563,12 +582,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 30
+hand = 31
 players = ['OBST', 'DALY', 'LANG', 'VOLPE']
 finishing_stacks = [2915000, 886000, 350000, 2275000]
 _time = '1:03:18'
 
-[31]
+[32]
 variant = 'F7S'
 ante_trimming_status = false
 antes = [7000, 7000, 7000, 7000]
@@ -582,12 +601,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 31
+hand = 32
 players = ['OBST', 'DALY', 'LANG', 'VOLPE']
 finishing_stacks = [2908000, 879000, 333000, 2306000]
 _time = '1:04:18'
 
-[32]
+[33]
 variant = 'F7S'
 ante_trimming_status = false
 antes = [7000, 7000, 7000, 7000]
@@ -601,12 +620,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 32
+hand = 33
 players = ['OBST', 'DALY', 'LANG', 'VOLPE']
 finishing_stacks = [3029000, 862000, 326000, 2209000]
 _time = '1:05:18'
 
-[33]
+[34]
 variant = 'F7S'
 ante_trimming_status = false
 antes = [7000, 7000, 7000, 7000]
@@ -620,12 +639,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 33
+hand = 34
 players = ['OBST', 'DALY', 'LANG', 'VOLPE']
 finishing_stacks = [3270000, 855000, 109000, 2192000]
 _time = '1:07:18'
 
-[34]
+[35]
 variant = 'F7S'
 ante_trimming_status = false
 antes = [7000, 7000, 7000]
@@ -639,12 +658,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 34
+hand = 35
 players = ['OBST', 'DALY', 'VOLPE']
 finishing_stacks = [3256000, 1002000, 2168000]
 _time = '1:14:36'
 
-[35]
+[36]
 variant = 'F7S'
 ante_trimming_status = false
 antes = [7000, 7000, 7000]
@@ -658,12 +677,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 35
+hand = 36
 players = ['OBST', 'DALY', 'VOLPE']
 finishing_stacks = [3219000, 1046000, 2161000]
 _time = '1:15:00'
 
-[36]
+[37]
 variant = 'F7S'
 ante_trimming_status = false
 antes = [7000, 7000, 7000]
@@ -677,12 +696,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 36
+hand = 37
 players = ['OBST', 'DALY', 'VOLPE']
 finishing_stacks = [3122000, 1160000, 2144000]
 _time = '1:16:18'
 
-[37]
+[38]
 variant = 'F7S'
 ante_trimming_status = false
 antes = [7000, 7000, 7000]
@@ -696,12 +715,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 37
+hand = 38
 players = ['OBST', 'DALY', 'VOLPE']
 finishing_stacks = [3146000, 1143000, 2137000]
 _time = '1:18:46'
 
-[38]
+[39]
 variant = 'F7S'
 ante_trimming_status = false
 antes = [7000, 7000, 7000]
@@ -715,12 +734,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 38
+hand = 39
 players = ['OBST', 'DALY', 'VOLPE']
 finishing_stacks = [3129000, 1136000, 2161000]
 _time = '1:19:34'
 
-[39]
+[40]
 variant = 'F7S'
 ante_trimming_status = false
 antes = [7000, 7000, 7000]
@@ -734,12 +753,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 39
+hand = 40
 players = ['OBST', 'DALY', 'VOLPE']
 finishing_stacks = [3062000, 1210000, 2154000]
 _time = '1:20:34'
 
-[40]
+[41]
 variant = 'F7S'
 ante_trimming_status = false
 antes = [7000, 7000, 7000]
@@ -753,12 +772,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 40
+hand = 41
 players = ['OBST', 'DALY', 'VOLPE']
 finishing_stacks = [3055000, 1314000, 2057000]
 _time = '1:22:18'
 
-[41]
+[42]
 variant = 'F7S'
 ante_trimming_status = false
 antes = [7000, 7000, 7000]
@@ -772,12 +791,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 41
+hand = 42
 players = ['OBST', 'DALY', 'VOLPE']
 finishing_stacks = [2958000, 1418000, 2050000]
 _time = '1:24:02'
 
-[42]
+[43]
 variant = 'F7S'
 ante_trimming_status = false
 antes = [7000, 7000, 7000]
@@ -791,12 +810,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 42
+hand = 43
 players = ['OBST', 'DALY', 'VOLPE']
 finishing_stacks = [2941000, 1411000, 2074000]
 _time = '1:25:54'
 
-[43]
+[44]
 variant = 'F7S'
 ante_trimming_status = false
 antes = [7000, 7000, 7000]
@@ -810,12 +829,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 43
+hand = 44
 players = ['OBST', 'DALY', 'VOLPE']
 finishing_stacks = [2904000, 1465000, 2057000]
 _time = '1:26:52'
 
-[44]
+[45]
 variant = 'F7S'
 ante_trimming_status = false
 antes = [7000, 7000, 7000]
@@ -829,12 +848,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 44
+hand = 45
 players = ['OBST', 'DALY', 'VOLPE']
 finishing_stacks = [2837000, 1539000, 2050000]
 _time = '1:27:56'
 
-[45]
+[46]
 variant = 'F7S'
 ante_trimming_status = false
 antes = [7000, 7000, 7000]
@@ -848,12 +867,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 45
+hand = 46
 players = ['OBST', 'DALY', 'VOLPE']
 finishing_stacks = [2590000, 1532000, 2304000]
 _time = '1:29:24'
 
-[46]
+[47]
 variant = 'F7S'
 ante_trimming_status = false
 antes = [7000, 7000, 7000]
@@ -867,12 +886,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 46
+hand = 47
 players = ['OBST', 'DALY', 'VOLPE']
 finishing_stacks = [2493000, 1646000, 2287000]
 _time = '1:32:42'
 
-[47]
+[48]
 variant = 'F7S'
 ante_trimming_status = false
 antes = [7000, 7000, 7000]
@@ -886,12 +905,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 47
+hand = 48
 players = ['OBST', 'DALY', 'VOLPE']
 finishing_stacks = [2426000, 1459000, 2541000]
 _time = '1:34:14'
 
-[48]
+[49]
 variant = 'F7S'
 ante_trimming_status = false
 antes = [7000, 7000, 7000]
@@ -905,12 +924,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 48
+hand = 49
 players = ['OBST', 'DALY', 'VOLPE']
 finishing_stacks = [2059000, 1863000, 2504000]
 _time = '1:37:16'
 
-[49]
+[50]
 variant = 'F7S'
 ante_trimming_status = false
 antes = [7000, 7000, 7000]
@@ -924,12 +943,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 49
+hand = 50
 players = ['OBST', 'DALY', 'VOLPE']
 finishing_stacks = [1842000, 1646000, 2938000]
 _time = '1:40:18'
 
-[50]
+[51]
 variant = 'F7S'
 ante_trimming_status = false
 antes = [7000, 7000, 7000]
@@ -943,12 +962,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 50
+hand = 51
 players = ['OBST', 'DALY', 'VOLPE']
 finishing_stacks = [2076000, 1629000, 2721000]
 _time = '1:43:26'
 
-[51]
+[52]
 variant = 'F7S'
 ante_trimming_status = false
 antes = [7000, 7000, 7000]
@@ -962,12 +981,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 51
+hand = 52
 players = ['OBST', 'DALY', 'VOLPE']
 finishing_stacks = [2190000, 1612000, 2624000]
 _time = '1:46:36'
 
-[52]
+[53]
 variant = 'F7S'
 ante_trimming_status = false
 antes = [7000, 7000, 7000]
@@ -981,12 +1000,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 52
+hand = 53
 players = ['OBST', 'DALY', 'VOLPE']
 finishing_stacks = [2214000, 1605000, 2607000]
 _time = '1:48:12'
 
-[53]
+[54]
 variant = 'F7S'
 ante_trimming_status = false
 antes = [7000, 7000, 7000]
@@ -1000,12 +1019,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 53
+hand = 54
 players = ['OBST', 'DALY', 'VOLPE']
 finishing_stacks = [2197000, 1629000, 2600000]
 _time = '1:48:58'
 
-[54]
+[55]
 variant = 'F7S'
 ante_trimming_status = false
 antes = [7000, 7000, 7000]
@@ -1019,12 +1038,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 54
+hand = 55
 players = ['OBST', 'DALY', 'VOLPE']
 finishing_stacks = [2311000, 1612000, 2503000]
 _time = '1:49:40'
 
-[55]
+[56]
 variant = 'F7S'
 ante_trimming_status = false
 antes = [7000, 7000, 7000]
@@ -1038,12 +1057,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 55
+hand = 56
 players = ['OBST', 'DALY', 'VOLPE']
 finishing_stacks = [2445000, 1485000, 2496000]
 _time = '1:51:06'
 
-[56]
+[57]
 variant = 'F7S'
 ante_trimming_status = false
 antes = [7000, 7000, 7000]
@@ -1057,12 +1076,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 56
+hand = 57
 players = ['OBST', 'DALY', 'VOLPE']
 finishing_stacks = [2438000, 1619000, 2369000]
 _time = '1:53:06'
 
-[57]
+[58]
 variant = 'F7S'
 ante_trimming_status = false
 antes = [7000, 7000, 7000]
@@ -1076,12 +1095,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 57
+hand = 58
 players = ['OBST', 'DALY', 'VOLPE']
 finishing_stacks = [2431000, 1552000, 2443000]
 _time = '1:55:14'
 
-[58]
+[59]
 variant = 'F7S'
 ante_trimming_status = false
 antes = [7000, 7000, 7000]
@@ -1095,12 +1114,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 58
+hand = 59
 players = ['OBST', 'DALY', 'VOLPE']
 finishing_stacks = [2414000, 1395000, 2617000]
 _time = '1:56:44'
 
-[59]
+[60]
 variant = 'F7S'
 ante_trimming_status = false
 antes = [7000, 7000, 7000]
@@ -1114,12 +1133,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 59
+hand = 60
 players = ['OBST', 'DALY', 'VOLPE']
 finishing_stacks = [2428000, 1388000, 2610000]
 _time = '1:58:46'
 
-[60]
+[61]
 variant = 'F7S'
 ante_trimming_status = false
 antes = [7000, 7000, 7000]
@@ -1133,12 +1152,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 60
+hand = 61
 players = ['OBST', 'DALY', 'VOLPE']
 finishing_stacks = [2452000, 1381000, 2593000]
 _time = '1:59:20'
 
-[61]
+[62]
 variant = 'F7S'
 ante_trimming_status = false
 antes = [7000, 7000, 7000]
@@ -1152,12 +1171,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 61
+hand = 62
 players = ['OBST', 'DALY', 'VOLPE']
 finishing_stacks = [2476000, 1364000, 2586000]
 _time = '2:00:06'
 
-[62]
+[63]
 variant = 'F7S'
 ante_trimming_status = false
 antes = [7000, 7000, 7000]
@@ -1171,12 +1190,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 62
+hand = 63
 players = ['OBST', 'DALY', 'VOLPE']
 finishing_stacks = [2500000, 1357000, 2569000]
 _time = '2:00:52'
 
-[63]
+[64]
 variant = 'F7S'
 ante_trimming_status = false
 antes = [7000, 7000, 7000]
@@ -1190,12 +1209,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 63
+hand = 64
 players = ['OBST', 'DALY', 'VOLPE']
 finishing_stacks = [2483000, 1350000, 2593000]
 _time = '2:01:34'
 
-[64]
+[65]
 variant = 'F7S'
 ante_trimming_status = false
 antes = [7000, 7000, 7000]
@@ -1209,12 +1228,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 64
+hand = 65
 players = ['OBST', 'DALY', 'VOLPE']
 finishing_stacks = [2356000, 1514000, 2556000]
 _time = '2:02:14'
 
-[65]
+[66]
 variant = 'F7S'
 ante_trimming_status = false
 antes = [10000, 10000, 10000]
@@ -1228,12 +1247,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 65
+hand = 66
 players = ['OBST', 'DALY', 'VOLPE']
 finishing_stacks = [2345000, 1220000, 2860000]
 _time = '2:06:22'
 
-[66]
+[67]
 variant = 'F7S'
 ante_trimming_status = false
 antes = [10000, 10000, 10000]
@@ -1247,12 +1266,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 66
+hand = 67
 players = ['OBST', 'DALY', 'VOLPE']
 finishing_stacks = [2305000, 1280000, 2840000]
 _time = '2:10:16'
 
-[67]
+[68]
 variant = 'F7S'
 ante_trimming_status = false
 antes = [10000, 10000, 10000]
@@ -1266,12 +1285,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 67
+hand = 68
 players = ['OBST', 'DALY', 'VOLPE']
 finishing_stacks = [2335000, 1260000, 2830000]
 _time = '2:11:06'
 
-[68]
+[69]
 variant = 'F7S'
 ante_trimming_status = false
 antes = [10000, 10000, 10000]
@@ -1285,12 +1304,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 68
+hand = 69
 players = ['OBST', 'DALY', 'VOLPE']
 finishing_stacks = [2325000, 930000, 3170000]
 _time = '2:11:52'
 
-[69]
+[70]
 variant = 'F7S'
 ante_trimming_status = false
 antes = [10000, 10000, 10000]
@@ -1304,12 +1323,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 69
+hand = 70
 players = ['OBST', 'DALY', 'VOLPE']
 finishing_stacks = [2315000, 1270000, 2840000]
 _time = '2:14:58'
 
-[70]
+[71]
 variant = 'F7S'
 ante_trimming_status = false
 antes = [10000, 10000, 10000]
@@ -1323,12 +1342,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 70
+hand = 71
 players = ['OBST', 'DALY', 'VOLPE']
 finishing_stacks = [2345000, 1260000, 2820000]
 _time = '2:18:14'
 
-[71]
+[72]
 variant = 'F7S'
 ante_trimming_status = false
 antes = [10000, 10000, 10000]
@@ -1342,12 +1361,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 71
+hand = 72
 players = ['OBST', 'DALY', 'VOLPE']
 finishing_stacks = [2525000, 1250000, 2650000]
 _time = '2:18:56'
 
-[72]
+[73]
 variant = 'F7S'
 ante_trimming_status = false
 antes = [10000, 10000, 10000]
@@ -1361,12 +1380,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 72
+hand = 73
 players = ['OBST', 'DALY', 'VOLPE']
 finishing_stacks = [2515000, 1160000, 2750000]
 _time = '2:22:48'
 
-[73]
+[74]
 variant = 'F7S'
 ante_trimming_status = false
 antes = [10000, 10000, 10000]
@@ -1380,12 +1399,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 73
+hand = 74
 players = ['OBST', 'DALY', 'VOLPE']
 finishing_stacks = [2475000, 1100000, 2850000]
 _time = '2:25:40'
 
-[74]
+[75]
 variant = 'F7S'
 ante_trimming_status = false
 antes = [10000, 10000, 10000]
@@ -1399,12 +1418,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 74
+hand = 75
 players = ['OBST', 'DALY', 'VOLPE']
 finishing_stacks = [2145000, 1440000, 2840000]
 _time = '2:26:36'
 
-[75]
+[76]
 variant = 'F7S'
 ante_trimming_status = false
 antes = [10000, 10000, 10000]
@@ -1418,12 +1437,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 75
+hand = 76
 players = ['OBST', 'DALY', 'VOLPE']
 finishing_stacks = [2135000, 1420000, 2870000]
 _time = '2:29:34'
 
-[76]
+[77]
 variant = 'F7S'
 ante_trimming_status = false
 antes = [10000, 10000, 10000]
@@ -1437,12 +1456,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 76
+hand = 77
 players = ['OBST', 'DALY', 'VOLPE']
 finishing_stacks = [2125000, 1480000, 2820000]
 _time = '2:30:30'
 
-[77]
+[78]
 variant = 'F7S'
 ante_trimming_status = false
 antes = [10000, 10000, 10000]
@@ -1456,12 +1475,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 77
+hand = 78
 players = ['OBST', 'DALY', 'VOLPE']
 finishing_stacks = [2105000, 2110000, 2210000]
 _time = '2:31:38'
 
-[78]
+[79]
 variant = 'F7S'
 ante_trimming_status = false
 antes = [10000, 10000, 10000]
@@ -1475,12 +1494,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 78
+hand = 79
 players = ['OBST', 'DALY', 'VOLPE']
 finishing_stacks = [2095000, 2290000, 2040000]
 _time = '2:36:16'
 
-[79]
+[80]
 variant = 'F7S'
 ante_trimming_status = false
 antes = [10000, 10000, 10000]
@@ -1494,12 +1513,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 79
+hand = 80
 players = ['OBST', 'DALY', 'VOLPE']
 finishing_stacks = [2395000, 2040000, 1990000]
 _time = '2:37:48'
 
-[80]
+[81]
 variant = 'F7S'
 ante_trimming_status = false
 antes = [10000, 10000, 10000]
@@ -1513,12 +1532,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 80
+hand = 81
 players = ['OBST', 'DALY', 'VOLPE']
 finishing_stacks = [2425000, 2030000, 1970000]
 _time = '2:40:40'
 
-[81]
+[82]
 variant = 'F7S'
 ante_trimming_status = false
 antes = [10000, 10000, 10000]
@@ -1532,12 +1551,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 81
+hand = 82
 players = ['OBST', 'DALY', 'VOLPE']
 finishing_stacks = [2765000, 1700000, 1960000]
 _time = '2:41:00'
 
-[82]
+[83]
 variant = 'F7S'
 ante_trimming_status = false
 antes = [10000, 10000, 10000]
@@ -1551,12 +1570,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 82
+hand = 83
 players = ['OBST', 'DALY', 'VOLPE']
 finishing_stacks = [2755000, 1610000, 2060000]
 _time = '2:43:00'
 
-[83]
+[84]
 variant = 'F7S'
 ante_trimming_status = false
 antes = [10000, 10000, 10000]
@@ -1570,12 +1589,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 83
+hand = 84
 players = ['OBST', 'DALY', 'VOLPE']
 finishing_stacks = [3225000, 1590000, 1610000]
 _time = '2:44:24'
 
-[84]
+[85]
 variant = 'F7S'
 ante_trimming_status = false
 antes = [10000, 10000, 10000]
@@ -1589,12 +1608,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 84
+hand = 85
 players = ['OBST', 'DALY', 'VOLPE']
 finishing_stacks = [3565000, 1260000, 1600000]
 _time = '2:47:30'
 
-[85]
+[86]
 variant = 'F7S'
 ante_trimming_status = false
 antes = [10000, 10000, 10000]
@@ -1608,12 +1627,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 85
+hand = 86
 players = ['OBST', 'DALY', 'VOLPE']
 finishing_stacks = [4025000, 810000, 1590000]
 _time = '2:51:00'
 
-[86]
+[87]
 variant = 'F7S'
 ante_trimming_status = false
 antes = [10000, 10000, 10000]
@@ -1627,12 +1646,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 86
+hand = 87
 players = ['OBST', 'DALY', 'VOLPE']
 finishing_stacks = [3975000, 880000, 1570000]
 _time = '2:53:54'
 
-[87]
+[88]
 variant = 'F7S'
 ante_trimming_status = false
 antes = [10000, 10000, 10000]
@@ -1646,12 +1665,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 87
+hand = 88
 players = ['OBST', 'DALY', 'VOLPE']
 finishing_stacks = [4005000, 870000, 1550000]
 _time = '2:55:00'
 
-[88]
+[89]
 variant = 'F7S'
 ante_trimming_status = false
 antes = [10000, 10000, 10000]
@@ -1665,12 +1684,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 88
+hand = 89
 players = ['OBST', 'DALY', 'VOLPE']
 finishing_stacks = [3985000, 900000, 1540000]
 _time = '2:55:54'
 
-[89]
+[90]
 variant = 'F7S'
 ante_trimming_status = false
 antes = [10000, 10000, 10000]
@@ -1684,12 +1703,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 89
+hand = 90
 players = ['OBST', 'DALY', 'VOLPE']
 finishing_stacks = [3655000, 890000, 1880000]
 _time = '2:56:36'
 
-[90]
+[91]
 variant = 'F7S'
 ante_trimming_status = false
 antes = [10000, 10000, 10000]
@@ -1703,12 +1722,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 90
+hand = 91
 players = ['OBST', 'DALY', 'VOLPE']
 finishing_stacks = [3685000, 880000, 1860000]
 _time = '2:59:30'
 
-[91]
+[92]
 variant = 'F7S'
 ante_trimming_status = false
 antes = [10000, 10000, 10000]
@@ -1722,12 +1741,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 91
+hand = 92
 players = ['OBST', 'DALY', 'VOLPE']
 finishing_stacks = [3515000, 830000, 2080000]
 _time = '3:00:24'
 
-[92]
+[93]
 variant = 'F7S'
 ante_trimming_status = false
 antes = [10000, 10000, 10000]
@@ -1741,12 +1760,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 92
+hand = 93
 players = ['OBST', 'DALY', 'VOLPE']
 finishing_stacks = [3495000, 860000, 2070000]
 _time = '3:02:18'
 
-[93]
+[94]
 variant = 'F7S'
 ante_trimming_status = false
 antes = [10000, 10000, 10000]
@@ -1760,12 +1779,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 93
+hand = 94
 players = ['OBST', 'DALY', 'VOLPE']
 finishing_stacks = [3465000, 800000, 2160000]
 _time = '3:04:18'
 
-[94]
+[95]
 variant = 'F7S'
 ante_trimming_status = false
 antes = [10000, 10000, 10000]
@@ -1779,12 +1798,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 94
+hand = 95
 players = ['OBST', 'DALY', 'VOLPE']
 finishing_stacks = [3615000, 780000, 2030000]
 _time = '3:05:06'
 
-[95]
+[96]
 variant = 'F7S'
 ante_trimming_status = false
 antes = [10000, 10000, 10000]
@@ -1798,12 +1817,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 95
+hand = 96
 players = ['OBST', 'DALY', 'VOLPE']
 finishing_stacks = [3755000, 770000, 1900000]
 _time = '3:06:48'
 
-[96]
+[97]
 variant = 'F7S'
 ante_trimming_status = false
 antes = [10000, 10000, 10000]
@@ -1817,12 +1836,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 96
+hand = 97
 players = ['OBST', 'DALY', 'VOLPE']
 finishing_stacks = [3745000, 870000, 1810000]
 _time = '3:08:30'
 
-[97]
+[98]
 variant = 'F7S'
 ante_trimming_status = false
 antes = [10000, 10000, 10000]
@@ -1836,12 +1855,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 97
+hand = 98
 players = ['OBST', 'DALY', 'VOLPE']
 finishing_stacks = [3655000, 860000, 1910000]
 _time = '3:10:36'
 
-[98]
+[99]
 variant = 'F7S'
 ante_trimming_status = false
 antes = [10000, 10000, 10000]
@@ -1855,12 +1874,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 98
+hand = 99
 players = ['OBST', 'DALY', 'VOLPE']
 finishing_stacks = [3485000, 1040000, 1900000]
 _time = '3:12:00'
 
-[99]
+[100]
 variant = 'F7S'
 ante_trimming_status = false
 antes = [10000, 10000, 10000]
@@ -1874,12 +1893,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 99
+hand = 100
 players = ['OBST', 'DALY', 'VOLPE']
 finishing_stacks = [3225000, 1000000, 2200000]
 _time = '3:16:12'
 
-[100]
+[101]
 variant = 'F7S'
 ante_trimming_status = false
 antes = [10000, 10000, 10000]
@@ -1893,12 +1912,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 100
+hand = 101
 players = ['OBST', 'DALY', 'VOLPE']
 finishing_stacks = [3245000, 990000, 2190000]
 _time = '3:19:36'
 
-[101]
+[102]
 variant = 'F7S'
 ante_trimming_status = false
 antes = [10000, 10000, 10000]
@@ -1912,12 +1931,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 101
+hand = 102
 players = ['OBST', 'DALY', 'VOLPE']
 finishing_stacks = [3225000, 1440000, 1760000]
 _time = '3:21:48'
 
-[102]
+[103]
 variant = 'F7S'
 ante_trimming_status = false
 antes = [10000, 10000, 10000]
@@ -1931,12 +1950,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 102
+hand = 103
 players = ['OBST', 'DALY', 'VOLPE']
 finishing_stacks = [3525000, 1150000, 1750000]
 _time = '3:25:20'
 
-[103]
+[104]
 variant = 'F7S'
 ante_trimming_status = false
 antes = [10000, 10000, 10000]
@@ -1950,12 +1969,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 103
+hand = 104
 players = ['OBST', 'DALY', 'VOLPE']
 finishing_stacks = [3355000, 1140000, 1930000]
 _time = '3:28:00'
 
-[104]
+[105]
 variant = 'F7S'
 ante_trimming_status = false
 antes = [10000, 10000, 10000]
@@ -1969,12 +1988,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 104
+hand = 105
 players = ['OBST', 'DALY', 'VOLPE']
 finishing_stacks = [3065000, 1130000, 2230000]
 _time = '3:29:54'
 
-[105]
+[106]
 variant = 'F7S'
 ante_trimming_status = false
 antes = [10000, 10000, 10000]
@@ -1988,12 +2007,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 105
+hand = 106
 players = ['OBST', 'DALY', 'VOLPE']
 finishing_stacks = [3045000, 920000, 2460000]
 _time = '3:32:22'
 
-[106]
+[107]
 variant = 'F7S'
 ante_trimming_status = false
 antes = [10000, 10000, 10000]
@@ -2007,12 +2026,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 106
+hand = 107
 players = ['OBST', 'DALY', 'VOLPE']
 finishing_stacks = [3035000, 900000, 2490000]
 _time = '3:34:32'
 
-[107]
+[108]
 variant = 'F7S'
 ante_trimming_status = false
 antes = [10000, 10000, 10000]
@@ -2026,12 +2045,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 107
+hand = 108
 players = ['OBST', 'DALY', 'VOLPE']
 finishing_stacks = [3185000, 770000, 2470000]
 _time = '3:35:18'
 
-[108]
+[109]
 variant = 'F7S'
 ante_trimming_status = false
 antes = [10000, 10000, 10000]
@@ -2045,12 +2064,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 108
+hand = 109
 players = ['OBST', 'DALY', 'VOLPE']
 finishing_stacks = [3695000, 760000, 1970000]
 _time = '3:38:14'
 
-[109]
+[110]
 variant = 'F7S'
 ante_trimming_status = false
 antes = [10000, 10000, 10000]
@@ -2064,12 +2083,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 109
+hand = 110
 players = ['OBST', 'DALY', 'VOLPE']
 finishing_stacks = [3335000, 735000, 2355000]
 _time = '3:41:38'
 
-[110]
+[111]
 variant = 'F7S'
 ante_trimming_status = false
 antes = [10000, 10000, 10000]
@@ -2083,12 +2102,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 110
+hand = 111
 players = ['OBST', 'DALY', 'VOLPE']
 finishing_stacks = [3325000, 770000, 2330000]
 _time = '3:44:58'
 
-[111]
+[112]
 variant = 'F7S'
 ante_trimming_status = false
 antes = [10000, 10000, 10000]
@@ -2102,12 +2121,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 111
+hand = 112
 players = ['OBST', 'DALY', 'VOLPE']
 finishing_stacks = [3360000, 760000, 2305000]
 _time = '3:46:20'
 
-[112]
+[113]
 variant = 'F7S'
 ante_trimming_status = false
 antes = [10000, 10000, 10000]
@@ -2121,12 +2140,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 112
+hand = 113
 players = ['OBST', 'DALY', 'VOLPE']
 finishing_stacks = [3300000, 750000, 2375000]
 _time = '3:47:04'
 
-[113]
+[114]
 variant = 'F7S'
 ante_trimming_status = false
 antes = [10000, 10000, 10000]
@@ -2140,12 +2159,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 113
+hand = 114
 players = ['OBST', 'DALY', 'VOLPE']
 finishing_stacks = [3290000, 725000, 2410000]
 _time = '3:48:10'
 
-[114]
+[115]
 variant = 'F7S'
 ante_trimming_status = false
 antes = [10000, 10000, 10000]
@@ -2159,12 +2178,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 114
+hand = 115
 players = ['OBST', 'DALY', 'VOLPE']
 finishing_stacks = [3280000, 715000, 2430000]
 _time = '3:48:50'
 
-[115]
+[116]
 variant = 'F7S'
 ante_trimming_status = false
 antes = [10000, 10000, 10000]
@@ -2178,12 +2197,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 115
+hand = 116
 players = ['OBST', 'DALY', 'VOLPE']
 finishing_stacks = [2960000, 725000, 2740000]
 _time = '3:51:56'
 
-[116]
+[117]
 variant = 'F7S'
 ante_trimming_status = false
 antes = [10000, 10000, 10000]
@@ -2197,12 +2216,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 116
+hand = 117
 players = ['OBST', 'DALY', 'VOLPE']
 finishing_stacks = [3545000, 700000, 2180000]
 _time = '3:54:04'
 
-[117]
+[118]
 variant = 'F7S'
 ante_trimming_status = false
 antes = [10000, 10000, 10000]
@@ -2216,12 +2235,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 117
+hand = 118
 players = ['OBST', 'DALY', 'VOLPE']
 finishing_stacks = [3035000, 490000, 2900000]
 _time = '3:57:24'
 
-[118]
+[119]
 variant = 'F7S'
 ante_trimming_status = false
 antes = [10000, 10000]
@@ -2235,12 +2254,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 118
+hand = 119
 players = ['OBST', 'VOLPE']
 finishing_stacks = [3595000, 2830000]
 _time = '4:06:12'
 
-[119]
+[120]
 variant = 'F7S'
 ante_trimming_status = false
 antes = [10000, 10000]
@@ -2254,12 +2273,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 119
+hand = 120
 players = ['OBST', 'VOLPE']
 finishing_stacks = [3285000, 3140000]
 _time = '4:06:42'
 
-[120]
+[121]
 variant = 'F7S'
 ante_trimming_status = false
 antes = [10000, 10000]
@@ -2273,12 +2292,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 120
+hand = 121
 players = ['OBST', 'VOLPE']
 finishing_stacks = [3470000, 2955000]
 _time = '4:09:48'
 
-[121]
+[122]
 variant = 'F7S'
 ante_trimming_status = false
 antes = [10000, 10000]
@@ -2292,12 +2311,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 121
+hand = 122
 players = ['OBST', 'VOLPE']
 finishing_stacks = [3495000, 2930000]
 _time = '4:11:36'
 
-[122]
+[123]
 variant = 'F7S'
 ante_trimming_status = false
 antes = [10000, 10000]
@@ -2311,12 +2330,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 122
+hand = 123
 players = ['OBST', 'VOLPE']
 finishing_stacks = [3385000, 3040000]
 _time = '4:12:36'
 
-[123]
+[124]
 variant = 'F7S'
 ante_trimming_status = false
 antes = [10000, 10000]
@@ -2330,12 +2349,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 123
+hand = 124
 players = ['OBST', 'VOLPE']
 finishing_stacks = [3360000, 3065000]
 _time = '4:13:36'
 
-[124]
+[125]
 variant = 'F7S'
 ante_trimming_status = false
 antes = [10000, 10000]
@@ -2349,12 +2368,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 124
+hand = 125
 players = ['OBST', 'VOLPE']
 finishing_stacks = [3300000, 3125000]
 _time = '4:14:18'
 
-[125]
+[126]
 variant = 'F7S'
 ante_trimming_status = false
 antes = [10000, 10000]
@@ -2368,12 +2387,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 125
+hand = 126
 players = ['OBST', 'VOLPE']
 finishing_stacks = [3310000, 3115000]
 _time = '4:15:12'
 
-[126]
+[127]
 variant = 'F7S'
 ante_trimming_status = false
 antes = [10000, 10000]
@@ -2387,12 +2406,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 126
+hand = 127
 players = ['OBST', 'VOLPE']
 finishing_stacks = [3470000, 2955000]
 _time = '4:15:48'
 
-[127]
+[128]
 variant = 'F7S'
 ante_trimming_status = false
 antes = [10000, 10000]
@@ -2406,12 +2425,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 127
+hand = 128
 players = ['OBST', 'VOLPE']
 finishing_stacks = [3410000, 3015000]
 _time = '4:17:18'
 
-[128]
+[129]
 variant = 'F7S'
 ante_trimming_status = false
 antes = [10000, 10000]
@@ -2425,12 +2444,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 128
+hand = 129
 players = ['OBST', 'VOLPE']
 finishing_stacks = [3385000, 3040000]
 _time = '4:18:18'
 
-[129]
+[130]
 variant = 'F7S'
 ante_trimming_status = false
 antes = [10000, 10000]
@@ -2444,12 +2463,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 129
+hand = 130
 players = ['OBST', 'VOLPE']
 finishing_stacks = [3545000, 2880000]
 _time = '4:18:54'
 
-[130]
+[131]
 variant = 'F7S'
 ante_trimming_status = false
 antes = [10000, 10000]
@@ -2463,12 +2482,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 130
+hand = 131
 players = ['OBST', 'VOLPE']
 finishing_stacks = [3520000, 2905000]
 _time = '4:20:24'
 
-[131]
+[132]
 variant = 'F7S'
 ante_trimming_status = false
 antes = [10000, 10000]
@@ -2482,12 +2501,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 131
+hand = 132
 players = ['OBST', 'VOLPE']
 finishing_stacks = [3680000, 2745000]
 _time = '4:21:06'
 
-[132]
+[133]
 variant = 'F7S'
 ante_trimming_status = false
 antes = [10000, 10000]
@@ -2501,12 +2520,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 132
+hand = 133
 players = ['OBST', 'VOLPE']
 finishing_stacks = [3790000, 2635000]
 _time = '4:22:42'
 
-[133]
+[134]
 variant = 'F7S'
 ante_trimming_status = false
 antes = [10000, 10000]
@@ -2520,12 +2539,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 133
+hand = 134
 players = ['OBST', 'VOLPE']
 finishing_stacks = [3815000, 2610000]
 _time = '4:24:06'
 
-[134]
+[135]
 variant = 'F7S'
 ante_trimming_status = false
 antes = [10000, 10000]
@@ -2539,12 +2558,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 134
+hand = 135
 players = ['OBST', 'VOLPE']
 finishing_stacks = [4325000, 2100000]
 _time = '4:25:00'
 
-[135]
+[136]
 variant = 'F7S'
 ante_trimming_status = false
 antes = [10000, 10000]
@@ -2558,12 +2577,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 135
+hand = 136
 players = ['OBST', 'VOLPE']
 finishing_stacks = [4550000, 1875000]
 _time = '4:28:24'
 
-[136]
+[137]
 variant = 'F7S'
 ante_trimming_status = false
 antes = [10000, 10000]
@@ -2577,12 +2596,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 136
+hand = 137
 players = ['OBST', 'VOLPE']
 finishing_stacks = [4390000, 2035000]
 _time = '4:30:48'
 
-[137]
+[138]
 variant = 'F7S'
 ante_trimming_status = false
 antes = [10000, 10000]
@@ -2596,12 +2615,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 137
+hand = 138
 players = ['OBST', 'VOLPE']
 finishing_stacks = [4330000, 2095000]
 _time = '4:32:18'
 
-[138]
+[139]
 variant = 'F7S'
 ante_trimming_status = false
 antes = [10000, 10000]
@@ -2615,12 +2634,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 138
+hand = 139
 players = ['OBST', 'VOLPE']
 finishing_stacks = [4355000, 2070000]
 _time = '4:33:00'
 
-[139]
+[140]
 variant = 'F7S'
 ante_trimming_status = false
 antes = [10000, 10000]
@@ -2634,12 +2653,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 139
+hand = 140
 players = ['OBST', 'VOLPE']
 finishing_stacks = [4380000, 2045000]
 _time = '4:33:30'
 
-[140]
+[141]
 variant = 'F7S'
 ante_trimming_status = false
 antes = [10000, 10000]
@@ -2653,12 +2672,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 140
+hand = 141
 players = ['OBST', 'VOLPE']
 finishing_stacks = [4270000, 2155000]
 _time = '4:34:18'
 
-[141]
+[142]
 variant = 'F7S'
 ante_trimming_status = false
 antes = [10000, 10000]
@@ -2672,12 +2691,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 141
+hand = 142
 players = ['OBST', 'VOLPE']
 finishing_stacks = [4220000, 2205000]
 _time = '4:36:24'
 
-[142]
+[143]
 variant = 'F7S'
 ante_trimming_status = false
 antes = [10000, 10000]
@@ -2691,12 +2710,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 142
+hand = 143
 players = ['OBST', 'VOLPE']
 finishing_stacks = [4555000, 1870000]
 _time = '4:38:58'
 
-[143]
+[144]
 variant = 'F7S'
 ante_trimming_status = false
 antes = [10000, 10000]
@@ -2710,12 +2729,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 143
+hand = 144
 players = ['OBST', 'VOLPE']
 finishing_stacks = [4530000, 1895000]
 _time = '4:40:36'
 
-[144]
+[145]
 variant = 'F7S'
 ante_trimming_status = false
 antes = [10000, 10000]
@@ -2729,12 +2748,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 144
+hand = 145
 players = ['OBST', 'VOLPE']
 finishing_stacks = [4940000, 1485000]
 _time = '4:41:36'
 
-[145]
+[146]
 variant = 'F7S'
 ante_trimming_status = false
 antes = [10000, 10000]
@@ -2748,12 +2767,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 145
+hand = 146
 players = ['OBST', 'VOLPE']
 finishing_stacks = [4915000, 1510000]
 _time = '4:44:54'
 
-[146]
+[147]
 variant = 'F7S'
 ante_trimming_status = false
 antes = [10000, 10000]
@@ -2767,12 +2786,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 146
+hand = 147
 players = ['OBST', 'VOLPE']
 finishing_stacks = [4890000, 1535000]
 _time = '4:45:24'
 
-[147]
+[148]
 variant = 'F7S'
 ante_trimming_status = false
 antes = [10000, 10000]
@@ -2786,12 +2805,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 147
+hand = 148
 players = ['OBST', 'VOLPE']
 finishing_stacks = [4915000, 1510000]
 _time = '4:46:18'
 
-[148]
+[149]
 variant = 'F7S'
 ante_trimming_status = false
 antes = [10000, 10000]
@@ -2805,12 +2824,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 148
+hand = 149
 players = ['OBST', 'VOLPE']
 finishing_stacks = [5075000, 1350000]
 _time = '4:46:54'
 
-[149]
+[150]
 variant = 'F7S'
 ante_trimming_status = false
 antes = [10000, 10000]
@@ -2824,12 +2843,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 149
+hand = 150
 players = ['OBST', 'VOLPE']
 finishing_stacks = [5000000, 1425000]
 _time = '4:48:24'
 
-[150]
+[151]
 variant = 'F7S'
 ante_trimming_status = false
 antes = [10000, 10000]
@@ -2843,12 +2862,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 150
+hand = 151
 players = ['OBST', 'VOLPE']
 finishing_stacks = [4975000, 1450000]
 _time = '4:50:24'
 
-[151]
+[152]
 variant = 'F7S'
 ante_trimming_status = false
 antes = [10000, 10000]
@@ -2862,12 +2881,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 151
+hand = 152
 players = ['OBST', 'VOLPE']
 finishing_stacks = [5000000, 1425000]
 _time = '4:50:42'
 
-[152]
+[153]
 variant = 'F7S'
 ante_trimming_status = false
 antes = [10000, 10000]
@@ -2881,12 +2900,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 152
+hand = 153
 players = ['OBST', 'VOLPE']
 finishing_stacks = [4790000, 1635000]
 _time = '4:51:24'
 
-[153]
+[154]
 variant = 'F7S'
 ante_trimming_status = false
 antes = [10000, 10000]
@@ -2900,12 +2919,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 153
+hand = 154
 players = ['OBST', 'VOLPE']
 finishing_stacks = [4815000, 1610000]
 _time = '4:53:42'
 
-[154]
+[155]
 variant = 'F7S'
 ante_trimming_status = false
 antes = [10000, 10000]
@@ -2919,12 +2938,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 154
+hand = 155
 players = ['OBST', 'VOLPE']
 finishing_stacks = [4940000, 1485000]
 _time = '4:54:30'
 
-[155]
+[156]
 variant = 'F7S'
 ante_trimming_status = false
 antes = [10000, 10000]
@@ -2938,12 +2957,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 155
+hand = 156
 players = ['OBST', 'VOLPE']
 finishing_stacks = [4680000, 1745000]
 _time = '4:56:18'
 
-[156]
+[157]
 variant = 'F7S'
 ante_trimming_status = false
 antes = [10000, 10000]
@@ -2957,12 +2976,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 156
+hand = 157
 players = ['OBST', 'VOLPE']
 finishing_stacks = [4355000, 2070000]
 _time = '4:58:54'
 
-[157]
+[158]
 variant = 'F7S'
 ante_trimming_status = false
 antes = [10000, 10000]
@@ -2976,12 +2995,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 157
+hand = 158
 players = ['OBST', 'VOLPE']
 finishing_stacks = [3795000, 2630000]
 _time = '5:01:24'
 
-[158]
+[159]
 variant = 'F7S'
 ante_trimming_status = false
 antes = [10000, 10000]
@@ -2995,12 +3014,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 158
+hand = 159
 players = ['OBST', 'VOLPE']
 finishing_stacks = [3820000, 2605000]
 _time = '5:05:54'
 
-[159]
+[160]
 variant = 'F7S'
 ante_trimming_status = false
 antes = [10000, 10000]
@@ -3014,12 +3033,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 159
+hand = 160
 players = ['OBST', 'VOLPE']
 finishing_stacks = [3845000, 2580000]
 _time = '5:06:42'
 
-[160]
+[161]
 variant = 'F7S'
 ante_trimming_status = false
 antes = [10000, 10000]
@@ -3033,12 +3052,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 160
+hand = 161
 players = ['OBST', 'VOLPE']
 finishing_stacks = [3820000, 2605000]
 _time = '5:07:24'
 
-[161]
+[162]
 variant = 'F7S'
 ante_trimming_status = false
 antes = [10000, 10000]
@@ -3052,12 +3071,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 161
+hand = 162
 players = ['OBST', 'VOLPE']
 finishing_stacks = [3845000, 2580000]
 _time = '5:08:18'
 
-[162]
+[163]
 variant = 'F7S'
 ante_trimming_status = false
 antes = [10000, 10000]
@@ -3071,12 +3090,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 162
+hand = 163
 players = ['OBST', 'VOLPE']
 finishing_stacks = [4255000, 2170000]
 _time = '5:09:06'
 
-[163]
+[164]
 variant = 'F7S'
 ante_trimming_status = false
 antes = [15000, 15000]
@@ -3090,12 +3109,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 163
+hand = 164
 players = ['OBST', 'VOLPE']
 finishing_stacks = [4450000, 1975000]
 _time = '5:13:50'
 
-[164]
+[165]
 variant = 'F7S'
 ante_trimming_status = false
 antes = [15000, 15000]
@@ -3109,12 +3128,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 164
+hand = 165
 players = ['OBST', 'VOLPE']
 finishing_stacks = [3955000, 2470000]
 _time = '5:15:12'
 
-[165]
+[166]
 variant = 'F7S'
 ante_trimming_status = false
 antes = [15000, 15000]
@@ -3128,12 +3147,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 165
+hand = 166
 players = ['OBST', 'VOLPE']
 finishing_stacks = [3920000, 2505000]
 _time = '5:18:18'
 
-[166]
+[167]
 variant = 'F7S'
 ante_trimming_status = false
 antes = [15000, 15000]
@@ -3147,12 +3166,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 166
+hand = 167
 players = ['OBST', 'VOLPE']
 finishing_stacks = [3885000, 2540000]
 _time = '5:19:12'
 
-[167]
+[168]
 variant = 'F7S'
 ante_trimming_status = false
 antes = [15000, 15000]
@@ -3166,12 +3185,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 167
+hand = 168
 players = ['OBST', 'VOLPE']
 finishing_stacks = [3850000, 2575000]
 _time = '5:19:48'
 
-[168]
+[169]
 variant = 'F7S'
 ante_trimming_status = false
 antes = [15000, 15000]
@@ -3185,12 +3204,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 168
+hand = 169
 players = ['OBST', 'VOLPE']
 finishing_stacks = [3865000, 2560000]
 _time = '5:20:36'
 
-[169]
+[170]
 variant = 'F7S'
 ante_trimming_status = false
 antes = [15000, 15000]
@@ -3204,12 +3223,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 169
+hand = 170
 players = ['OBST', 'VOLPE']
 finishing_stacks = [3960000, 2465000]
 _time = '5:21:12'
 
-[170]
+[171]
 variant = 'F7S'
 ante_trimming_status = false
 antes = [15000, 15000]
@@ -3223,12 +3242,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 170
+hand = 171
 players = ['OBST', 'VOLPE']
 finishing_stacks = [4095000, 2330000]
 _time = '5:22:36'
 
-[171]
+[172]
 variant = 'F7S'
 ante_trimming_status = false
 antes = [15000, 15000]
@@ -3242,12 +3261,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 171
+hand = 172
 players = ['OBST', 'VOLPE']
 finishing_stacks = [4060000, 2365000]
 _time = '5:23:54'
 
-[172]
+[173]
 variant = 'F7S'
 ante_trimming_status = false
 antes = [15000, 15000]
@@ -3261,12 +3280,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 172
+hand = 173
 players = ['OBST', 'VOLPE']
 finishing_stacks = [4025000, 2400000]
 _time = '5:24:42'
 
-[173]
+[174]
 variant = 'F7S'
 ante_trimming_status = false
 antes = [15000, 15000]
@@ -3280,12 +3299,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 173
+hand = 174
 players = ['OBST', 'VOLPE']
 finishing_stacks = [3890000, 2535000]
 _time = '5:25:18'
 
-[174]
+[175]
 variant = 'F7S'
 ante_trimming_status = false
 antes = [15000, 15000]
@@ -3299,12 +3318,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 174
+hand = 175
 players = ['OBST', 'VOLPE']
 finishing_stacks = [3925000, 2500000]
 _time = '5:26:42'
 
-[175]
+[176]
 variant = 'F7S'
 ante_trimming_status = false
 antes = [15000, 15000]
@@ -3318,12 +3337,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 175
+hand = 176
 players = ['OBST', 'VOLPE']
 finishing_stacks = [3940000, 2485000]
 _time = '5:27:50'
 
-[176]
+[177]
 variant = 'F7S'
 ante_trimming_status = false
 antes = [15000, 15000]
@@ -3337,12 +3356,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 176
+hand = 177
 players = ['OBST', 'VOLPE']
 finishing_stacks = [3565000, 2860000]
 _time = '5:28:00'
 
-[177]
+[178]
 variant = 'F7S'
 ante_trimming_status = false
 antes = [15000, 15000]
@@ -3356,12 +3375,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 177
+hand = 178
 players = ['OBST', 'VOLPE']
 finishing_stacks = [3600000, 2825000]
 _time = '5:30:30'
 
-[178]
+[179]
 variant = 'F7S'
 ante_trimming_status = false
 antes = [15000, 15000]
@@ -3375,12 +3394,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 178
+hand = 179
 players = ['OBST', 'VOLPE']
 finishing_stacks = [3635000, 2790000]
 _time = '5:31:44'
 
-[179]
+[180]
 variant = 'F7S'
 ante_trimming_status = false
 antes = [15000, 15000]
@@ -3394,12 +3413,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 179
+hand = 180
 players = ['OBST', 'VOLPE']
 finishing_stacks = [3670000, 2755000]
 _time = '5:32:40'
 
-[180]
+[181]
 variant = 'F7S'
 ante_trimming_status = false
 antes = [15000, 15000]
@@ -3413,12 +3432,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 180
+hand = 181
 players = ['OBST', 'VOLPE']
 finishing_stacks = [3635000, 2790000]
 _time = '5:33:30'
 
-[181]
+[182]
 variant = 'F7S'
 ante_trimming_status = false
 antes = [15000, 15000]
@@ -3432,12 +3451,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 181
+hand = 182
 players = ['OBST', 'VOLPE']
 finishing_stacks = [3670000, 2755000]
 _time = '5:34:14'
 
-[182]
+[183]
 variant = 'F7S'
 ante_trimming_status = false
 antes = [15000, 15000]
@@ -3451,12 +3470,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 182
+hand = 183
 players = ['OBST', 'VOLPE']
 finishing_stacks = [3705000, 2720000]
 _time = '5:35:00'
 
-[183]
+[184]
 variant = 'F7S'
 ante_trimming_status = false
 antes = [15000, 15000]
@@ -3470,12 +3489,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 183
+hand = 184
 players = ['OBST', 'VOLPE']
 finishing_stacks = [4260000, 2165000]
 _time = '5:35:44'
 
-[184]
+[185]
 variant = 'F7S'
 ante_trimming_status = false
 antes = [15000, 15000]
@@ -3489,12 +3508,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 184
+hand = 185
 players = ['OBST', 'VOLPE']
 finishing_stacks = [4295000, 2130000]
 _time = '5:40:56'
 
-[185]
+[186]
 variant = 'F7S'
 ante_trimming_status = false
 antes = [15000, 15000]
@@ -3508,12 +3527,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 185
+hand = 186
 players = ['OBST', 'VOLPE']
 finishing_stacks = [3800000, 2625000]
 _time = '5:41:48'
 
-[186]
+[187]
 variant = 'F7S'
 ante_trimming_status = false
 antes = [15000, 15000]
@@ -3527,12 +3546,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 186
+hand = 187
 players = ['OBST', 'VOLPE']
 finishing_stacks = [4570000, 1855000]
 _time = '5:49:10'
 
-[187]
+[188]
 variant = 'F7S'
 ante_trimming_status = false
 antes = [15000, 15000]
@@ -3546,12 +3565,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 187
+hand = 188
 players = ['OBST', 'VOLPE']
 finishing_stacks = [4495000, 1930000]
 _time = '5:49:42'
 
-[188]
+[189]
 variant = 'F7S'
 ante_trimming_status = false
 antes = [15000, 15000]
@@ -3565,12 +3584,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 188
+hand = 189
 players = ['OBST', 'VOLPE']
 finishing_stacks = [4810000, 1615000]
 _time = '5:50:32'
 
-[189]
+[190]
 variant = 'F7S'
 ante_trimming_status = false
 antes = [15000, 15000]
@@ -3584,12 +3603,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 189
+hand = 190
 players = ['OBST', 'VOLPE']
 finishing_stacks = [4845000, 1580000]
 _time = '5:52:38'
 
-[190]
+[191]
 variant = 'F7S'
 ante_trimming_status = false
 antes = [15000, 15000]
@@ -3603,12 +3622,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 190
+hand = 191
 players = ['OBST', 'VOLPE']
 finishing_stacks = [4810000, 1615000]
 _time = '5:53:24'
 
-[191]
+[192]
 variant = 'F7S'
 ante_trimming_status = false
 antes = [15000, 15000]
@@ -3622,12 +3641,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 191
+hand = 192
 players = ['OBST', 'VOLPE']
 finishing_stacks = [4735000, 1690000]
 _time = '5:54:12'
 
-[192]
+[193]
 variant = 'F7S'
 ante_trimming_status = false
 antes = [15000, 15000]
@@ -3641,12 +3660,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 192
+hand = 193
 players = ['OBST', 'VOLPE']
 finishing_stacks = [4700000, 1725000]
 _time = '5:55:06'
 
-[193]
+[194]
 variant = 'F7S'
 ante_trimming_status = false
 antes = [15000, 15000]
@@ -3660,12 +3679,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 193
+hand = 194
 players = ['OBST', 'VOLPE']
 finishing_stacks = [4835000, 1590000]
 _time = '5:56:28'
 
-[194]
+[195]
 variant = 'F7S'
 ante_trimming_status = false
 antes = [15000, 15000]
@@ -3679,12 +3698,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 194
+hand = 195
 players = ['OBST', 'VOLPE']
 finishing_stacks = [5090000, 1335000]
 _time = '5:57:40'
 
-[195]
+[196]
 variant = 'F7S'
 ante_trimming_status = false
 antes = [15000, 15000]
@@ -3698,12 +3717,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 195
+hand = 196
 players = ['OBST', 'VOLPE']
 finishing_stacks = [5055000, 1370000]
 _time = '6:02:22'
 
-[196]
+[197]
 variant = 'F7S'
 ante_trimming_status = false
 antes = [15000, 15000]
@@ -3717,12 +3736,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 196
+hand = 197
 players = ['OBST', 'VOLPE']
 finishing_stacks = [5020000, 1405000]
 _time = '6:03:26'
 
-[197]
+[198]
 variant = 'F7S'
 ante_trimming_status = false
 antes = [15000, 15000]
@@ -3736,12 +3755,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 197
+hand = 198
 players = ['OBST', 'VOLPE']
 finishing_stacks = [5055000, 1370000]
 _time = '6:04:14'
 
-[198]
+[199]
 variant = 'F7S'
 ante_trimming_status = false
 antes = [15000, 15000]
@@ -3755,12 +3774,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 198
+hand = 199
 players = ['OBST', 'VOLPE']
 finishing_stacks = [4920000, 1505000]
 _time = '6:05:04'
 
-[199]
+[200]
 variant = 'F7S'
 ante_trimming_status = false
 antes = [15000, 15000]
@@ -3774,12 +3793,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 199
+hand = 200
 players = ['OBST', 'VOLPE']
 finishing_stacks = [4955000, 1470000]
 _time = '6:06:58'
 
-[200]
+[201]
 variant = 'F7S'
 ante_trimming_status = false
 antes = [15000, 15000]
@@ -3793,12 +3812,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 200
+hand = 201
 players = ['OBST', 'VOLPE']
 finishing_stacks = [4640000, 1785000]
 _time = '6:07:44'
 
-[201]
+[202]
 variant = 'F7S'
 ante_trimming_status = false
 antes = [15000, 15000]
@@ -3812,12 +3831,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 201
+hand = 202
 players = ['OBST', 'VOLPE']
 finishing_stacks = [5315000, 1110000]
 _time = '6:10:58'
 
-[202]
+[203]
 variant = 'F7S'
 ante_trimming_status = false
 antes = [15000, 15000]
@@ -3831,12 +3850,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 202
+hand = 203
 players = ['OBST', 'VOLPE']
 finishing_stacks = [5000000, 1425000]
 _time = '6:17:34'
 
-[203]
+[204]
 variant = 'F7S'
 ante_trimming_status = false
 antes = [15000, 15000]
@@ -3850,12 +3869,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 203
+hand = 204
 players = ['OBST', 'VOLPE']
 finishing_stacks = [5095000, 1330000]
 _time = '6:20:10'
 
-[204]
+[205]
 variant = 'F7S'
 ante_trimming_status = false
 antes = [15000, 15000]
@@ -3869,12 +3888,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 204
+hand = 205
 players = ['OBST', 'VOLPE']
 finishing_stacks = [5230000, 1195000]
 _time = '6:21:30'
 
-[205]
+[206]
 variant = 'F7S'
 ante_trimming_status = false
 antes = [15000, 15000]
@@ -3888,12 +3907,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 205
+hand = 206
 players = ['OBST', 'VOLPE']
 finishing_stacks = [5155000, 1270000]
 _time = '6:22:50'
 
-[206]
+[207]
 variant = 'F7S'
 ante_trimming_status = false
 antes = [15000, 15000]
@@ -3907,12 +3926,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 206
+hand = 207
 players = ['OBST', 'VOLPE']
 finishing_stacks = [5410000, 1015000]
 _time = '6:24:08'
 
-[207]
+[208]
 variant = 'F7S'
 ante_trimming_status = false
 antes = [15000, 15000]
@@ -3926,12 +3945,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 207
+hand = 208
 players = ['OBST', 'VOLPE']
 finishing_stacks = [4855000, 1570000]
 _time = '6:26:02'
 
-[208]
+[209]
 variant = 'F7S'
 ante_trimming_status = false
 antes = [15000, 15000]
@@ -3945,12 +3964,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 208
+hand = 209
 players = ['OBST', 'VOLPE']
 finishing_stacks = [4890000, 1535000]
 _time = '6:29:34'
 
-[209]
+[210]
 variant = 'F7S'
 ante_trimming_status = false
 antes = [15000, 15000]
@@ -3964,12 +3983,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 209
+hand = 210
 players = ['OBST', 'VOLPE']
 finishing_stacks = [4925000, 1500000]
 _time = '6:30:08'
 
-[210]
+[211]
 variant = 'F7S'
 ante_trimming_status = false
 antes = [15000, 15000]
@@ -3983,12 +4002,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 210
+hand = 211
 players = ['OBST', 'VOLPE']
 finishing_stacks = [5120000, 1305000]
 _time = '6:30:46'
 
-[211]
+[212]
 variant = 'F7S'
 ante_trimming_status = false
 antes = [15000, 15000]
@@ -4002,12 +4021,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 211
+hand = 212
 players = ['OBST', 'VOLPE']
 finishing_stacks = [5085000, 1340000]
 _time = '6:32:14'
 
-[212]
+[213]
 variant = 'F7S'
 ante_trimming_status = false
 antes = [15000, 15000]
@@ -4021,12 +4040,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 212
+hand = 213
 players = ['OBST', 'VOLPE']
 finishing_stacks = [5010000, 1415000]
 _time = '6:32:50'
 
-[213]
+[214]
 variant = 'F7S'
 ante_trimming_status = false
 antes = [15000, 15000]
@@ -4040,12 +4059,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 213
+hand = 214
 players = ['OBST', 'VOLPE']
 finishing_stacks = [5045000, 1380000]
 _time = '6:33:32'
 
-[214]
+[215]
 variant = 'F7S'
 ante_trimming_status = false
 antes = [15000, 15000]
@@ -4059,12 +4078,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 214
+hand = 215
 players = ['OBST', 'VOLPE']
 finishing_stacks = [5080000, 1345000]
 _time = '6:34:10'
 
-[215]
+[216]
 variant = 'F7S'
 ante_trimming_status = false
 antes = [15000, 15000]
@@ -4078,12 +4097,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 215
+hand = 216
 players = ['OBST', 'VOLPE']
 finishing_stacks = [4345000, 2080000]
 _time = '6:34:54'
 
-[216]
+[217]
 variant = 'F7S'
 ante_trimming_status = false
 antes = [15000, 15000]
@@ -4097,12 +4116,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 216
+hand = 217
 players = ['OBST', 'VOLPE']
 finishing_stacks = [4310000, 2115000]
 _time = '6:38:08'
 
-[217]
+[218]
 variant = 'F7S'
 ante_trimming_status = false
 antes = [15000, 15000]
@@ -4116,12 +4135,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 217
+hand = 218
 players = ['OBST', 'VOLPE']
 finishing_stacks = [4275000, 2150000]
 _time = '6:39:04'
 
-[218]
+[219]
 variant = 'F7S'
 ante_trimming_status = false
 antes = [15000, 15000]
@@ -4135,12 +4154,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 218
+hand = 219
 players = ['OBST', 'VOLPE']
 finishing_stacks = [4310000, 2115000]
 _time = '6:39:58'
 
-[219]
+[220]
 variant = 'F7S'
 ante_trimming_status = false
 antes = [15000, 15000]
@@ -4154,12 +4173,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 219
+hand = 220
 players = ['OBST', 'VOLPE']
 finishing_stacks = [4445000, 1980000]
 _time = '6:40:38'
 
-[220]
+[221]
 variant = 'F7S'
 ante_trimming_status = false
 antes = [15000, 15000]
@@ -4173,12 +4192,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 220
+hand = 221
 players = ['OBST', 'VOLPE']
 finishing_stacks = [4480000, 1945000]
 _time = '6:42:38'
 
-[221]
+[222]
 variant = 'F7S'
 ante_trimming_status = false
 antes = [15000, 15000]
@@ -4192,12 +4211,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 221
+hand = 222
 players = ['OBST', 'VOLPE']
 finishing_stacks = [5035000, 1390000]
 _time = '6:43:18'
 
-[222]
+[223]
 variant = 'F7S'
 ante_trimming_status = false
 antes = [20000, 20000]
@@ -4211,12 +4230,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 222
+hand = 223
 players = ['OBST', 'VOLPE']
 finishing_stacks = [4990000, 1435000]
 _time = '6:49:36'
 
-[223]
+[224]
 variant = 'F7S'
 ante_trimming_status = false
 antes = [20000, 20000]
@@ -4230,12 +4249,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 223
+hand = 224
 players = ['OBST', 'VOLPE']
 finishing_stacks = [5490000, 935000]
 _time = '6:50:26'
 
-[224]
+[225]
 variant = 'F7S'
 ante_trimming_status = false
 antes = [20000, 20000]
@@ -4249,12 +4268,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 224
+hand = 225
 players = ['OBST', 'VOLPE']
 finishing_stacks = [5230000, 1195000]
 _time = '6:54:18'
 
-[225]
+[226]
 variant = 'F7S'
 ante_trimming_status = false
 antes = [20000, 20000]
@@ -4268,12 +4287,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 225
+hand = 226
 players = ['OBST', 'VOLPE']
 finishing_stacks = [5350000, 1075000]
 _time = '6:56:42'
 
-[226]
+[227]
 variant = 'F7S'
 ante_trimming_status = false
 antes = [20000, 20000]
@@ -4287,12 +4306,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 226
+hand = 227
 players = ['OBST', 'VOLPE']
 finishing_stacks = [5430000, 995000]
 _time = '7:00:24'
 
-[227]
+[228]
 variant = 'F7S'
 ante_trimming_status = false
 antes = [20000, 20000]
@@ -4306,12 +4325,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 227
+hand = 228
 players = ['OBST', 'VOLPE']
 finishing_stacks = [5390000, 1035000]
 _time = '7:00:36'
 
-[228]
+[229]
 variant = 'F7S'
 ante_trimming_status = false
 antes = [20000, 20000]
@@ -4325,12 +4344,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 228
+hand = 229
 players = ['OBST', 'VOLPE']
 finishing_stacks = [5350000, 1075000]
 _time = '7:01:18'
 
-[229]
+[230]
 variant = 'F7S'
 ante_trimming_status = false
 antes = [20000, 20000]
@@ -4344,12 +4363,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 229
+hand = 230
 players = ['OBST', 'VOLPE']
 finishing_stacks = [5170000, 1255000]
 _time = '7:02:00'
 
-[230]
+[231]
 variant = 'F7S'
 ante_trimming_status = false
 antes = [20000, 20000]
@@ -4363,12 +4382,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 230
+hand = 231
 players = ['OBST', 'VOLPE']
 finishing_stacks = [5210000, 1215000]
 _time = '7:03:54'
 
-[231]
+[232]
 variant = 'F7S'
 ante_trimming_status = false
 antes = [20000, 20000]
@@ -4382,12 +4401,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 231
+hand = 232
 players = ['OBST', 'VOLPE']
 finishing_stacks = [5170000, 1255000]
 _time = '7:04:54'
 
-[232]
+[233]
 variant = 'F7S'
 ante_trimming_status = false
 antes = [20000, 20000]
@@ -4401,12 +4420,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 232
+hand = 233
 players = ['OBST', 'VOLPE']
 finishing_stacks = [5130000, 1295000]
 _time = '7:05:36'
 
-[233]
+[234]
 variant = 'F7S'
 ante_trimming_status = false
 antes = [20000, 20000]
@@ -4420,12 +4439,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 233
+hand = 234
 players = ['OBST', 'VOLPE']
 finishing_stacks = [5170000, 1255000]
 _time = '7:06:12'
 
-[234]
+[235]
 variant = 'F7S'
 ante_trimming_status = false
 antes = [20000, 20000]
@@ -4439,12 +4458,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 234
+hand = 235
 players = ['OBST', 'VOLPE']
 finishing_stacks = [5610000, 815000]
 _time = '7:07:00'
 
-[235]
+[236]
 variant = 'F7S'
 ante_trimming_status = false
 antes = [20000, 20000]
@@ -4458,12 +4477,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 235
+hand = 236
 players = ['OBST', 'VOLPE']
 finishing_stacks = [5570000, 855000]
 _time = '7:10:18'
 
-[236]
+[237]
 variant = 'F7S'
 ante_trimming_status = false
 antes = [20000, 20000]
@@ -4477,12 +4496,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 236
+hand = 237
 players = ['OBST', 'VOLPE']
 finishing_stacks = [6090000, 335000]
 _time = '7:11:12'
 
-[237]
+[238]
 variant = 'F7S'
 ante_trimming_status = false
 antes = [20000, 20000]
@@ -4496,12 +4515,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 237
+hand = 238
 players = ['OBST', 'VOLPE']
 finishing_stacks = [6130000, 295000]
 _time = '7:14:30'
 
-[238]
+[239]
 variant = 'F7S'
 ante_trimming_status = false
 antes = [20000, 20000]
@@ -4515,7 +4534,7 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 238
+hand = 239
 players = ['OBST', 'VOLPE']
 finishing_stacks = [6170000, 255000]
 _time = '7:15:42'

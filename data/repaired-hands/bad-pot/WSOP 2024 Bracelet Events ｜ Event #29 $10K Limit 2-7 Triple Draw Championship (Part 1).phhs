@@ -1,0 +1,18 @@
+[1]
+variant = 'F2L3D'
+ante_trimming_status = false
+antes = [0, 0, 0]
+blinds_or_straddles = [40000, 80000, 0]
+small_bet = 80000
+big_bet = 160000
+starting_stacks = [520000, 5155000, 3270000]
+actions = ['d dh p1 Ad8c7d7c2d', 'd dh p2 Ac9s8s8d4h', 'd dh p3 KdQsTd9c6s', 'p3 f', 'p1 cbr 160000', 'p2 cc', 'p1 sd Ad7d', 'p2 sd Ac9s8d', 'd dh p1 Qc2s', 'd dh p2 Tc3c2h', 'p1 cc', 'p2 cbr 80000', 'p1 cc', 'p1 sd Qc2s', 'p2 sd Tc', 'd dh p1 6c2c', 'd dh p2 9h', 'p1 cc', 'p2 cbr 160000', 'p1 cc', 'p1 sd 2c', 'p2 sd', 'd dh p1 Kc', 'p1 cc', 'p2 cbr 160000', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #29 $10K Limit 2-7 Triple Draw Championship (Part 1)'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+players = ['IVEY', 'MERCIER', 'WONG']
+finishing_stacks = [120000, 5555000, 3270000]
+_time = '4:43:30'
+_note = '''Mercier's last bet is shown as BET 120K (4:45:46) because Ivey had only 120K left; in limit it is the full 160K bet, and Ivey folds (4:45:50), so the pot is the 800,000 shown before that bet (4:45:22-4:45:44; the 920,000 at 4:45:46 counts the uncalled bet). Filled in the fifth cards from the frames: Ivey 2d, Mercier 4h, Wong 6s (4:43:52-4:44:22).'''

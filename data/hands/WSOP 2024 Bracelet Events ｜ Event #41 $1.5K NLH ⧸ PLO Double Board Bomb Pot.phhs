@@ -220,24 +220,6 @@ ante_trimming_status = false
 antes = [0, 100000, 0, 0, 0]
 blinds_or_straddles = [50000, 100000, 0, 0, 0]
 min_bet = 100000
-starting_stacks = [4080000, 12030000, 3990000, 5980000, 6725000]
-actions = ['d dh p1 KdTd9d5d', 'd dh p2 QdQc9h7h', 'd dh p3 KhKc6s3d', 'd dh p4 8c4d4c2c', 'd dh p5 AhJs8d2d', 'p3 f', 'p4 f', 'p5 f', 'p1 cc', 'p2 cc', 'd db AsQsTs', 'p1 cbr 115000', 'p2 cc', 'd db 5c', 'p1 cbr 530000', 'p2 cc', 'd db Th', 'p1 f']
-event = 'WSOP 2024 Bracelet Events ｜ Event #41 $1.5K NLH ⧸ PLO Double Board Bomb Pot'
-city = 'Las Vegas'
-region = 'Nevada'
-country = 'United States of America'
-year = 2024
-hand = 13
-players = ['ZHOU', 'LUO', 'FUNKHOUSER', 'HACHEM', 'KOPP']
-finishing_stacks = [3335000, 12775000, 3990000, 5980000, 6725000]
-_time = '0:38:32'
-
-[14]
-variant = 'PO'
-ante_trimming_status = false
-antes = [0, 100000, 0, 0, 0]
-blinds_or_straddles = [50000, 100000, 0, 0, 0]
-min_bet = 100000
 starting_stacks = [14365000, 3990000, 5980000, 6725000, 1745000]
 actions = ['d dh p1 Js8d5c3c', 'd dh p2 As9h7h2h', 'd dh p3 ????????', 'd dh p4 AhJh4h3h', 'd dh p5 Qc9s9c5h', 'p3 f', 'p4 f', 'p5 f', 'p1 cc', 'p2 cc', 'd db 5sQhQd', 'p1 cc', 'p2 cc', 'd db 7c', 'p1 cbr 200000', 'p2 f']
 event = 'WSOP 2024 Bracelet Events ｜ Event #41 $1.5K NLH ⧸ PLO Double Board Bomb Pot'
@@ -245,12 +227,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 14
+hand = 13
 players = ['LUO', 'FUNKHOUSER', 'HACHEM', 'KOPP', 'ZHOU']
 finishing_stacks = [14565000, 3790000, 5980000, 6725000, 1745000]
 _time = '0:42:48'
 
-[15]
+[14]
 variant = 'NT'
 ante_trimming_status = false
 antes = [0, 100000, 0, 0, 0]
@@ -263,12 +245,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 15
+hand = 14
 players = ['FUNKHOUSER', 'HACHEM', 'KOPP', 'ZHOU', 'LUO']
 finishing_stacks = [3640000, 4340000, 8880000, 1480000, 14465000]
 _time = '0:49:40'
 
-[16]
+[15]
 variant = 'NT'
 ante_trimming_status = false
 antes = [0, 100000, 0, 0, 0]
@@ -281,12 +263,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 16
+hand = 15
 players = ['HACHEM', 'KOPP', 'ZHOU', 'LUO', 'FUNKHOUSER']
 finishing_stacks = [4290000, 8555000, 1855000, 14465000, 3640000]
 _time = '0:53:16'
 
-[17]
+[16]
 variant = 'NT'
 ante_trimming_status = false
 antes = [0, 100000, 0, 0, 0]
@@ -299,12 +281,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 17
+hand = 16
 players = ['KOPP', 'ZHOU', 'LUO', 'FUNKHOUSER', 'HACHEM']
 finishing_stacks = [7275000, 1655000, 14715000, 3640000, 5490000]
 _time = '0:54:26'
 
-[18]
+[17]
 variant = 'NT'
 ante_trimming_status = false
 antes = [0, 100000, 0, 0, 0]
@@ -317,12 +299,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 18
+hand = 17
 players = ['ZHOU', 'LUO', 'FUNKHOUSER', 'HACHEM', 'KOPP']
 finishing_stacks = [1605000, 14240000, 3640000, 6015000, 7275000]
 _time = '0:56:08'
 
-[19]
+[18]
 variant = 'NT'
 ante_trimming_status = false
 antes = [0, 120000, 0, 0, 0]
@@ -335,12 +317,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 19
+hand = 18
 players = ['LUO', 'FUNKHOUSER', 'HACHEM', 'KOPP', 'ZHOU']
 finishing_stacks = [14180000, 3280000, 6015000, 7695000, 1605000]
 _time = '1:01:02'
 
-[20]
+[19]
 variant = 'NT'
 ante_trimming_status = false
 antes = [0, 120000, 0, 0, 0]
@@ -353,12 +335,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 20
+hand = 19
 players = ['FUNKHOUSER', 'HACHEM', 'KOPP', 'ZHOU', 'LUO']
 finishing_stacks = [3760000, 5775000, 7455000, 1605000, 14180000]
 _time = '1:04:28'
 
-[21]
+[20]
 variant = 'NT'
 ante_trimming_status = false
 antes = [0, 120000, 0, 0, 0]
@@ -371,12 +353,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 21
+hand = 20
 players = ['HACHEM', 'KOPP', 'ZHOU', 'LUO', 'FUNKHOUSER']
 finishing_stacks = [5715000, 7215000, 1905000, 14180000, 3760000]
 _time = '1:07:12'
 
-[22]
+[21]
 variant = 'NT'
 ante_trimming_status = false
 antes = [0, 120000, 0, 0, 0]
@@ -389,12 +371,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 22
+hand = 21
 players = ['KOPP', 'ZHOU', 'LUO', 'FUNKHOUSER', 'HACHEM']
 finishing_stacks = [7595000, 1525000, 14180000, 3760000, 5715000]
 _time = '1:08:24'
 
-[23]
+[22]
 variant = 'POBP'
 ante_trimming_status = false
 starting_board_count = 2
@@ -407,12 +389,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 23
+hand = 22
 players = ['ZHOU', 'LUO', 'FUNKHOUSER', 'HACHEM', 'KOPP']
 finishing_stacks = [1405000, 14060000, 3340000, 5595000, 8375000]
 _time = '1:11:18'
 
-[24]
+[23]
 variant = 'PO'
 ante_trimming_status = false
 antes = [0, 120000, 0, 0, 0]
@@ -425,12 +407,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 24
+hand = 23
 players = ['ZHOU', 'LUO', 'FUNKHOUSER', 'HACHEM', 'KOPP']
 finishing_stacks = [1345000, 13820000, 3340000, 5895000, 8375000]
 _time = '1:16:32'
 
-[25]
+[24]
 variant = 'PO'
 ante_trimming_status = false
 antes = [0, 120000, 0, 0, 0]
@@ -443,12 +425,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 25
+hand = 24
 players = ['LUO', 'FUNKHOUSER', 'HACHEM', 'KOPP', 'ZHOU']
 finishing_stacks = [13760000, 3100000, 5895000, 8675000, 1345000]
 _time = '1:18:12'
 
-[26]
+[25]
 variant = 'PO'
 ante_trimming_status = false
 antes = [0, 120000, 0, 0, 0]
@@ -461,12 +443,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 26
+hand = 25
 players = ['FUNKHOUSER', 'HACHEM', 'KOPP', 'ZHOU', 'LUO']
 finishing_stacks = [4985000, 5655000, 8375000, 0, 13760000]
 _time = '1:20:00'
 
-[27]
+[26]
 variant = 'PO'
 ante_trimming_status = false
 antes = [0, 120000, 0, 0]
@@ -479,12 +461,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 27
+hand = 26
 players = ['HACHEM', 'KOPP', 'LUO', 'FUNKHOUSER']
 finishing_stacks = [5595000, 8135000, 14060000, 4985000]
 _time = '1:25:24'
 
-[28]
+[27]
 variant = 'PO'
 ante_trimming_status = false
 antes = [0, 120000, 0, 0]
@@ -497,12 +479,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 28
+hand = 27
 players = ['KOPP', 'LUO', 'FUNKHOUSER', 'HACHEM']
 finishing_stacks = [8075000, 14420000, 4685000, 5595000]
 _time = '1:28:30'
 
-[29]
+[28]
 variant = 'PO'
 ante_trimming_status = false
 antes = [0, 120000, 0, 0]
@@ -515,12 +497,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 29
+hand = 28
 players = ['LUO', 'FUNKHOUSER', 'HACHEM', 'KOPP']
 finishing_stacks = [14960000, 4445000, 5595000, 7775000]
 _time = '1:34:36'
 
-[30]
+[29]
 variant = 'PO'
 ante_trimming_status = false
 antes = [0, 120000, 0, 0]
@@ -533,12 +515,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 30
+hand = 29
 players = ['FUNKHOUSER', 'HACHEM', 'KOPP', 'LUO']
 finishing_stacks = [5085000, 5355000, 7775000, 14560000]
 _time = '1:37:12'
 
-[31]
+[30]
 variant = 'PO'
 ante_trimming_status = false
 antes = [0, 120000, 0, 0]
@@ -551,12 +533,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 31
+hand = 30
 players = ['HACHEM', 'KOPP', 'LUO', 'FUNKHOUSER']
 finishing_stacks = [5295000, 7305000, 15090000, 5085000]
 _time = '1:40:30'
 
-[32]
+[31]
 variant = 'NTBP'
 ante_trimming_status = false
 starting_board_count = 2
@@ -569,12 +551,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 32
+hand = 31
 players = ['LUO', 'FUNKHOUSER', 'HACHEM', 'KOPP']
 finishing_stacks = [14970000, 4965000, 4800000, 8040000]
 _time = '1:42:36'
 
-[33]
+[32]
 variant = 'NT'
 ante_trimming_status = false
 antes = [0, 120000, 0, 0]
@@ -587,12 +569,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 33
+hand = 32
 players = ['KOPP', 'LUO', 'FUNKHOUSER', 'HACHEM']
 finishing_stacks = [7980000, 14730000, 5265000, 4800000]
 _time = '1:46:06'
 
-[34]
+[33]
 variant = 'NT'
 ante_trimming_status = false
 antes = [0, 120000, 0, 0]
@@ -605,12 +587,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 34
+hand = 33
 players = ['LUO', 'FUNKHOUSER', 'HACHEM', 'KOPP']
 finishing_stacks = [14970000, 5025000, 4800000, 7980000]
 _time = '1:48:00'
 
-[35]
+[34]
 variant = 'NT'
 ante_trimming_status = false
 antes = [0, 120000, 0, 0]
@@ -623,12 +605,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 35
+hand = 34
 players = ['FUNKHOUSER', 'HACHEM', 'KOPP', 'LUO']
 finishing_stacks = [4965000, 4560000, 7740000, 15510000]
 _time = '1:49:48'
 
-[36]
+[35]
 variant = 'NT'
 ante_trimming_status = false
 antes = [0, 120000, 0, 0]
@@ -641,12 +623,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 36
+hand = 35
 players = ['HACHEM', 'KOPP', 'LUO', 'FUNKHOUSER']
 finishing_stacks = [4500000, 7320000, 15990000, 4965000]
 _time = '1:52:24'
 
-[37]
+[36]
 variant = 'NT'
 ante_trimming_status = false
 antes = [0, 120000, 0, 0]
@@ -659,12 +641,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 37
+hand = 36
 players = ['KOPP', 'LUO', 'FUNKHOUSER', 'HACHEM']
 finishing_stacks = [6220000, 15750000, 6305000, 4500000]
 _time = '1:54:06'
 
-[38]
+[37]
 variant = 'NT'
 ante_trimming_status = false
 antes = [0, 120000, 0, 0]
@@ -677,12 +659,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 38
+hand = 37
 players = ['LUO', 'FUNKHOUSER', 'HACHEM', 'KOPP']
 finishing_stacks = [15690000, 6740000, 4125000, 6220000]
 _time = '1:56:24'
 
-[39]
+[38]
 variant = 'NT'
 ante_trimming_status = false
 antes = [0, 160000, 0, 0]
@@ -695,12 +677,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 39
+hand = 38
 players = ['FUNKHOUSER', 'HACHEM', 'KOPP', 'LUO']
 finishing_stacks = [6660000, 3590000, 5575000, 16980000]
 _time = '2:00:06'
 
-[40]
+[39]
 variant = 'NT'
 ante_trimming_status = false
 antes = [0, 160000, 0, 0]
@@ -713,12 +695,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 40
+hand = 39
 players = ['HACHEM', 'KOPP', 'LUO', 'FUNKHOUSER']
 finishing_stacks = [3510000, 5255000, 16980000, 7060000]
 _time = '2:02:30'
 
-[41]
+[40]
 variant = 'POBP'
 ante_trimming_status = false
 starting_board_count = 2
@@ -731,12 +713,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 41
+hand = 40
 players = ['FUNKHOUSER', 'HACHEM', 'KOPP', 'LUO']
 finishing_stacks = [5900000, 3350000, 6735000, 16820000]
 _time = '2:03:48'
 
-[42]
+[41]
 variant = 'PO'
 ante_trimming_status = false
 antes = [0, 160000, 0, 0]
@@ -749,12 +731,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 42
+hand = 41
 players = ['KOPP', 'LUO', 'FUNKHOUSER', 'HACHEM']
 finishing_stacks = [6655000, 16500000, 6300000, 3350000]
 _time = '2:09:30'
 
-[43]
+[42]
 variant = 'PO'
 ante_trimming_status = false
 antes = [0, 160000, 0, 0]
@@ -767,30 +749,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 43
+hand = 42
 players = ['LUO', 'FUNKHOUSER', 'HACHEM', 'KOPP']
 finishing_stacks = [16090000, 6710000, 3350000, 6655000]
 _time = '2:11:00'
 
-[44]
-variant = 'PO'
-ante_trimming_status = false
-antes = [0, 160000, 0, 0]
-blinds_or_straddles = [80000, 160000, 0, 0]
-min_bet = 160000
-starting_stacks = [6710000, 3350000, 6655000, 16090000]
-actions = ['d dh p1 ????????', 'd dh p2 Ah7h7c6s', 'd dh p3 Ac3h3d2c', 'd dh p4 KhJh9d3c', 'p3 f', 'p4 cbr 425000', 'p1 f', 'p2 cc', 'd db 4dJdQs', 'p2 f']
-event = 'WSOP 2024 Bracelet Events ｜ Event #41 $1.5K NLH ⧸ PLO Double Board Bomb Pot'
-city = 'Las Vegas'
-region = 'Nevada'
-country = 'United States of America'
-year = 2024
-hand = 44
-players = ['FUNKHOUSER', 'HACHEM', 'KOPP', 'LUO']
-finishing_stacks = [6630000, 2765000, 6655000, 16755000]
-_time = '2:16:04'
-
-[45]
+[43]
 variant = 'PO'
 ante_trimming_status = false
 antes = [0, 160000, 0, 0]
@@ -803,12 +767,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 45
+hand = 43
 players = ['HACHEM', 'KOPP', 'LUO', 'FUNKHOUSER']
 finishing_stacks = [5850000, 6335000, 16755000, 3865000]
 _time = '2:18:24'
 
-[46]
+[44]
 variant = 'PO'
 ante_trimming_status = false
 antes = [0, 160000, 0, 0]
@@ -821,12 +785,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 46
+hand = 44
 players = ['KOPP', 'LUO', 'FUNKHOUSER', 'HACHEM']
 finishing_stacks = [7215000, 16435000, 3865000, 5290000]
 _time = '2:22:42'
 
-[47]
+[45]
 variant = 'PO'
 ante_trimming_status = false
 antes = [0, 160000, 0, 0]
@@ -839,12 +803,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 47
+hand = 45
 players = ['LUO', 'FUNKHOUSER', 'HACHEM', 'KOPP']
 finishing_stacks = [16915000, 3545000, 5290000, 7055000]
 _time = '2:26:30'
 
-[48]
+[46]
 variant = 'PO'
 ante_trimming_status = false
 antes = [0, 160000, 0, 0]
@@ -857,12 +821,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 48
+hand = 46
 players = ['FUNKHOUSER', 'HACHEM', 'KOPP', 'LUO']
 finishing_stacks = [3465000, 4970000, 7055000, 17315000]
 _time = '2:29:18'
 
-[49]
+[47]
 variant = 'PO'
 ante_trimming_status = false
 antes = [0, 160000, 0, 0]
@@ -875,12 +839,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 49
+hand = 47
 players = ['HACHEM', 'KOPP', 'LUO', 'FUNKHOUSER']
 finishing_stacks = [4810000, 6095000, 18595000, 3305000]
 _time = '2:31:12'
 
-[50]
+[48]
 variant = 'NTBP'
 ante_trimming_status = false
 starting_board_count = 2
@@ -893,12 +857,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 50
+hand = 48
 players = ['HACHEM', 'KOPP', 'LUO', 'FUNKHOUSER']
 finishing_stacks = [4650000, 6575000, 18435000, 3145000]
 _time = '2:35:48'
 
-[51]
+[49]
 variant = 'NT'
 ante_trimming_status = false
 antes = [0, 160000, 0, 0]
@@ -911,12 +875,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 51
+hand = 49
 players = ['KOPP', 'LUO', 'FUNKHOUSER', 'HACHEM']
 finishing_stacks = [7745000, 17265000, 3145000, 4650000]
 _time = '2:37:42'
 
-[52]
+[50]
 variant = 'NT'
 ante_trimming_status = false
 antes = [0, 160000, 0, 0]
@@ -929,12 +893,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 52
+hand = 50
 players = ['LUO', 'FUNKHOUSER', 'HACHEM', 'KOPP']
 finishing_stacks = [17185000, 3545000, 4650000, 7425000]
 _time = '2:41:00'
 
-[53]
+[51]
 variant = 'NT'
 ante_trimming_status = false
 antes = [0, 160000, 0, 0]
@@ -947,12 +911,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 53
+hand = 51
 players = ['FUNKHOUSER', 'HACHEM', 'KOPP', 'LUO']
 finishing_stacks = [3465000, 5130000, 7425000, 16785000]
 _time = '2:42:48'
 
-[54]
+[52]
 variant = 'NT'
 ante_trimming_status = false
 antes = [0, 160000, 0, 0]
@@ -965,12 +929,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 54
+hand = 52
 players = ['HACHEM', 'KOPP', 'LUO', 'FUNKHOUSER']
 finishing_stacks = [5050000, 6520000, 16785000, 4450000]
 _time = '2:45:36'
 
-[55]
+[53]
 variant = 'NT'
 ante_trimming_status = false
 antes = [0, 160000, 0, 0]
@@ -983,12 +947,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 55
+hand = 53
 players = ['KOPP', 'LUO', 'FUNKHOUSER', 'HACHEM']
 finishing_stacks = [6440000, 16865000, 4450000, 5050000]
 _time = '2:49:48'
 
-[56]
+[54]
 variant = 'NT'
 ante_trimming_status = false
 antes = [0, 160000, 0, 0]
@@ -1001,12 +965,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 56
+hand = 54
 players = ['LUO', 'FUNKHOUSER', 'HACHEM', 'KOPP']
 finishing_stacks = [16785000, 3970000, 5610000, 6440000]
 _time = '2:50:36'
 
-[57]
+[55]
 variant = 'NT'
 ante_trimming_status = false
 antes = [0, 160000, 0, 0]
@@ -1019,12 +983,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 57
+hand = 55
 players = ['FUNKHOUSER', 'HACHEM', 'KOPP', 'LUO']
 finishing_stacks = [3610000, 5970000, 6440000, 16785000]
 _time = '2:52:24'
 
-[58]
+[56]
 variant = 'NT'
 ante_trimming_status = false
 antes = [0, 160000, 0, 0]
@@ -1037,12 +1001,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 58
+hand = 56
 players = ['HACHEM', 'KOPP', 'LUO', 'FUNKHOUSER']
 finishing_stacks = [5890000, 6860000, 16785000, 3350000]
 _time = '2:57:34'
 
-[59]
+[57]
 variant = 'POBP'
 ante_trimming_status = false
 starting_board_count = 2
@@ -1055,12 +1019,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 59
+hand = 57
 players = ['KOPP', 'LUO', 'FUNKHOUSER', 'HACHEM']
 finishing_stacks = [6700000, 16625000, 3750000, 5730000]
 _time = '2:59:06'
 
-[60]
+[58]
 variant = 'PO'
 ante_trimming_status = false
 antes = [0, 200000, 0, 0]
@@ -1073,12 +1037,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 60
+hand = 58
 players = ['KOPP', 'LUO', 'FUNKHOUSER', 'HACHEM']
 finishing_stacks = [6600000, 17425000, 3750000, 5030000]
 _time = '3:03:12'
 
-[61]
+[59]
 variant = 'PO'
 ante_trimming_status = false
 antes = [0, 200000, 0, 0]
@@ -1091,12 +1055,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 61
+hand = 59
 players = ['LUO', 'FUNKHOUSER', 'HACHEM', 'KOPP']
 finishing_stacks = [17325000, 3350000, 5530000, 6600000]
 _time = '3:04:30'
 
-[62]
+[60]
 variant = 'PO'
 ante_trimming_status = false
 antes = [0, 200000, 0, 0]
@@ -1109,12 +1073,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 62
+hand = 60
 players = ['FUNKHOUSER', 'HACHEM', 'KOPP', 'LUO']
 finishing_stacks = [3750000, 5130000, 6600000, 17325000]
 _time = '3:05:54'
 
-[63]
+[61]
 variant = 'PO'
 ante_trimming_status = false
 antes = [0, 200000, 0, 0]
@@ -1127,12 +1091,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 63
+hand = 61
 players = ['HACHEM', 'KOPP', 'LUO', 'FUNKHOUSER']
 finishing_stacks = [4930000, 6800000, 17325000, 3750000]
 _time = '3:09:36'
 
-[64]
+[62]
 variant = 'PO'
 ante_trimming_status = false
 antes = [0, 200000, 0, 0]
@@ -1145,12 +1109,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 64
+hand = 62
 players = ['KOPP', 'LUO', 'FUNKHOUSER', 'HACHEM']
 finishing_stacks = [6600000, 17525000, 3750000, 4930000]
 _time = '3:13:54'
 
-[65]
+[63]
 variant = 'PO'
 ante_trimming_status = false
 antes = [0, 200000, 0, 0]
@@ -1163,12 +1127,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 65
+hand = 63
 players = ['LUO', 'FUNKHOUSER', 'HACHEM', 'KOPP']
 finishing_stacks = [17425000, 3350000, 4930000, 7100000]
 _time = '3:15:42'
 
-[66]
+[64]
 variant = 'PO'
 ante_trimming_status = false
 antes = [0, 200000, 0, 0]
@@ -1181,12 +1145,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 66
+hand = 64
 players = ['FUNKHOUSER', 'HACHEM', 'KOPP', 'LUO']
 finishing_stacks = [3150000, 5130000, 7100000, 17425000]
 _time = '3:17:54'
 
-[67]
+[65]
 variant = 'PO'
 ante_trimming_status = false
 antes = [0, 200000, 0, 0]
@@ -1199,12 +1163,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 67
+hand = 65
 players = ['HACHEM', 'KOPP', 'LUO', 'FUNKHOUSER']
 finishing_stacks = [6235000, 6700000, 16720000, 3150000]
 _time = '3:20:00'
 
-[68]
+[66]
 variant = 'NT'
 ante_trimming_status = false
 antes = [0, 200000, 0, 0]
@@ -1217,12 +1181,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 68
+hand = 66
 players = ['KOPP', 'LUO', 'FUNKHOUSER', 'HACHEM']
 finishing_stacks = [3125000, 16920000, 6750000, 6235000]
 _time = '3:31:06'
 
-[69]
+[67]
 variant = 'NT'
 ante_trimming_status = false
 antes = [0, 200000, 0, 0]
@@ -1235,12 +1199,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 69
+hand = 67
 players = ['LUO', 'FUNKHOUSER', 'HACHEM', 'KOPP']
 finishing_stacks = [16520000, 3425000, 6235000, 6850000]
 _time = '3:32:06'
 
-[70]
+[68]
 variant = 'NT'
 ante_trimming_status = false
 antes = [0, 200000, 0, 0]
@@ -1253,12 +1217,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 70
+hand = 68
 players = ['FUNKHOUSER', 'HACHEM', 'KOPP', 'LUO']
 finishing_stacks = [3325000, 5835000, 6850000, 17020000]
 _time = '3:36:48'
 
-[71]
+[69]
 variant = 'NT'
 ante_trimming_status = false
 antes = [0, 200000, 0, 0]
@@ -1271,12 +1235,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 71
+hand = 69
 players = ['HACHEM', 'KOPP', 'LUO', 'FUNKHOUSER']
 finishing_stacks = [5735000, 10275000, 17020000, 0]
 _time = '3:38:24'
 
-[72]
+[70]
 variant = 'NT'
 ante_trimming_status = false
 antes = [0, 200000, 0]
@@ -1289,12 +1253,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 72
+hand = 70
 players = ['KOPP', 'LUO', 'HACHEM']
 finishing_stacks = [10175000, 17520000, 5335000]
 _time = '3:40:54'
 
-[73]
+[71]
 variant = 'NT'
 ante_trimming_status = false
 antes = [0, 200000, 0]
@@ -1307,12 +1271,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 73
+hand = 71
 players = ['LUO', 'HACHEM', 'KOPP']
 finishing_stacks = [17420000, 4935000, 10675000]
 _time = '3:43:06'
 
-[74]
+[72]
 variant = 'NT'
 ante_trimming_status = false
 antes = [0, 200000, 0]
@@ -1325,12 +1289,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 74
+hand = 72
 players = ['HACHEM', 'KOPP', 'LUO']
 finishing_stacks = [5735000, 10275000, 17020000]
 _time = '3:43:54'
 
-[75]
+[73]
 variant = 'NT'
 ante_trimming_status = false
 antes = [0, 200000, 0]
@@ -1343,12 +1307,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 75
+hand = 73
 players = ['KOPP', 'LUO', 'HACHEM']
 finishing_stacks = [10175000, 16420000, 6435000]
 _time = '3:45:48'
 
-[76]
+[74]
 variant = 'NT'
 ante_trimming_status = false
 antes = [0, 200000, 0]
@@ -1361,12 +1325,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 76
+hand = 74
 players = ['LUO', 'HACHEM', 'KOPP']
 finishing_stacks = [17220000, 6035000, 9775000]
 _time = '3:47:48'
 
-[77]
+[75]
 variant = 'POBP'
 ante_trimming_status = false
 starting_board_count = 2
@@ -1379,12 +1343,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 77
+hand = 75
 players = ['HACHEM', 'KOPP', 'LUO']
 finishing_stacks = [7035000, 9575000, 16420000]
 _time = '3:49:48'
 
-[78]
+[76]
 variant = 'PO'
 ante_trimming_status = false
 antes = [0, 200000, 0]
@@ -1397,12 +1361,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 78
+hand = 76
 players = ['HACHEM', 'KOPP', 'LUO']
 finishing_stacks = [6935000, 9175000, 16920000]
 _time = '3:52:36'
 
-[79]
+[77]
 variant = 'PO'
 ante_trimming_status = false
 antes = [0, 200000, 0]
@@ -1415,12 +1379,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 79
+hand = 77
 players = ['KOPP', 'LUO', 'HACHEM']
 finishing_stacks = [9075000, 16020000, 7935000]
 _time = '3:53:54'
 
-[80]
+[78]
 variant = 'PO'
 ante_trimming_status = false
 antes = [0, 200000, 0]
@@ -1433,12 +1397,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 80
+hand = 78
 players = ['LUO', 'HACHEM', 'KOPP']
 finishing_stacks = [16720000, 7235000, 9075000]
 _time = '3:56:54'
 
-[81]
+[79]
 variant = 'PO'
 ante_trimming_status = false
 antes = [0, 200000, 0]
@@ -1451,12 +1415,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 81
+hand = 79
 players = ['HACHEM', 'KOPP', 'LUO']
 finishing_stacks = [7135000, 8475000, 17420000]
 _time = '3:59:48'
 
-[82]
+[80]
 variant = 'PO'
 ante_trimming_status = false
 antes = [0, 200000, 0]
@@ -1469,12 +1433,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 82
+hand = 80
 players = ['KOPP', 'LUO', 'HACHEM']
 finishing_stacks = [8475000, 17400000, 6925000]
 _time = '4:02:48'
 
-[83]
+[81]
 variant = 'PO'
 ante_trimming_status = false
 antes = [0, 250000, 0]
@@ -1487,12 +1451,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 83
+hand = 81
 players = ['HACHEM', 'KOPP', 'LUO']
 finishing_stacks = [7475000, 5650000, 19675000]
 _time = '4:07:42'
 
-[84]
+[82]
 variant = 'PO'
 ante_trimming_status = false
 antes = [0, 250000, 0]
@@ -1505,12 +1469,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 84
+hand = 82
 players = ['KOPP', 'LUO', 'HACHEM']
 finishing_stacks = [4900000, 20425000, 7475000]
 _time = '4:10:54'
 
-[85]
+[83]
 variant = 'NTBP'
 ante_trimming_status = false
 starting_board_count = 2
@@ -1523,12 +1487,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 85
+hand = 83
 players = ['KOPP', 'LUO', 'HACHEM']
 finishing_stacks = [4650000, 20175000, 7975000]
 _time = '4:12:54'
 
-[86]
+[84]
 variant = 'NT'
 ante_trimming_status = false
 antes = [0, 250000, 0]
@@ -1541,12 +1505,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 86
+hand = 84
 players = ['LUO', 'HACHEM', 'KOPP']
 finishing_stacks = [20675000, 7475000, 4650000]
 _time = '4:14:12'
 
-[87]
+[85]
 variant = 'NT'
 ante_trimming_status = false
 antes = [0, 250000, 0]
@@ -1559,12 +1523,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 87
+hand = 85
 players = ['HACHEM', 'KOPP', 'LUO']
 finishing_stacks = [7350000, 5000000, 20425000]
 _time = '4:15:48'
 
-[88]
+[86]
 variant = 'NT'
 ante_trimming_status = false
 antes = [0, 250000, 0]
@@ -1577,12 +1541,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 88
+hand = 86
 players = ['KOPP', 'LUO', 'HACHEM']
 finishing_stacks = [4875000, 20000000, 7975000]
 _time = '4:17:18'
 
-[89]
+[87]
 variant = 'NT'
 ante_trimming_status = false
 antes = [0, 250000, 0]
@@ -1595,12 +1559,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 89
+hand = 87
 players = ['LUO', 'HACHEM', 'KOPP']
 finishing_stacks = [19750000, 8225000, 4875000]
 _time = '4:18:30'
 
-[90]
+[88]
 variant = 'NT'
 ante_trimming_status = false
 antes = [0, 250000, 0]
@@ -1613,12 +1577,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 90
+hand = 88
 players = ['HACHEM', 'KOPP', 'LUO']
 finishing_stacks = [8100000, 5000000, 19750000]
 _time = '4:20:36'
 
-[91]
+[89]
 variant = 'NT'
 ante_trimming_status = false
 antes = [0, 250000, 0]
@@ -1631,12 +1595,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 91
+hand = 89
 players = ['KOPP', 'LUO', 'HACHEM']
 finishing_stacks = [4750000, 20000000, 8100000]
 _time = '4:21:36'
 
-[92]
+[90]
 variant = 'NT'
 ante_trimming_status = false
 antes = [0, 250000, 0]
@@ -1649,12 +1613,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 92
+hand = 90
 players = ['LUO', 'HACHEM', 'KOPP']
 finishing_stacks = [19750000, 8350000, 4750000]
 _time = '4:22:42'
 
-[93]
+[91]
 variant = 'NT'
 ante_trimming_status = false
 antes = [0, 250000, 0]
@@ -1667,12 +1631,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 93
+hand = 91
 players = ['HACHEM', 'KOPP', 'LUO']
 finishing_stacks = [8225000, 4875000, 19750000]
 _time = '4:24:30'
 
-[94]
+[92]
 variant = 'POBP'
 ante_trimming_status = false
 starting_board_count = 2
@@ -1685,12 +1649,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 94
+hand = 92
 players = ['KOPP', 'LUO', 'HACHEM']
 finishing_stacks = [4625000, 20250000, 7975000]
 _time = '4:25:24'
 
-[95]
+[93]
 variant = 'PO'
 ante_trimming_status = false
 antes = [0, 250000, 0]
@@ -1703,12 +1667,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 95
+hand = 93
 players = ['KOPP', 'LUO', 'HACHEM']
 finishing_stacks = [5375000, 19750000, 7725000]
 _time = '4:27:06'
 
-[96]
+[94]
 variant = 'PO'
 ante_trimming_status = false
 antes = [0, 250000, 0]
@@ -1721,12 +1685,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 96
+hand = 94
 players = ['LUO', 'HACHEM', 'KOPP']
 finishing_stacks = [19625000, 7225000, 6000000]
 _time = '4:28:36'
 
-[97]
+[95]
 variant = 'PO'
 ante_trimming_status = false
 antes = [0, 250000, 0]
@@ -1739,12 +1703,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 97
+hand = 95
 players = ['HACHEM', 'KOPP', 'LUO']
 finishing_stacks = [7100000, 7000000, 18750000]
 _time = '4:29:54'
 
-[98]
+[96]
 variant = 'PO'
 ante_trimming_status = false
 antes = [0, 250000, 0]
@@ -1757,12 +1721,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 98
+hand = 96
 players = ['KOPP', 'LUO', 'HACHEM']
 finishing_stacks = [6250000, 19500000, 7100000]
 _time = '4:32:12'
 
-[99]
+[97]
 variant = 'PO'
 ante_trimming_status = false
 antes = [0, 250000, 0]
@@ -1775,12 +1739,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 99
+hand = 97
 players = ['LUO', 'HACHEM', 'KOPP']
 finishing_stacks = [19250000, 7350000, 6250000]
 _time = '4:34:06'
 
-[100]
+[98]
 variant = 'PO'
 ante_trimming_status = false
 antes = [0, 250000, 0]
@@ -1793,12 +1757,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 100
+hand = 98
 players = ['HACHEM', 'KOPP', 'LUO']
 finishing_stacks = [8100000, 5500000, 19250000]
 _time = '4:36:36'
 
-[101]
+[99]
 variant = 'PO'
 ante_trimming_status = false
 antes = [0, 250000, 0]
@@ -1811,12 +1775,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 101
+hand = 99
 players = ['KOPP', 'LUO', 'HACHEM']
 finishing_stacks = [5375000, 20000000, 7475000]
 _time = '4:40:06'
 
-[102]
+[100]
 variant = 'PO'
 ante_trimming_status = false
 antes = [0, 250000, 0]
@@ -1829,12 +1793,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 102
+hand = 100
 players = ['LUO', 'HACHEM', 'KOPP']
 finishing_stacks = [19750000, 8375000, 4725000]
 _time = '4:42:24'
 
-[103]
+[101]
 variant = 'NTBP'
 ante_trimming_status = false
 starting_board_count = 2
@@ -1847,12 +1811,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 103
+hand = 101
 players = ['HACHEM', 'KOPP', 'LUO']
 finishing_stacks = [8875000, 4475000, 19500000]
 _time = '4:45:30'
 
-[104]
+[102]
 variant = 'NT'
 ante_trimming_status = false
 antes = [0, 250000, 0]
@@ -1865,12 +1829,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 104
+hand = 102
 players = ['HACHEM', 'KOPP', 'LUO']
 finishing_stacks = [10000000, 3975000, 18875000]
 _time = '4:46:54'
 
-[105]
+[103]
 variant = 'NT'
 ante_trimming_status = false
 antes = [0, 250000, 0]
@@ -1883,12 +1847,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 105
+hand = 103
 players = ['KOPP', 'LUO', 'HACHEM']
 finishing_stacks = [4725000, 18125000, 10000000]
 _time = '4:49:30'
 
-[106]
+[104]
 variant = 'NT'
 ante_trimming_status = false
 antes = [0, 250000, 0]
@@ -1901,12 +1865,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 106
+hand = 104
 players = ['LUO', 'HACHEM', 'KOPP']
 finishing_stacks = [16725000, 9500000, 6625000]
 _time = '4:51:42'
 
-[107]
+[105]
 variant = 'NT'
 ante_trimming_status = false
 antes = [0, 250000, 0]
@@ -1919,12 +1883,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 107
+hand = 105
 players = ['HACHEM', 'KOPP', 'LUO']
 finishing_stacks = [9375000, 5750000, 17725000]
 _time = '4:55:00'
 
-[108]
+[106]
 variant = 'NT'
 ante_trimming_status = false
 antes = [0, 250000, 0]
@@ -1937,12 +1901,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 108
+hand = 106
 players = ['KOPP', 'LUO', 'HACHEM']
 finishing_stacks = [4475000, 19000000, 9375000]
 _time = '4:57:18'
 
-[109]
+[107]
 variant = 'NT'
 ante_trimming_status = false
 antes = [0, 250000, 0]
@@ -1955,12 +1919,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 109
+hand = 107
 players = ['LUO', 'HACHEM', 'KOPP']
 finishing_stacks = [18875000, 9500000, 4475000]
 _time = '5:00:18'
 
-[110]
+[108]
 variant = 'NT'
 ante_trimming_status = false
 antes = [0, 250000, 0]
@@ -1973,12 +1937,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 110
+hand = 108
 players = ['HACHEM', 'KOPP', 'LUO']
 finishing_stacks = [9375000, 4600000, 18875000]
 _time = '5:01:06'
 
-[111]
+[109]
 variant = 'NT'
 ante_trimming_status = false
 antes = [0, 250000, 0]
@@ -1991,12 +1955,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 111
+hand = 109
 players = ['KOPP', 'LUO', 'HACHEM']
 finishing_stacks = [5100000, 18375000, 9375000]
 _time = '5:02:06'
 
-[112]
+[110]
 variant = 'POBP'
 ante_trimming_status = false
 starting_board_count = 2
@@ -2009,12 +1973,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 112
+hand = 110
 players = ['KOPP', 'LUO', 'HACHEM']
 finishing_stacks = [4800000, 18975000, 9075000]
 _time = '5:04:00'
 
-[113]
+[111]
 variant = 'PO'
 ante_trimming_status = false
 antes = [0, 300000, 0]
@@ -2027,12 +1991,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 113
+hand = 111
 players = ['LUO', 'HACHEM', 'KOPP']
 finishing_stacks = [18675000, 9375000, 4800000]
 _time = '5:06:18'
 
-[114]
+[112]
 variant = 'PO'
 ante_trimming_status = false
 antes = [0, 300000, 0]
@@ -2045,12 +2009,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 114
+hand = 112
 players = ['HACHEM', 'KOPP', 'LUO']
 finishing_stacks = [10975000, 4200000, 17675000]
 _time = '5:08:06'
 
-[115]
+[113]
 variant = 'PO'
 ante_trimming_status = false
 antes = [0, 300000, 0]
@@ -2063,12 +2027,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 115
+hand = 113
 players = ['KOPP', 'LUO', 'HACHEM']
 finishing_stacks = [5500000, 17075000, 10275000]
 _time = '5:10:54'
 
-[116]
+[114]
 variant = 'PO'
 ante_trimming_status = false
 antes = [0, 300000, 0]
@@ -2081,12 +2045,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 116
+hand = 114
 players = ['LUO', 'HACHEM', 'KOPP']
 finishing_stacks = [16925000, 9675000, 6250000]
 _time = '5:14:42'
 
-[117]
+[115]
 variant = 'PO'
 ante_trimming_status = false
 antes = [0, 300000, 0]
@@ -2099,12 +2063,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 117
+hand = 115
 players = ['HACHEM', 'KOPP', 'LUO']
 finishing_stacks = [9525000, 5650000, 17675000]
 _time = '5:16:18'
 
-[118]
+[116]
 variant = 'PO'
 ante_trimming_status = false
 antes = [0, 300000, 0]
@@ -2117,12 +2081,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 118
+hand = 116
 players = ['KOPP', 'LUO', 'HACHEM']
 finishing_stacks = [5050000, 18275000, 9525000]
 _time = '5:17:00'
 
-[119]
+[117]
 variant = 'PO'
 ante_trimming_status = false
 antes = [0, 300000, 0]
@@ -2135,12 +2099,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 119
+hand = 117
 players = ['LUO', 'HACHEM', 'KOPP']
 finishing_stacks = [17975000, 8925000, 5950000]
 _time = '5:18:36'
 
-[120]
+[118]
 variant = 'PO'
 ante_trimming_status = false
 antes = [0, 300000, 0]
@@ -2153,12 +2117,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 120
+hand = 118
 players = ['HACHEM', 'KOPP', 'LUO']
 finishing_stacks = [8775000, 7150000, 16925000]
 _time = '5:20:30'
 
-[121]
+[119]
 variant = 'PO'
 ante_trimming_status = false
 antes = [0, 300000, 0]
@@ -2171,12 +2135,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 121
+hand = 119
 players = ['KOPP', 'LUO', 'HACHEM']
 finishing_stacks = [6550000, 17525000, 8775000]
 _time = '5:23:00'
 
-[122]
+[120]
 variant = 'NTBP'
 ante_trimming_status = false
 starting_board_count = 2
@@ -2189,12 +2153,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 122
+hand = 120
 players = ['LUO', 'HACHEM', 'KOPP']
 finishing_stacks = [17225000, 9675000, 5950000]
 _time = '5:25:48'
 
-[123]
+[121]
 variant = 'NT'
 ante_trimming_status = false
 antes = [0, 300000, 0]
@@ -2207,12 +2171,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 123
+hand = 121
 players = ['LUO', 'HACHEM', 'KOPP']
 finishing_stacks = [18425000, 9075000, 5350000]
 _time = '5:27:42'
 
-[124]
+[122]
 variant = 'NT'
 ante_trimming_status = false
 antes = [0, 300000, 0]
@@ -2225,12 +2189,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 124
+hand = 122
 players = ['HACHEM', 'KOPP', 'LUO']
 finishing_stacks = [9675000, 4750000, 18425000]
 _time = '5:29:36'
 
-[125]
+[123]
 variant = 'NT'
 ante_trimming_status = false
 antes = [0, 300000, 0]
@@ -2243,12 +2207,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 125
+hand = 123
 players = ['KOPP', 'LUO', 'HACHEM']
 finishing_stacks = [4450000, 18725000, 9675000]
 _time = '5:30:24'
 
-[126]
+[124]
 variant = 'NT'
 ante_trimming_status = false
 antes = [0, 300000]
@@ -2261,12 +2225,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 126
+hand = 124
 players = ['LUO', 'HACHEM']
 finishing_stacks = [20075000, 12775000]
 _time = '5:35:00'
 
-[127]
+[125]
 variant = 'NT'
 ante_trimming_status = false
 antes = [0, 300000]
@@ -2279,12 +2243,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 127
+hand = 125
 players = ['HACHEM', 'LUO']
 finishing_stacks = [12175000, 20675000]
 _time = '5:38:48'
 
-[128]
+[126]
 variant = 'NT'
 ante_trimming_status = false
 antes = [0, 300000]
@@ -2297,12 +2261,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 128
+hand = 126
 players = ['LUO', 'HACHEM']
 finishing_stacks = [18675000, 14175000]
 _time = '5:40:48'
 
-[129]
+[127]
 variant = 'NT'
 ante_trimming_status = false
 antes = [0, 300000]
@@ -2315,12 +2279,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 129
+hand = 127
 players = ['HACHEM', 'LUO']
 finishing_stacks = [13600000, 19225000]
 _time = '5:45:18'
 
-[130]
+[128]
 variant = 'POBP'
 ante_trimming_status = false
 starting_board_count = 2
@@ -2333,12 +2297,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 130
+hand = 128
 players = ['HACHEM', 'LUO']
 finishing_stacks = [14500000, 18325000]
 _time = '5:47:00'
 
-[131]
+[129]
 variant = 'PO'
 ante_trimming_status = false
 antes = [0, 300000]
@@ -2351,12 +2315,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 131
+hand = 129
 players = ['LUO', 'HACHEM']
 finishing_stacks = [19025000, 13800000]
 _time = '5:51:00'
 
-[132]
+[130]
 variant = 'PO'
 ante_trimming_status = false
 antes = [0, 300000]
@@ -2369,12 +2333,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 132
+hand = 130
 players = ['HACHEM', 'LUO']
 finishing_stacks = [14400000, 18425000]
 _time = '5:53:54'
 
-[133]
+[131]
 variant = 'PO'
 ante_trimming_status = false
 antes = [0, 300000]
@@ -2387,12 +2351,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 133
+hand = 131
 players = ['LUO', 'HACHEM']
 finishing_stacks = [18725000, 14100000]
 _time = '5:58:42'
 
-[134]
+[132]
 variant = 'PO'
 ante_trimming_status = false
 antes = [0, 300000]
@@ -2405,12 +2369,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 134
+hand = 132
 players = ['HACHEM', 'LUO']
 finishing_stacks = [14700000, 18125000]
 _time = '6:00:24'
 
-[135]
+[133]
 variant = 'PO'
 ante_trimming_status = false
 antes = [0, 400000]
@@ -2423,12 +2387,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 135
+hand = 133
 players = ['LUO', 'HACHEM']
 finishing_stacks = [18525000, 14275000]
 _time = '6:05:12'
 
-[136]
+[134]
 variant = 'PO'
 ante_trimming_status = false
 antes = [0, 400000]
@@ -2441,12 +2405,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 136
+hand = 134
 players = ['HACHEM', 'LUO']
 finishing_stacks = [14675000, 18125000]
 _time = '6:06:54'
 
-[137]
+[135]
 variant = 'PO'
 ante_trimming_status = false
 antes = [0, 400000]
@@ -2459,12 +2423,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 137
+hand = 135
 players = ['LUO', 'HACHEM']
 finishing_stacks = [19125000, 13675000]
 _time = '6:09:12'
 
-[138]
+[136]
 variant = 'PO'
 ante_trimming_status = false
 antes = [0, 400000]
@@ -2477,12 +2441,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 138
+hand = 136
 players = ['HACHEM', 'LUO']
 finishing_stacks = [12875000, 19925000]
 _time = '6:13:48'
 
-[139]
+[137]
 variant = 'NTBP'
 ante_trimming_status = false
 starting_board_count = 2
@@ -2495,12 +2459,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 139
+hand = 137
 players = ['LUO', 'HACHEM']
 finishing_stacks = [19525000, 13275000]
 _time = '6:15:30'
 
-[140]
+[138]
 variant = 'NT'
 ante_trimming_status = false
 antes = [0, 400000]
@@ -2513,12 +2477,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 140
+hand = 138
 players = ['LUO', 'HACHEM']
 finishing_stacks = [18125000, 14675000]
 _time = '6:17:12'
 
-[141]
+[139]
 variant = 'NT'
 ante_trimming_status = false
 antes = [0, 400000]
@@ -2531,12 +2495,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 141
+hand = 139
 players = ['HACHEM', 'LUO']
 finishing_stacks = [12875000, 19925000]
 _time = '6:19:42'
 
-[142]
+[140]
 variant = 'NT'
 ante_trimming_status = false
 antes = [0, 400000]
@@ -2549,12 +2513,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 142
+hand = 140
 players = ['LUO', 'HACHEM']
 finishing_stacks = [22300000, 10500000]
 _time = '6:23:00'
 
-[143]
+[141]
 variant = 'NT'
 ante_trimming_status = false
 antes = [0, 400000]
@@ -2567,12 +2531,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 143
+hand = 141
 players = ['HACHEM', 'LUO']
 finishing_stacks = [12175000, 20625000]
 _time = '6:27:54'
 
-[144]
+[142]
 variant = 'NT'
 ante_trimming_status = false
 antes = [0, 400000]
@@ -2585,12 +2549,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 144
+hand = 142
 players = ['LUO', 'HACHEM']
 finishing_stacks = [19425000, 13375000]
 _time = '6:31:48'
 
-[145]
+[143]
 variant = 'NT'
 ante_trimming_status = false
 antes = [0, 400000]
@@ -2603,12 +2567,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 145
+hand = 143
 players = ['HACHEM', 'LUO']
 finishing_stacks = [14175000, 18625000]
 _time = '6:34:30'
 
-[146]
+[144]
 variant = 'NT'
 ante_trimming_status = false
 antes = [0, 400000]
@@ -2621,12 +2585,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 146
+hand = 144
 players = ['LUO', 'HACHEM']
 finishing_stacks = [17825000, 14975000]
 _time = '6:38:00'
 
-[147]
+[145]
 variant = 'NT'
 ante_trimming_status = false
 antes = [0, 400000]
@@ -2639,12 +2603,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 147
+hand = 145
 players = ['HACHEM', 'LUO']
 finishing_stacks = [14175000, 18625000]
 _time = '6:39:06'
 
-[148]
+[146]
 variant = 'POBP'
 ante_trimming_status = false
 starting_board_count = 2
@@ -2657,12 +2621,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 148
+hand = 146
 players = ['HACHEM', 'LUO']
 finishing_stacks = [12975000, 19825000]
 _time = '6:40:54'
 
-[149]
+[147]
 variant = 'PO'
 ante_trimming_status = false
 antes = [0, 400000]
@@ -2675,12 +2639,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 149
+hand = 147
 players = ['LUO', 'HACHEM']
 finishing_stacks = [15875000, 16925000]
 _time = '6:45:12'
 
-[150]
+[148]
 variant = 'PO'
 ante_trimming_status = false
 antes = [0, 400000]
@@ -2693,12 +2657,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 150
+hand = 148
 players = ['HACHEM', 'LUO']
 finishing_stacks = [16125000, 16675000]
 _time = '6:49:54'
 
-[151]
+[149]
 variant = 'PO'
 ante_trimming_status = false
 antes = [0, 400000]
@@ -2711,12 +2675,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 151
+hand = 149
 players = ['LUO', 'HACHEM']
 finishing_stacks = [17075000, 15725000]
 _time = '6:51:48'
 
-[152]
+[150]
 variant = 'PO'
 ante_trimming_status = false
 antes = [0, 400000]
@@ -2729,12 +2693,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 152
+hand = 150
 players = ['HACHEM', 'LUO']
 finishing_stacks = [12025000, 20775000]
 _time = '6:53:12'
 
-[153]
+[151]
 variant = 'PO'
 ante_trimming_status = false
 antes = [0, 400000]
@@ -2747,30 +2711,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 153
+hand = 151
 players = ['LUO', 'HACHEM']
 finishing_stacks = [21175000, 11625000]
 _time = '6:58:24'
 
-[154]
-variant = 'PO'
-ante_trimming_status = false
-antes = [0, 400000]
-blinds_or_straddles = [200000, 400000]
-min_bet = 400000
-starting_stacks = [11625000, 21175000]
-actions = ['d dh p1 4h3h3d2c', 'd dh p2 Kd9d8s6s', 'p2 cc', 'p1 cc', 'd db 7c4sJh', 'p1 f']
-event = 'WSOP 2024 Bracelet Events ｜ Event #41 $1.5K NLH ⧸ PLO Double Board Bomb Pot'
-city = 'Las Vegas'
-region = 'Nevada'
-country = 'United States of America'
-year = 2024
-hand = 154
-players = ['HACHEM', 'LUO']
-finishing_stacks = [10825000, 21975000]
-_time = '7:00:24'
-
-[155]
+[152]
 variant = 'PO'
 ante_trimming_status = false
 antes = [0, 400000]
@@ -2783,12 +2729,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 155
+hand = 152
 players = ['LUO', 'HACHEM']
 finishing_stacks = [22775000, 10025000]
 _time = '7:03:00'
 
-[156]
+[153]
 variant = 'PO'
 ante_trimming_status = false
 antes = [0, 500000]
@@ -2801,12 +2747,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 156
+hand = 153
 players = ['HACHEM', 'LUO']
 finishing_stacks = [11525000, 21275000]
 _time = '7:06:54'
 
-[157]
+[154]
 variant = 'NTBP'
 ante_trimming_status = false
 starting_board_count = 2
@@ -2819,12 +2765,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 157
+hand = 154
 players = ['LUO', 'HACHEM']
 finishing_stacks = [20775000, 12025000]
 _time = '7:10:54'
 
-[158]
+[155]
 variant = 'NT'
 ante_trimming_status = false
 antes = [0, 500000]
@@ -2837,12 +2783,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 158
+hand = 155
 players = ['LUO', 'HACHEM']
 finishing_stacks = [19225000, 13575000]
 _time = '7:12:42'
 
-[159]
+[156]
 variant = 'NT'
 ante_trimming_status = false
 antes = [0, 500000]
@@ -2855,12 +2801,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 159
+hand = 156
 players = ['HACHEM', 'LUO']
 finishing_stacks = [17625000, 15175000]
 _time = '7:16:42'
 
-[160]
+[157]
 variant = 'NT'
 ante_trimming_status = false
 antes = [0, 500000]
@@ -2873,12 +2819,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 160
+hand = 157
 players = ['LUO', 'HACHEM']
 finishing_stacks = [19200000, 13600000]
 _time = '7:24:42'
 
-[161]
+[158]
 variant = 'NT'
 ante_trimming_status = false
 antes = [0, 500000]
@@ -2891,12 +2837,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 161
+hand = 158
 players = ['HACHEM', 'LUO']
 finishing_stacks = [14100000, 18700000]
 _time = '7:30:54'
 
-[162]
+[159]
 variant = 'NT'
 ante_trimming_status = false
 antes = [0, 500000]
@@ -2909,12 +2855,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 162
+hand = 159
 players = ['LUO', 'HACHEM']
 finishing_stacks = [19200000, 13600000]
 _time = '7:33:48'
 
-[163]
+[160]
 variant = 'NT'
 ante_trimming_status = false
 antes = [0, 500000]
@@ -2927,12 +2873,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 163
+hand = 160
 players = ['HACHEM', 'LUO']
 finishing_stacks = [12600000, 20200000]
 _time = '7:36:24'
 
-[164]
+[161]
 variant = 'NT'
 ante_trimming_status = false
 antes = [0, 500000]
@@ -2945,12 +2891,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 164
+hand = 161
 players = ['LUO', 'HACHEM']
 finishing_stacks = [22500000, 10300000]
 _time = '7:38:24'
 
-[165]
+[162]
 variant = 'POBP'
 ante_trimming_status = false
 starting_board_count = 2
@@ -2963,12 +2909,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 165
+hand = 162
 players = ['HACHEM', 'LUO']
 finishing_stacks = [11800000, 21000000]
 _time = '7:42:12'
 
-[166]
+[163]
 variant = 'PO'
 ante_trimming_status = false
 antes = [0, 500000]
@@ -2981,12 +2927,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 166
+hand = 163
 players = ['HACHEM', 'LUO']
 finishing_stacks = [9800000, 23000000]
 _time = '7:49:30'
 
-[167]
+[164]
 variant = 'PO'
 ante_trimming_status = false
 antes = [0, 500000]
@@ -2999,12 +2945,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 167
+hand = 164
 players = ['LUO', 'HACHEM']
 finishing_stacks = [23250000, 9550000]
 _time = '7:52:18'
 
-[168]
+[165]
 variant = 'PO'
 ante_trimming_status = false
 antes = [0, 500000]
@@ -3017,12 +2963,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 168
+hand = 165
 players = ['HACHEM', 'LUO']
 finishing_stacks = [11050000, 21750000]
 _time = '7:53:00'
 
-[169]
+[166]
 variant = 'PO'
 ante_trimming_status = false
 antes = [0, 500000]
@@ -3035,12 +2981,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 169
+hand = 166
 players = ['LUO', 'HACHEM']
 finishing_stacks = [22250000, 10550000]
 _time = '7:55:54'
 
-[170]
+[167]
 variant = 'PO'
 ante_trimming_status = false
 antes = [0, 500000]
@@ -3053,12 +2999,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 170
+hand = 167
 players = ['HACHEM', 'LUO']
 finishing_stacks = [9550000, 23250000]
 _time = '7:57:30'
 
-[171]
+[168]
 variant = 'PO'
 ante_trimming_status = false
 antes = [0, 500000]
@@ -3071,12 +3017,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 171
+hand = 168
 players = ['LUO', 'HACHEM']
 finishing_stacks = [21250000, 11550000]
 _time = '7:59:30'
 
-[172]
+[169]
 variant = 'PO'
 ante_trimming_status = false
 antes = [0, 500000]
@@ -3089,12 +3035,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 172
+hand = 169
 players = ['HACHEM', 'LUO']
 finishing_stacks = [11800000, 21000000]
 _time = '8:03:00'
 
-[173]
+[170]
 variant = 'PO'
 ante_trimming_status = false
 antes = [0, 500000]
@@ -3107,12 +3053,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 173
+hand = 170
 players = ['LUO', 'HACHEM']
 finishing_stacks = [21500000, 11300000]
 _time = '8:03:54'
 
-[174]
+[171]
 variant = 'NTBP'
 ante_trimming_status = false
 starting_board_count = 2
@@ -3125,12 +3071,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 174
+hand = 171
 players = ['LUO', 'HACHEM']
 finishing_stacks = [22100000, 10700000]
 _time = '8:17:06'
 
-[175]
+[172]
 variant = 'NT'
 ante_trimming_status = false
 antes = [0, 600000]
@@ -3143,12 +3089,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 175
+hand = 172
 players = ['LUO', 'HACHEM']
 finishing_stacks = [18400000, 14400000]
 _time = '8:22:36'
 
-[176]
+[173]
 variant = 'NT'
 ante_trimming_status = false
 antes = [0, 600000]
@@ -3161,12 +3107,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 176
+hand = 173
 players = ['HACHEM', 'LUO']
 finishing_stacks = [13200000, 19600000]
 _time = '8:25:06'
 
-[177]
+[174]
 variant = 'NT'
 ante_trimming_status = false
 antes = [0, 600000]
@@ -3179,12 +3125,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 177
+hand = 174
 players = ['LUO', 'HACHEM']
 finishing_stacks = [19900000, 12900000]
 _time = '8:26:12'
 
-[178]
+[175]
 variant = 'NT'
 ante_trimming_status = false
 antes = [0, 600000]
@@ -3197,12 +3143,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 178
+hand = 175
 players = ['HACHEM', 'LUO']
 finishing_stacks = [13500000, 19300000]
 _time = '8:27:18'
 
-[179]
+[176]
 variant = 'NT'
 ante_trimming_status = false
 antes = [0, 600000]
@@ -3215,12 +3161,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 179
+hand = 176
 players = ['LUO', 'HACHEM']
 finishing_stacks = [17500000, 15300000]
 _time = '8:28:42'
 
-[180]
+[177]
 variant = 'NT'
 ante_trimming_status = false
 antes = [0, 600000]
@@ -3233,12 +3179,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 180
+hand = 177
 players = ['HACHEM', 'LUO']
 finishing_stacks = [14100000, 18700000]
 _time = '8:31:12'
 
-[181]
+[178]
 variant = 'NT'
 ante_trimming_status = false
 antes = [0, 600000]
@@ -3251,12 +3197,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 181
+hand = 178
 players = ['LUO', 'HACHEM']
 finishing_stacks = [17500000, 15300000]
 _time = '8:34:00'
 
-[182]
+[179]
 variant = 'NT'
 ante_trimming_status = false
 antes = [0, 600000]
@@ -3269,12 +3215,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 182
+hand = 179
 players = ['HACHEM', 'LUO']
 finishing_stacks = [16550000, 16250000]
 _time = '8:36:30'
 
-[183]
+[180]
 variant = 'POBP'
 ante_trimming_status = false
 starting_board_count = 2
@@ -3287,12 +3233,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 183
+hand = 180
 players = ['LUO', 'HACHEM']
 finishing_stacks = [16850000, 15950000]
 _time = '8:39:30'
 
-[184]
+[181]
 variant = 'PO'
 ante_trimming_status = false
 antes = [0, 600000]
@@ -3305,12 +3251,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 184
+hand = 181
 players = ['HACHEM', 'LUO']
 finishing_stacks = [17450000, 15350000]
 _time = '8:42:18'
 
-[185]
+[182]
 variant = 'PO'
 ante_trimming_status = false
 antes = [0, 600000]
@@ -3323,12 +3269,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 185
+hand = 182
 players = ['HACHEM', 'LUO']
 finishing_stacks = [16850000, 15950000]
 _time = '8:45:54'
 
-[186]
+[183]
 variant = 'PO'
 ante_trimming_status = false
 antes = [0, 600000]
@@ -3341,30 +3287,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 186
+hand = 183
 players = ['LUO', 'HACHEM']
 finishing_stacks = [17750000, 15050000]
 _time = '8:48:24'
 
-[187]
-variant = 'PO'
-ante_trimming_status = false
-antes = [0, 600000]
-blinds_or_straddles = [300000, 600000]
-min_bet = 600000
-starting_stacks = [15050000, 17750000]
-actions = ['d dh p1 AhJc8d3d', 'd dh p2 KhKc9c5s', 'p2 cc', 'p1 cc', 'd db 4cTc2d', 'p1 cc', 'p2 cc', 'd db 9s', 'p1 cbr 1800000', 'p2 cc', 'd db 9h', 'p1 f']
-event = 'WSOP 2024 Bracelet Events ｜ Event #41 $1.5K NLH ⧸ PLO Double Board Bomb Pot'
-city = 'Las Vegas'
-region = 'Nevada'
-country = 'United States of America'
-year = 2024
-hand = 187
-players = ['HACHEM', 'LUO']
-finishing_stacks = [12050000, 20750000]
-_time = '8:50:54'
-
-[188]
+[184]
 variant = 'PO'
 ante_trimming_status = false
 antes = [0, 600000]
@@ -3377,12 +3305,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 188
+hand = 184
 players = ['LUO', 'HACHEM']
 finishing_stacks = [21350000, 11200000]
 _time = '8:56:26'
 
-[189]
+[185]
 variant = 'PO'
 ante_trimming_status = false
 antes = [0, 600000]
@@ -3395,12 +3323,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 189
+hand = 185
 players = ['HACHEM', 'LUO']
 finishing_stacks = [10000000, 22850000]
 _time = '8:57:30'
 
-[190]
+[186]
 variant = 'PO'
 ante_trimming_status = false
 antes = [0, 600000]
@@ -3413,12 +3341,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 190
+hand = 186
 players = ['LUO', 'HACHEM']
 finishing_stacks = [23450000, 9400000]
 _time = '8:59:06'
 
-[191]
+[187]
 variant = 'PO'
 ante_trimming_status = false
 antes = [0, 600000]
@@ -3431,12 +3359,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 191
+hand = 187
 players = ['HACHEM', 'LUO']
 finishing_stacks = [8200000, 24650000]
 _time = '9:00:42'
 
-[192]
+[188]
 variant = 'PO'
 ante_trimming_status = false
 antes = [0, 600000]
@@ -3449,7 +3377,7 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 192
+hand = 188
 players = ['LUO', 'HACHEM']
 finishing_stacks = [32850000, 0]
 _time = '9:02:12'

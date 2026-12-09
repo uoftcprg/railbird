@@ -1,0 +1,17 @@
+[1]
+variant = 'NT'
+ante_trimming_status = false
+antes = [0, 1200000]
+blinds_or_straddles = [600000, 1200000]
+min_bet = 1200000
+starting_stacks = [70400000, 32900000]
+actions = ['d dh p1 Ah7d', 'd dh p2 AdKs', 'p2 cbr 2400000', 'p1 cbr 32900000', 'p2 cc', 'p1 sm Ah7d', 'p2 sm AdKs', 'd db Kh9s5s', 'd db 8s', 'd db 6d']
+event = 'WSOP 2024 Bracelet Events ｜ Event #72 $10K No-Limit 2-7 Single Draw Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+players = ['BREWER', 'MARTIROSYAN']
+finishing_stacks = [103300000, 0]
+_time = '1:47:04'
+_note = '''Not an Event #72 hand: a player-break highlight (#99, 'Super High Roller Chris Brewer vs Artur Martirosyan, WSOP 2023', 2023 WSOP $250K Super High Roller, 1:47:06), shown in full; added the missing board Kh9s5s 8s 6d from the full-screen board graphic (1:48:15-1:48:16) and set the pot to the 67,000,000 shown (1:47:14). Brewer wins with a straight, 36.3M to 103M (+32.9M, 1:48:20).'''

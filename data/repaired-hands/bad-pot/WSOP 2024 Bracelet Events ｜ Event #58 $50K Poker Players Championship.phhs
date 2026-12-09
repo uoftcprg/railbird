@@ -14,7 +14,7 @@ country = 'United States of America'
 year = 2024
 players = ['BREWER', 'NEGREANU', 'YOCKEY']
 finishing_stacks = [2775000, 11800000, 12075000]
-_time = '1:56:22'
+_time = '1:56:00'
 _note = '''No change: the cards, board and actions match the frames (1:56:22-1:57:04), and the river call makes the 4,000,000 pot shown at 1:57:04. It was rejected only because the pot is split (Brewer's kings win high, Negreanu's A-2 wins low), so the pipeline saw two 2,000,000 pushes; finishing stacks match the TABLE at 1:57:18.'''
 
 [2]

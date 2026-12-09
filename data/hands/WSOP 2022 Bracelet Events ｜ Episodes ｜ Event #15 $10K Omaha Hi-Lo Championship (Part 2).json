@@ -860,7 +860,7 @@
    "d db Qc"
   ],
   "pot": 3650000,
-  "error": "ValueError('Unable to repair the hand history')"
+  "error": null
  },
  {
   "time": "0:39:44",

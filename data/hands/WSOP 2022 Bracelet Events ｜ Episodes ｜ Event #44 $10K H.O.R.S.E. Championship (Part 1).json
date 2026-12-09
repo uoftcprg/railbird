@@ -657,7 +657,7 @@
    "d db Jd"
   ],
   "pot": 3820000,
-  "error": "ValueError('Unable to repair the hand history')"
+  "error": null
  },
  {
   "time": "0:41:38",

@@ -1,0 +1,18 @@
+[1]
+variant = 'FO/8'
+ante_trimming_status = false
+antes = [0, 0, 0, 0]
+blinds_or_straddles = [100000, 200000, 0, 0]
+small_bet = 200000
+big_bet = 400000
+starting_stacks = [7355000, 4865000, 5855000, 830000]
+actions = ['d dh p1 AdTc8h3d', 'd dh p2 9h8c5s5d', 'd dh p3 ????????', 'd dh p4 KsKhTh4s', 'p3 f', 'p4 cc', 'p1 cbr 400000', 'p2 f', 'p4 cc', 'd db As2dKc', 'p1 cbr 200000', 'p4 cbr 400000', 'p1 cbr 600000', 'p4 cc', 'p1 sm AdTc8h3d', 'p4 sm KsKhTh4s', 'd db Js', 'd db 2s']
+event = 'WSOP 2021 Bracelet Events ｜ Episodes ｜ Event #60 $50K Poker Players Championship (Part 1)'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2021
+players = ['LENG', 'CATES', 'VOLPE', 'ELEZRA']
+finishing_stacks = [6525000, 4665000, 5855000, 1860000]
+_time = '0:37:38'
+_note = '''Hand content verified unchanged: Leng's flop re-raise is shown as RE-RAISE TO 430K with Elezra CALL ALL-IN 30,000 (0:37:58), so in limit it is a full raise to 600K and 170K returns uncalled; the shown POT 1,860,000 (0:37:58-0:38:58) is the pot won, and Elezra ends with 1.9M, +1.03M (0:38:54). The episode joins at 0:37:38 with Elezra's 200K limp already in (POT 800,000) and Volpe's fold not shown; turn Js (0:38:34), river 2s (0:38:52), no low possible.'''

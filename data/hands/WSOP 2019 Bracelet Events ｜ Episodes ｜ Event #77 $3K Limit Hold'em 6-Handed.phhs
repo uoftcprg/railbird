@@ -77,6 +77,25 @@ _time = '0:11:04'
 [5]
 variant = 'FT'
 ante_trimming_status = false
+antes = [0, 0, 0, 0]
+blinds_or_straddles = [15000, 30000, 0, 0]
+small_bet = 30000
+big_bet = 60000
+starting_stacks = [1807000, 238000, 988000, 835000]
+actions = ['d dh p1 7c6c', 'd dh p2 AdTs', 'd dh p3 5c3d', 'd dh p4 Kh4h', 'p3 f', 'p4 cbr 60000', 'p1 f', 'p2 cbr 90000', 'p4 cc', 'd db ThJhJd', 'p2 cbr 30000', 'p4 cbr 60000', 'p2 cbr 90000', 'p4 cbr 120000', 'p2 cbr 148000', 'p4 cc', 'p2 sm AdTs', 'p4 sm Kh4h', 'd db 9h', 'd db 3h']
+event = '''WSOP 2019 Bracelet Events ｜ Episodes ｜ Event #77 $3K Limit Hold'em 6-Handed'''
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2019
+hand = 5
+players = ['''O'HARA''', 'EVESLAGE', 'DAO', 'ALINAT']
+finishing_stacks = [1792000, 0, 988000, 1088000]
+_time = '0:13:10'
+
+[6]
+variant = 'FT'
+ante_trimming_status = false
 antes = [0, 0, 0]
 blinds_or_straddles = [20000, 40000, 0]
 small_bet = 40000
@@ -88,12 +107,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2019
-hand = 5
+hand = 6
 players = ['DAO', 'ALINAT', '''O'HARA''']
 finishing_stacks = [985000, 1550000, 1335000]
 _time = '0:15:54'
 
-[6]
+[7]
 variant = 'FT'
 ante_trimming_status = false
 antes = [0, 0, 0]
@@ -107,12 +126,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2019
-hand = 6
+hand = 7
 players = ['DAO', 'ALINAT', '''O'HARA''']
 finishing_stacks = [1245000, 1330000, 1295000]
 _time = '0:17:56'
 
-[7]
+[8]
 variant = 'FT'
 ante_trimming_status = false
 antes = [0, 0, 0]
@@ -126,12 +145,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2019
-hand = 7
+hand = 8
 players = ['ALINAT', '''O'HARA''', 'DAO']
 finishing_stacks = [1310000, 1175000, 1385000]
 _time = '0:20:12'
 
-[8]
+[9]
 variant = 'FT'
 ante_trimming_status = false
 antes = [0, 0, 0]
@@ -145,12 +164,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2019
-hand = 8
+hand = 9
 players = ['''O'HARA''', 'DAO', 'ALINAT']
 finishing_stacks = [1015000, 1785000, 1070000]
 _time = '0:21:32'
 
-[9]
+[10]
 variant = 'FT'
 ante_trimming_status = false
 antes = [0, 0, 0]
@@ -164,12 +183,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2019
-hand = 9
+hand = 10
 players = ['''O'HARA''', 'DAO', 'ALINAT']
 finishing_stacks = [0, 2310000, 1560000]
 _time = '0:25:02'
 
-[10]
+[11]
 variant = 'FT'
 ante_trimming_status = false
 antes = [0, 0]
@@ -183,12 +202,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2019
-hand = 10
+hand = 11
 players = ['ALINAT', 'DAO']
 finishing_stacks = [1575000, 2295000]
 _time = '0:27:48'
 
-[11]
+[12]
 variant = 'FT'
 ante_trimming_status = false
 antes = [0, 0]
@@ -202,12 +221,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2019
-hand = 11
+hand = 12
 players = ['DAO', 'ALINAT']
 finishing_stacks = [2175000, 1695000]
 _time = '0:29:04'
 
-[12]
+[13]
 variant = 'FT'
 ante_trimming_status = false
 antes = [0, 0]
@@ -221,12 +240,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2019
-hand = 12
+hand = 13
 players = ['ALINAT', 'DAO']
 finishing_stacks = [2055000, 1815000]
 _time = '0:30:06'
 
-[13]
+[14]
 variant = 'FT'
 ante_trimming_status = false
 antes = [0, 0]
@@ -240,12 +259,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2019
-hand = 13
+hand = 14
 players = ['DAO', 'ALINAT']
 finishing_stacks = [2305000, 1565000]
 _time = '0:32:16'
 
-[14]
+[15]
 variant = 'FT'
 ante_trimming_status = false
 antes = [0, 0]
@@ -259,12 +278,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2019
-hand = 14
+hand = 15
 players = ['DAO', 'ALINAT']
 finishing_stacks = [2945000, 925000]
 _time = '0:35:18'
 
-[15]
+[16]
 variant = 'FT'
 ante_trimming_status = false
 antes = [0, 0]
@@ -278,7 +297,7 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2019
-hand = 15
+hand = 16
 players = ['ALINAT', 'DAO']
 finishing_stacks = [525000, 3345000]
 _time = '0:37:14'

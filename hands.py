@@ -23,6 +23,7 @@ from anthropic import Anthropic
 from pokerkit import Automation, ChipsPushing, HandHistory
 
 os.environ.update(line.split('=', 1) for line in open('.env').read().split())
+warnings.filterwarnings('error', module='pokerkit')  # e.g. a card dealt twice
 
 MODEL = 'claude-opus-5-5'
 INTERVAL = 2  # seconds between frames
@@ -52,9 +53,9 @@ HAND = {  # the JSON schema of a hand
         'antes': INTEGERS,
         'blinds_or_straddles': INTEGERS,
         'min_bet': {'type': 'integer'},
+        'bring_in': {'type': 'integer'},
         'small_bet': {'type': 'integer'},
         'big_bet': {'type': 'integer'},
-        'bring_in': {'type': 'integer'},
         'starting_board_count': {'type': 'integer'},
         'actions': STRINGS,
         'pot': {'type': 'integer'},
@@ -273,11 +274,8 @@ def check(hand):  # return a PokerKit-validated hand history (or None)
         )
         pot = 0
 
-        with warnings.catch_warnings():
-            warnings.simplefilter('error')  # e.g. the same card dealt twice
-
-            for state, _ in history.state_actions:
-                pot = max(pot, state.total_pot_amount)
+        for state, _ in history.state_actions:
+            pot = max(pot, state.total_pot_amount)
 
         while state.status and state.can_fold():  # the last folds aren't shown
             state.fold()

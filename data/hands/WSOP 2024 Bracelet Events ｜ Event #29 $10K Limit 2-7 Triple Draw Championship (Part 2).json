@@ -25,7 +25,8 @@
   "small_bet": 100000,
   "big_bet": 200000,
   "actions": [
-   "d dh p3 Ac9s3c2s??",
+   "d dh p1 Ks8s7d6s5c",
+   "d dh p3 Ac9s3c2s2c",
    "p3 cbr 200000",
    "p1 f",
    "p2 f"
@@ -34,7 +35,7 @@
   "error": null
  },
  {
-  "time": "0:01:10",
+  "time": "0:00:36",
   "variant": "F2L3D",
   "players": [
    "MERCIER",
@@ -59,9 +60,9 @@
   "small_bet": 100000,
   "big_bet": 200000,
   "actions": [
-   "d dh p1 Jd9s9h7d??",
-   "d dh p2 AdKs9c5s??",
-   "d dh p3 Qs7h6s6h??",
+   "d dh p1 Jd9s9h7d3s",
+   "d dh p2 AdKs9c5s2s",
+   "d dh p3 Qs7h6s6h2h",
    "p3 cbr 200000",
    "p1 f",
    "p2 cc",
@@ -88,7 +89,7 @@
   "error": null
  },
  {
-  "time": "0:04:54",
+  "time": "0:03:24",
   "variant": "F2L3D",
   "players": [
    "WONG",
@@ -113,9 +114,9 @@
   "small_bet": 100000,
   "big_bet": 200000,
   "actions": [
-   "d dh p1 Ah9s8s7h??",
-   "d dh p2 Qs7s7d3s??",
-   "d dh p3 AsKh6c5s??",
+   "d dh p1 Ah9s8s7h4h",
+   "d dh p2 Qs7s7d3s2s",
+   "d dh p3 AsKh6c5s3h",
    "p3 cbr 200000",
    "p1 cbr 300000",
    "p2 cc",
@@ -131,7 +132,7 @@
    "p3 cc",
    "p1 sd Kc",
    "p2 sd KdJs",
-   "p3 sd Ad5s",
+   "p3 sd Ad5d",
    "d dh p1 2d",
    "d dh p2 5h4d",
    "d dh p3 8h2h",
@@ -151,7 +152,7 @@
   "error": null
  },
  {
-  "time": "0:12:14",
+  "time": "0:11:42",
   "variant": "F2L3D",
   "players": [
    "IVEY",
@@ -176,9 +177,9 @@
   "small_bet": 100000,
   "big_bet": 200000,
   "actions": [
-   "d dh p1 QhJsTd2h??",
-   "d dh p2 KdQs9d7d??",
-   "d dh p3 Ah9s6d5c??",
+   "d dh p1 QhJsTd2h2d",
+   "d dh p2 KdQs9d7d6s",
+   "d dh p3 Ah9s6d5c2c",
    "p3 cbr 200000",
    "p1 f",
    "p2 f"
@@ -187,7 +188,7 @@
   "error": null
  },
  {
-  "time": "0:13:28",
+  "time": "0:12:42",
   "variant": "F2L3D",
   "players": [
    "MERCIER",
@@ -212,8 +213,8 @@
   "small_bet": 100000,
   "big_bet": 200000,
   "actions": [
-   "d dh p1 KsKcTh5s??",
-   "d dh p2 Ah7d6d3d??",
+   "d dh p1 KsKcTh5s5c",
+   "d dh p2 Ah7d6d3d2s",
    "p3 f",
    "p1 f"
   ],
@@ -221,7 +222,7 @@
   "error": null
  },
  {
-  "time": "0:14:18",
+  "time": "0:13:42",
   "variant": "F2L3D",
   "players": [
    "WONG",
@@ -246,8 +247,8 @@
   "small_bet": 100000,
   "big_bet": 200000,
   "actions": [
-   "d dh p1 Tc9h8s8h??",
-   "d dh p2 AhQs7c6d??",
+   "d dh p1 Tc9h8s8h6s",
+   "d dh p2 AhQs7c6d4h",
    "p3 cbr 200000",
    "p1 f",
    "p2 cc",
@@ -258,7 +259,7 @@
    "p2 cbr 100000",
    "p3 cc",
    "p2 sd Kc",
-   "p3 sd Ts2s",
+   "p3 sd Ts2h",
    "d dh p2 5s",
    "d dh p3 Ac4s",
    "p2 cbr 200000",
@@ -275,7 +276,7 @@
   "error": "ValueError('Unable to repair the hand history')"
  },
  {
-  "time": "0:16:38",
+  "time": "0:16:06",
   "variant": "F2L3D",
   "players": [
    "IVEY",
@@ -300,14 +301,14 @@
   "small_bet": 100000,
   "big_bet": 200000,
   "actions": [
-   "d dh p2 AdAcJd5d??",
-   "d dh p3 Tc8s8d5h??",
+   "d dh p2 AdAcJd5d3h",
+   "d dh p3 Tc8s8d5h5c",
    "p3 f",
    "p1 cbr 200000",
    "p2 cc",
    "p1 sd ????",
    "p2 sd AdAcJd",
-   "d dh p1 QhJc",
+   "d dh p1 ????",
    "d dh p2 Ts9c4s",
    "p1 cc",
    "p2 cbr 100000",
@@ -325,10 +326,10 @@
    "p2 cc"
   ],
   "pot": 1000000,
-  "error": null
+  "error": "ValueError('Unable to repair the hand history')"
  },
  {
-  "time": "0:19:08",
+  "time": "0:18:54",
   "variant": "F2L3D",
   "players": [
    "MERCIER",
@@ -353,8 +354,9 @@
   "small_bet": 100000,
   "big_bet": 200000,
   "actions": [
-   "d dh p1 KdJh9h7h??",
-   "d dh p2 8h7s5h3h??",
+   "d dh p1 KdJh9h7h6h",
+   "d dh p2 8h7s5h3h3c",
+   "d dh p3 JsJdTh9c2d",
    "p3 f",
    "p1 f"
   ],
@@ -362,7 +364,7 @@
   "error": null
  },
  {
-  "time": "0:20:02",
+  "time": "0:19:30",
   "variant": "F2L3D",
   "players": [
    "WONG",
@@ -387,8 +389,9 @@
   "small_bet": 100000,
   "big_bet": 200000,
   "actions": [
-   "d dh p1 Tc8h5c4s??",
-   "d dh p2 QsJd6d5s??",
+   "d dh p1 Tc8h5c4s3s",
+   "d dh p2 QsJd6d5s2d",
+   "d dh p3 JhTsTh9c8c",
    "p3 f",
    "p1 cbr 200000",
    "p2 cbr 300000",
@@ -396,13 +399,13 @@
    "p1 sd Tc",
    "p2 sd QsJd",
    "d dh p1 As",
-   "d dh p2 Qh??",
+   "d dh p2 ????",
    "p1 cbr 100000",
    "p2 cc",
    "p1 sd As",
    "p2 sd ??",
    "d dh p1 Js",
-   "d dh p2 4c",
+   "d dh p2 ??",
    "p1 cc",
    "p2 cbr 200000",
    "p1 cc",
@@ -416,7 +419,7 @@
   "error": null
  },
  {
-  "time": "0:22:32",
+  "time": "0:21:48",
   "variant": "F2L3D",
   "players": [
    "IVEY",
@@ -441,9 +444,9 @@
   "small_bet": 100000,
   "big_bet": 200000,
   "actions": [
-   "d dh p1 KcTs9d3h??",
-   "d dh p2 QhJdTd3c??",
-   "d dh p3 AdAc8c6h??",
+   "d dh p1 KcTs9d3h3d",
+   "d dh p2 QhJdTd3c2d",
+   "d dh p3 AdAc8c6h2s",
    "p3 cbr 200000",
    "p1 f",
    "p2 cc",
@@ -471,7 +474,7 @@
   "error": null
  },
  {
-  "time": "0:25:56",
+  "time": "0:25:06",
   "variant": "F2L3D",
   "players": [
    "MERCIER",
@@ -496,9 +499,9 @@
   "small_bet": 100000,
   "big_bet": 200000,
   "actions": [
-   "d dh p1 AhKd7s4h??",
-   "d dh p2 KsKhQs9s??",
-   "d dh p3 Qd9c6s3h??",
+   "d dh p1 AhKd7s4h3d",
+   "d dh p2 KsKhQs9s4d",
+   "d dh p3 Qd9c6s3h2c",
    "p3 cbr 200000",
    "p1 f",
    "p2 f"
@@ -507,7 +510,7 @@
   "error": null
  },
  {
-  "time": "0:26:46",
+  "time": "0:26:18",
   "variant": "F2L3D",
   "players": [
    "WONG",
@@ -532,8 +535,8 @@
   "small_bet": 100000,
   "big_bet": 200000,
   "actions": [
-   "d dh p1 KsQd9s5d??",
-   "d dh p3 Kh8s7c4d??",
+   "d dh p1 KsQd9s5d5c",
+   "d dh p3 Kh8s7c4d2h",
    "p3 cbr 200000",
    "p1 f",
    "p2 f"
@@ -542,7 +545,7 @@
   "error": null
  },
  {
-  "time": "0:27:36",
+  "time": "0:27:06",
   "variant": "F2L3D",
   "players": [
    "IVEY",
@@ -567,8 +570,8 @@
   "small_bet": 100000,
   "big_bet": 200000,
   "actions": [
-   "d dh p2 Ks7d6h6d??",
-   "d dh p3 QsQhTh4s??",
+   "d dh p2 Ks7d6h6d4d",
+   "d dh p3 QsQhTh4s4h",
    "p3 f",
    "p1 f"
   ],
@@ -576,7 +579,7 @@
   "error": null
  },
  {
-  "time": "0:28:22",
+  "time": "0:27:54",
   "variant": "F2L3D",
   "players": [
    "MERCIER",
@@ -601,37 +604,37 @@
   "small_bet": 100000,
   "big_bet": 200000,
   "actions": [
-   "d dh p1 KsQd8s6d??",
-   "d dh p2 KdQs5s4s??",
-   "d dh p3 Jc9d4h3d??",
+   "d dh p1 KsQd8s6d3c",
+   "d dh p2 KdQs5s4s2s",
+   "d dh p3 Jc9d4h3d2h",
    "p3 cbr 200000",
    "p1 f",
    "p2 cc",
    "p2 sd KdQs",
    "p3 sd Jc9d",
    "d dh p2 TsTd",
-   "d dh p3 2h??",
+   "d dh p3 ????",
    "p2 cc",
    "p3 cbr 100000",
    "p2 cc",
    "p2 sd TsTd",
    "p3 sd ??",
    "d dh p2 Js9h",
-   "d dh p3 5c",
+   "d dh p3 ??",
    "p2 cc",
    "p3 cbr 200000",
    "p2 cc",
    "p2 sd",
-   "p3 sd 2h",
+   "p3 sd 2d",
    "d dh p3 Ah",
    "p2 cc",
    "p3 cc"
   ],
   "pot": 1050000,
-  "error": null
+  "error": "ValueError('Unable to repair the hand history')"
  },
  {
-  "time": "0:30:30",
+  "time": "0:30:00",
   "variant": "F2L3D",
   "players": [
    "WONG",
@@ -656,9 +659,9 @@
   "small_bet": 100000,
   "big_bet": 200000,
   "actions": [
-   "d dh p1 AhJsJc8c??",
-   "d dh p2 AsJd7s4d??",
-   "d dh p3 QcTc6d6c??",
+   "d dh p1 AhJsJc8c5h",
+   "d dh p2 AsJd7s4d3c",
+   "d dh p3 QcTc6d6c5c",
    "p3 f",
    "p1 f"
   ],
@@ -666,7 +669,7 @@
   "error": null
  },
  {
-  "time": "0:31:16",
+  "time": "0:30:54",
   "variant": "F2L3D",
   "players": [
    "IVEY",
@@ -691,14 +694,14 @@
   "small_bet": 100000,
   "big_bet": 200000,
   "actions": [
-   "d dh p1 Tc5d4h2s??",
-   "d dh p2 Ts9d7s6c??",
-   "d dh p3 AdJh8h8d??",
+   "d dh p1 Tc5d4h2s2d",
+   "d dh p2 Ts9d7s6c4d",
+   "d dh p3 AdJh8h8d6h",
    "p3 f",
    "p1 cbr 200000",
    "p2 cbr 300000",
    "p1 cc",
-   "p1 sd Tc2s",
+   "p1 sd Tc2d",
    "p2 sd Ts",
    "d dh p1 QdQc",
    "d dh p2 9h",
@@ -723,7 +726,7 @@
   "error": null
  },
  {
-  "time": "0:34:54",
+  "time": "0:33:36",
   "variant": "F2L3D",
   "players": [
    "MERCIER",
@@ -748,9 +751,9 @@
   "small_bet": 100000,
   "big_bet": 200000,
   "actions": [
-   "d dh p1 AsKhJc7c??",
-   "d dh p2 Ks9c6s5d??",
-   "d dh p3 Qd8d8c3d??",
+   "d dh p1 AsKhJc7c2h",
+   "d dh p2 Ks9c6s5d4h",
+   "d dh p3 Qd8d8c3d2c",
    "p3 cbr 200000",
    "p1 f",
    "p2 cbr 300000",
@@ -776,7 +779,7 @@
   "error": null
  },
  {
-  "time": "0:37:14",
+  "time": "0:36:48",
   "variant": "F2L3D",
   "players": [
    "WONG",
@@ -801,8 +804,8 @@
   "small_bet": 100000,
   "big_bet": 200000,
   "actions": [
-   "d dh p2 AhQs8c6c??",
-   "d dh p3 JdJc9h7h??",
+   "d dh p2 AhQs8c6c5d",
+   "d dh p3 JdJc9h7h3c",
    "p3 f",
    "p1 cc",
    "p2 cbr 200000",
@@ -812,7 +815,7 @@
   "error": null
  },
  {
-  "time": "0:38:08",
+  "time": "0:37:42",
   "variant": "F2L3D",
   "players": [
    "IVEY",
@@ -837,8 +840,9 @@
   "small_bet": 100000,
   "big_bet": 200000,
   "actions": [
-   "d dh p1 AdAcJh9s??",
-   "d dh p2 JcTc6h2d??",
+   "d dh p1 AdAcJh9s5h",
+   "d dh p2 JcTc6h2d2c",
+   "d dh p3 QsJsTs4c3s",
    "p3 f",
    "p1 f"
   ],
@@ -846,7 +850,7 @@
   "error": null
  },
  {
-  "time": "0:38:54",
+  "time": "0:38:30",
   "variant": "F2L3D",
   "players": [
    "MERCIER",
@@ -871,9 +875,9 @@
   "small_bet": 100000,
   "big_bet": 200000,
   "actions": [
-   "d dh p1 9h6d4d3c??",
-   "d dh p2 AcJdJc8c??",
-   "d dh p3 KhKcQc9c??",
+   "d dh p1 9h6d4d3c2s",
+   "d dh p2 AcJdJc8c4h",
+   "d dh p3 KhKcQc9c2h",
    "p3 f",
    "p1 cbr 200000",
    "p2 f"
@@ -882,7 +886,7 @@
   "error": null
  },
  {
-  "time": "0:39:44",
+  "time": "0:39:18",
   "variant": "F2L3D",
   "players": [
    "WONG",
@@ -907,7 +911,7 @@
   "small_bet": 100000,
   "big_bet": 200000,
   "actions": [
-   "d dh p1 8d6d4d3c??",
+   "d dh p1 8d6d4d3c2c",
    "d dh p3 Td9h9d4h3h",
    "p3 cbr 200000",
    "p1 cbr 300000",
@@ -924,7 +928,7 @@
    "p1 cbr 200000",
    "p3 cc",
    "p1 sd",
-   "p3 sd 2s",
+   "p3 sd 2d",
    "d dh p3 Qs",
    "p1 cbr 200000",
    "p3 f"
@@ -958,16 +962,17 @@
   "small_bet": 100000,
   "big_bet": 200000,
   "actions": [
-   "d dh p2 QdJh8s5s??",
+   "d dh p2 QdJh8s5s3s",
    "p3 f",
    "p1 cbr 200000",
    "p2 cc",
    "p1 sd ????",
    "p2 sd QdJh",
+   "d dh p1 ????",
    "d dh p2 8d7c",
    "p1 cbr 100000",
    "p2 cc",
-   "p1 sd ??",
+   "p1 sd 4s",
    "p2 sd 8s",
    "d dh p1 6h",
    "d dh p2 Qc",
@@ -975,15 +980,16 @@
    "p2 cc",
    "p1 sd ??",
    "p2 sd Qc",
+   "d dh p1 ??",
    "d dh p2 3h",
    "p1 cbr 200000",
    "p2 f"
   ],
   "pot": 800000,
-  "error": null
+  "error": "ValueError('Unable to repair the hand history')"
  },
  {
-  "time": "0:48:36",
+  "time": "0:48:00",
   "variant": "F2L3D",
   "players": [
    "MERCIER",
@@ -1008,8 +1014,8 @@
   "small_bet": 100000,
   "big_bet": 200000,
   "actions": [
-   "d dh p1 Qc8h7c5s??",
-   "d dh p2 AsKcQs7d??",
+   "d dh p1 Qc8h7c5s2d",
+   "d dh p2 AsKcQs7d3h",
    "p3 f",
    "p1 cbr 200000",
    "p2 cc",
@@ -1034,7 +1040,7 @@
   "error": null
  },
  {
-  "time": "0:51:18",
+  "time": "0:51:00",
   "variant": "F2L3D",
   "players": [
    "WONG",
@@ -1059,9 +1065,9 @@
   "small_bet": 100000,
   "big_bet": 200000,
   "actions": [
-   "d dh p1 Qs9s8c3d??",
-   "d dh p2 KdJdTd4d??",
-   "d dh p3 AsKsQhTs??",
+   "d dh p1 Qs9s8c3d3c",
+   "d dh p2 KdJdTd4d3h",
+   "d dh p3 AsKsQhTs3s",
    "p3 f",
    "p1 f"
   ],
@@ -1069,7 +1075,7 @@
   "error": null
  },
  {
-  "time": "0:52:10",
+  "time": "0:51:36",
   "variant": "F2L3D",
   "players": [
    "IVEY",
@@ -1094,12 +1100,12 @@
   "small_bet": 100000,
   "big_bet": 200000,
   "actions": [
-   "d dh p2 8s6d5c4s??",
-   "d dh p3 Kc8h8c3d??",
+   "d dh p2 8s6d5c4s4d",
+   "d dh p3 Kc8h8c3d2h",
    "p3 cbr 200000",
    "p1 f",
    "p2 cc",
-   "p2 sd ??",
+   "p2 sd 4s",
    "p3 sd Kc8h",
    "d dh p2 7d",
    "d dh p3 AsKs",
@@ -1121,7 +1127,7 @@
   "error": null
  },
  {
-  "time": "0:56:42",
+  "time": "0:56:00",
   "variant": "F2L3D",
   "players": [
    "MERCIER",
@@ -1146,16 +1152,15 @@
   "small_bet": 100000,
   "big_bet": 200000,
   "actions": [
-   "d dh p1 ????3s2s??",
-   "d dh p2 QsQhJsTd??",
-   "d dh p3 As8h8c7d??",
+   "d dh p2 QsQhJsTd2d",
+   "d dh p3 As8h8c7d3d",
    "p3 cbr 200000",
    "p1 cbr 300000",
    "p2 f",
    "p3 cc",
    "p1 sd ????",
    "p3 sd As8c",
-   "d dh p1 8d7h",
+   "d dh p1 ????",
    "d dh p3 7s4c",
    "p1 cbr 100000",
    "p3 cc",
@@ -1174,10 +1179,10 @@
    "p1 cc"
   ],
   "pot": 1300000,
-  "error": null
+  "error": "ValueError('Unable to repair the hand history')"
  },
  {
-  "time": "0:59:18",
+  "time": "0:58:42",
   "variant": "F2L3D",
   "players": [
    "WONG",
@@ -1202,9 +1207,9 @@
   "small_bet": 100000,
   "big_bet": 200000,
   "actions": [
-   "d dh p1 AdKh9h7h??",
-   "d dh p2 QsTs6s4d??",
-   "d dh p3 AsJdTh9d??",
+   "d dh p1 AdKh9h7h7d",
+   "d dh p2 QsTs6s4d3d",
+   "d dh p3 AsJdTh9d3s",
    "p3 f",
    "p1 f"
   ],
@@ -1212,7 +1217,7 @@
   "error": null
  },
  {
-  "time": "1:00:06",
+  "time": "0:59:42",
   "variant": "F2L3D",
   "players": [
    "IVEY",
@@ -1237,21 +1242,21 @@
   "small_bet": 100000,
   "big_bet": 200000,
   "actions": [
-   "d dh p2 Th7h7d5h??",
-   "d dh p3 Jd8h4d3h??",
+   "d dh p2 Th7h7d5h4h",
+   "d dh p3 Jd8h4d3h3d",
    "p3 cbr 200000",
    "p1 f",
    "p2 cc",
    "p2 sd Th7h",
    "p3 sd Jd3h",
-   "d dh p2 8s??",
+   "d dh p2 8s7c",
    "d dh p3 Qc6s",
    "p2 cc",
    "p3 cbr 100000",
    "p2 cc",
    "p2 sd ??",
    "p3 sd Qc",
-   "d dh p2 7c",
+   "d dh p2 ??",
    "d dh p3 8d",
    "p2 cc",
    "p3 cc",
@@ -1262,10 +1267,10 @@
    "p3 cc"
   ],
   "pot": 650000,
-  "error": null
+  "error": "ValueError('Unable to repair the hand history')"
  },
  {
-  "time": "1:03:12",
+  "time": "1:03:06",
   "variant": "F2L3D",
   "players": [
    "MERCIER",
@@ -1290,8 +1295,9 @@
   "small_bet": 100000,
   "big_bet": 200000,
   "actions": [
-   "d dh p1 KhQhJh4h??",
-   "d dh p2 9s7c5s4c??",
+   "d dh p1 KhQhJh4h3d",
+   "d dh p2 9s7c5s4c2c",
+   "d dh p3 QsJdTs6d3c",
    "p3 f",
    "p1 cc",
    "p2 cbr 200000",
@@ -1301,7 +1307,7 @@
   "error": null
  },
  {
-  "time": "1:04:10",
+  "time": "1:03:42",
   "variant": "F2L3D",
   "players": [
    "WONG",
@@ -1326,8 +1332,9 @@
   "small_bet": 100000,
   "big_bet": 200000,
   "actions": [
-   "d dh p1 QhThTd7s??",
-   "d dh p2 Ks8h7c6s??",
+   "d dh p1 QhThTd7s4s",
+   "d dh p2 Ks8h7c6s5h",
+   "d dh p3 Ah9d9c6h6d",
    "p3 f",
    "p1 f"
   ],
@@ -1335,7 +1342,7 @@
   "error": null
  },
  {
-  "time": "1:05:00",
+  "time": "1:04:36",
   "variant": "F2L3D",
   "players": [
    "IVEY",
@@ -1360,9 +1367,9 @@
   "small_bet": 100000,
   "big_bet": 200000,
   "actions": [
-   "d dh p1 AcTd9c7d??",
-   "d dh p2 KsQcJh5c??",
-   "d dh p3 Ad9h8s5s??",
+   "d dh p1 AcTd9c7d4d",
+   "d dh p2 KsQcJh5c3d",
+   "d dh p3 Ad9h8s5s2h",
    "p3 cbr 200000",
    "p1 f",
    "p2 f"
@@ -1371,7 +1378,7 @@
   "error": null
  },
  {
-  "time": "1:05:58",
+  "time": "1:05:30",
   "variant": "F2L3D",
   "players": [
    "MERCIER",
@@ -1396,9 +1403,9 @@
   "small_bet": 100000,
   "big_bet": 200000,
   "actions": [
-   "d dh p1 AhJs9d3c??",
-   "d dh p2 KhQd6s5d??",
-   "d dh p3 JhTs6c3s??",
+   "d dh p1 AhJs9d3c2s",
+   "d dh p2 KhQd6s5d2c",
+   "d dh p3 JhTs6c3s3h",
    "p3 f",
    "p1 cbr 200000",
    "p2 cc",
@@ -1419,14 +1426,14 @@
    "p2 sd",
    "d dh p1 2d",
    "p1 cc",
-   "p2 cbr 200000",
+   "p2 cbr 110000",
    "p1 f"
   ],
   "pot": 1310000,
-  "error": "ValueError('the pot is 1400000, but 1310000 is shown')"
+  "error": "ValueError('Unable to repair the hand history')"
  },
  {
-  "time": "1:09:00",
+  "time": "1:08:24",
   "variant": "F2L3D",
   "players": [
    "WONG",
@@ -1451,9 +1458,9 @@
   "small_bet": 100000,
   "big_bet": 200000,
   "actions": [
-   "d dh p1 AhKdQhTh??",
-   "d dh p2 Tc9d8s6c??",
-   "d dh p3 AcQcJhTs??",
+   "d dh p1 AhKdQhTh7s",
+   "d dh p2 Tc9d8s6c3h",
+   "d dh p3 AsQcJhTs2c",
    "p3 f",
    "p1 f"
   ],
@@ -1461,7 +1468,7 @@
   "error": null
  },
  {
-  "time": "1:09:50",
+  "time": "1:09:24",
   "variant": "F2L3D",
   "players": [
    "IVEY",
@@ -1486,10 +1493,11 @@
   "small_bet": 100000,
   "big_bet": 200000,
   "actions": [
-   "d dh p1 KcQd5s2s??",
-   "d dh p2 Tc6h6d4c??",
+   "d dh p1 KcQd5s2s2c",
+   "d dh p2 Tc6h6d4c3s",
+   "d dh p3 QsQhQc8s7h",
    "p3 f",
-   "p1 cbr 200000",
+   "p1 cbr 110000",
    "p2 cc",
    "p1 sd KcQd2s",
    "p2 sd Tc6d",
@@ -1499,16 +1507,15 @@
    "p2 sd AhKs",
    "d dh p1 Kd8d8c",
    "d dh p2 As9h",
-   "p1 sd 8d8c",
+   "p1 sd Kd8d",
    "p2 sd As",
-   "d dh p1 ????",
    "d dh p2 Jh"
   ],
   "pot": 220000,
   "error": "ValueError('Unable to repair the hand history')"
  },
  {
-  "time": "1:11:58",
+  "time": "1:11:30",
   "variant": "F2L3D",
   "players": [
    "MERCIER",
@@ -1533,7 +1540,9 @@
   "small_bet": 100000,
   "big_bet": 200000,
   "actions": [
-   "d dh p2 Ks9d8d8c??",
+   "d dh p1 AsAcTh5h5c",
+   "d dh p2 Ks9d8d8c4h",
+   "d dh p3 AhAdTc7s3c",
    "p3 f",
    "p1 f"
   ],
@@ -1541,7 +1550,7 @@
   "error": null
  },
  {
-  "time": "1:12:44",
+  "time": "1:12:18",
   "variant": "F2L3D",
   "players": [
    "WONG",
@@ -1566,22 +1575,22 @@
   "small_bet": 100000,
   "big_bet": 200000,
   "actions": [
-   "d dh p1 Qc6d4c3h??",
-   "d dh p2 AhQhTsTh??",
-   "d dh p3 AcJsJh3d??",
+   "d dh p1 Qc6d4c3h3c",
+   "d dh p2 AhQhTsTh9d",
+   "d dh p3 AcJsJh3d2d",
    "p3 cbr 170000",
    "p1 cc",
    "p2 cc",
-   "p1 sd Qc3h",
-   "p2 sd AhQhTsTh??",
+   "p1 sd Qc3c",
+   "p2 sd AhQhTsTh9d",
    "p3 sd AcJsJh",
    "d dh p1 Kc8h",
-   "d dh p2 Kh9s9h8s??",
+   "d dh p2 Kh9s9h8s3s",
    "d dh p3 Qd7d2c",
    "p1 cbr 100000",
    "p2 f",
    "p1 sd Kc",
-   "p3 sd Qd??",
+   "p3 sd Qd2d",
    "d dh p1 6s",
    "d dh p3 9c5s",
    "p1 sd 6d",
@@ -1592,7 +1601,7 @@
   "error": "ValueError('Unable to repair the hand history')"
  },
  {
-  "time": "1:16:58",
+  "time": "1:16:12",
   "variant": "F2L3D",
   "players": [
    "IVEY",
@@ -1613,15 +1622,15 @@
   "small_bet": 100000,
   "big_bet": 200000,
   "actions": [
-   "d dh p1 AhQs9h9d??",
-   "d dh p2 JhJdTc7d??",
+   "d dh p1 AhQs9h9d8s",
+   "d dh p2 JhJdTc7d4s",
    "p2 f"
   ],
   "pot": 150000,
   "error": null
  },
  {
-  "time": "1:17:36",
+  "time": "1:17:06",
   "variant": "F2L3D",
   "players": [
    "WONG",
@@ -1642,8 +1651,8 @@
   "small_bet": 100000,
   "big_bet": 200000,
   "actions": [
-   "d dh p1 7c6c5h3s??",
-   "d dh p2 QdQc7h7d??",
+   "d dh p1 7c6c5h3s3c",
+   "d dh p2 QdQc7h7d5s",
    "p2 cbr 200000",
    "p1 cbr 300000",
    "p2 cc",
@@ -1670,7 +1679,7 @@
   "error": null
  },
  {
-  "time": "1:19:56",
+  "time": "1:19:30",
   "variant": "F2L3D",
   "players": [
    "IVEY",
@@ -1691,15 +1700,15 @@
   "small_bet": 100000,
   "big_bet": 200000,
   "actions": [
-   "d dh p1 JcTsTd8h??",
-   "d dh p2 AhAcKcQc??",
+   "d dh p1 JcTsTd8h3s",
+   "d dh p2 AhAcKcQc3d",
    "p2 f"
   ],
   "pot": 150000,
   "error": null
  },
  {
-  "time": "1:20:34",
+  "time": "1:20:12",
   "variant": "F2L3D",
   "players": [
    "WONG",
@@ -1720,8 +1729,8 @@
   "small_bet": 100000,
   "big_bet": 200000,
   "actions": [
-   "d dh p1 KsQdJd9h??",
-   "d dh p2 Tc9d5c4s??",
+   "d dh p1 KsQdJd9h7d",
+   "d dh p2 Tc9d5c4s3s",
    "p2 cbr 200000",
    "p1 f"
   ],
@@ -1729,7 +1738,7 @@
   "error": null
  },
  {
-  "time": "1:21:18",
+  "time": "1:20:54",
   "variant": "F2L3D",
   "players": [
    "IVEY",
@@ -1750,8 +1759,8 @@
   "small_bet": 100000,
   "big_bet": 200000,
   "actions": [
-   "d dh p1 AcJc5s4c??",
-   "d dh p2 Ks9s9h8h??",
+   "d dh p1 AcJc5s4c2h",
+   "d dh p2 Ks9s9h8h5c",
    "p2 f"
   ],
   "pot": 150000,
@@ -1779,8 +1788,8 @@
   "small_bet": 100000,
   "big_bet": 200000,
   "actions": [
-   "d dh p1 AhKc8h6s??",
-   "d dh p2 9h8c7c5d??",
+   "d dh p1 AhKc8h6s6d",
+   "d dh p2 9h8c7c5d2c",
    "p2 cbr 200000",
    "p1 f"
   ],
@@ -1788,7 +1797,7 @@
   "error": null
  },
  {
-  "time": "1:22:50",
+  "time": "1:22:30",
   "variant": "F2L3D",
   "players": [
    "IVEY",
@@ -1809,14 +1818,14 @@
   "small_bet": 100000,
   "big_bet": 200000,
   "actions": [
-   "d dh p2 QhJh8c5d??",
+   "d dh p2 QhJh8c5d5c",
    "p2 f"
   ],
   "pot": 150000,
   "error": null
  },
  {
-  "time": "1:23:38",
+  "time": "1:23:12",
   "variant": "F2L3D",
   "players": [
    "WONG",
@@ -1837,8 +1846,8 @@
   "small_bet": 100000,
   "big_bet": 200000,
   "actions": [
-   "d dh p1 JcTd5d4s??",
-   "d dh p2 8d7s5h4d??",
+   "d dh p1 JcTd5d4s3d",
+   "d dh p2 8d7s5h4d2d",
    "p2 cbr 200000",
    "p1 cc",
    "p1 sd JcTd",
@@ -1863,7 +1872,7 @@
   "error": null
  },
  {
-  "time": "1:26:28",
+  "time": "1:26:18",
   "variant": "F2L3D",
   "players": [
    "IVEY",
@@ -1884,12 +1893,12 @@
   "small_bet": 100000,
   "big_bet": 200000,
   "actions": [
-   "d dh p1 Qd7c5d4h??",
-   "d dh p2 Qc8c6d3d??",
+   "d dh p1 Qd7c5d4h4d",
+   "d dh p2 Qc8c6d3d3c",
    "p2 cbr 200000",
    "p1 cc",
    "p1 sd Qd4h",
-   "p2 sd Qc3d",
+   "p2 sd Qc3c",
    "d dh p1 6s5c",
    "d dh p2 Jh6h",
    "p1 cbr 100000",
@@ -1905,7 +1914,7 @@
   "error": null
  },
  {
-  "time": "1:28:14",
+  "time": "1:27:54",
   "variant": "F2L3D",
   "players": [
    "WONG",
@@ -1926,11 +1935,11 @@
   "small_bet": 100000,
   "big_bet": 200000,
   "actions": [
-   "d dh p1 Ah8h3c2d??",
-   "d dh p2 AdAcTc7c??",
+   "d dh p1 Ah8h3c2d2c",
+   "d dh p2 AdAcTc7c2h",
    "p2 cbr 200000",
    "p1 cc",
-   "p1 sd Ah2d",
+   "p1 sd Ah2c",
    "p2 sd AdAcTc",
    "d dh p1 Kc9s",
    "d dh p2 9d7h3s",
@@ -1954,7 +1963,7 @@
   "error": null
  },
  {
-  "time": "1:32:52",
+  "time": "1:32:48",
   "variant": "F2L3D",
   "players": [
    "IVEY",
@@ -1975,8 +1984,8 @@
   "small_bet": 120000,
   "big_bet": 240000,
   "actions": [
-   "d dh p1 AcQs9d8c??",
-   "d dh p2 JcTc9c4s??",
+   "d dh p1 AcQs9d8c5h",
+   "d dh p2 JcTc9c4s2d",
    "p2 cbr 240000",
    "p1 f"
   ],
@@ -1984,7 +1993,7 @@
   "error": null
  },
  {
-  "time": "1:33:40",
+  "time": "1:33:12",
   "variant": "F2L3D",
   "players": [
    "WONG",
@@ -2005,8 +2014,8 @@
   "small_bet": 120000,
   "big_bet": 240000,
   "actions": [
-   "d dh p1 KhTs8c7h??",
-   "d dh p2 QsTh8d7d??",
+   "d dh p1 KhTs8c7h6h",
+   "d dh p2 QsTh8d7d3d",
    "p2 cbr 240000",
    "p1 cc",
    "p1 sd KhTs",
@@ -2016,7 +2025,7 @@
    "p1 cc",
    "p2 cc",
    "p1 sd KcTc",
-   "p2 sd Jd??",
+   "p2 sd Jd3d",
    "d dh p1 As4s",
    "d dh p2 7s2d",
    "p1 cc",
@@ -2033,7 +2042,7 @@
   "error": null
  },
  {
-  "time": "1:37:06",
+  "time": "1:36:36",
   "variant": "F2L3D",
   "players": [
    "IVEY",
@@ -2054,14 +2063,15 @@
   "small_bet": 120000,
   "big_bet": 240000,
   "actions": [
-   "d dh p2 AcKdJd7h??",
+   "d dh p1 AsJc9s5d4d",
+   "d dh p2 AcKdJd7h6c",
    "p2 f"
   ],
   "pot": 180000,
   "error": null
  },
  {
-  "time": "1:38:04",
+  "time": "1:37:30",
   "variant": "F2L3D",
   "players": [
    "WONG",
@@ -2082,8 +2092,8 @@
   "small_bet": 120000,
   "big_bet": 240000,
   "actions": [
-   "d dh p1 AsQhQd7h??",
-   "d dh p2 Qc8s8d5d??",
+   "d dh p1 AsQhQd7h4h",
+   "d dh p2 Qc8s8d5d4s",
    "p2 cbr 240000",
    "p1 f"
   ],
@@ -2091,7 +2101,7 @@
   "error": null
  },
  {
-  "time": "1:39:02",
+  "time": "1:38:24",
   "variant": "F2L3D",
   "players": [
    "IVEY",
@@ -2112,15 +2122,15 @@
   "small_bet": 120000,
   "big_bet": 240000,
   "actions": [
-   "d dh p1 Ah5h5c3d??",
-   "d dh p2 Jd9h7s7h??",
+   "d dh p1 Ah5h5c3d2c",
+   "d dh p2 Jd9h7s7h4d",
    "p2 f"
   ],
   "pot": 180000,
   "error": null
  },
  {
-  "time": "1:39:52",
+  "time": "1:39:24",
   "variant": "F2L3D",
   "players": [
    "WONG",
@@ -2141,8 +2151,8 @@
   "small_bet": 120000,
   "big_bet": 240000,
   "actions": [
-   "d dh p1 AsAdKsKh??",
-   "d dh p2 AhQhJh5d??",
+   "d dh p1 AsAdKsKh3h",
+   "d dh p2 AhQhJh5d4c",
    "p2 cbr 240000",
    "p1 f"
   ],
@@ -2150,7 +2160,7 @@
   "error": null
  },
  {
-  "time": "1:40:44",
+  "time": "1:40:18",
   "variant": "F2L3D",
   "players": [
    "IVEY",
@@ -2171,8 +2181,8 @@
   "small_bet": 120000,
   "big_bet": 240000,
   "actions": [
-   "d dh p1 AdKdTc6c??",
-   "d dh p2 Qh8h7h3h??",
+   "d dh p1 AdKdTc6c4h",
+   "d dh p2 Qh8h7h3h3d",
    "p2 cbr 240000",
    "p1 f"
   ],
@@ -2180,7 +2190,7 @@
   "error": null
  },
  {
-  "time": "1:41:32",
+  "time": "1:41:00",
   "variant": "F2L3D",
   "players": [
    "WONG",
@@ -2201,8 +2211,8 @@
   "small_bet": 120000,
   "big_bet": 240000,
   "actions": [
-   "d dh p1 QdTd5c2s??",
-   "d dh p2 AcTh8s5h??",
+   "d dh p1 QdTd5c2s2h",
+   "d dh p2 AcTh8s5h3d",
    "p2 cbr 240000",
    "p1 cc",
    "p1 sd QdTd2s",
@@ -2223,7 +2233,7 @@
   "error": null
  },
  {
-  "time": "1:43:22",
+  "time": "1:42:54",
   "variant": "F2L3D",
   "players": [
    "IVEY",
@@ -2244,8 +2254,8 @@
   "small_bet": 120000,
   "big_bet": 240000,
   "actions": [
-   "d dh p1 AdQsQd8h3c",
-   "d dh p2 Kh9h8d4c2s",
+   "d dh p1 AdQsQd8h3h",
+   "d dh p2 Kh9h8d4c2c",
    "p2 cbr 240000",
    "p1 f"
   ],
@@ -2253,7 +2263,7 @@
   "error": null
  },
  {
-  "time": "1:44:18",
+  "time": "1:43:48",
   "variant": "F2L3D",
   "players": [
    "WONG",
@@ -2281,7 +2291,7 @@
   "error": null
  },
  {
-  "time": "1:44:56",
+  "time": "1:44:30",
   "variant": "F2L3D",
   "players": [
    "IVEY",
@@ -2302,15 +2312,15 @@
   "small_bet": 120000,
   "big_bet": 240000,
   "actions": [
-   "d dh p1 QsJc9s9d4h",
-   "d dh p2 KsJdTsTd6c",
+   "d dh p1 QsJc9s9d4d",
+   "d dh p2 KsJdTsTd6h",
    "p2 f"
   ],
   "pot": 180000,
   "error": null
  },
  {
-  "time": "1:45:44",
+  "time": "1:45:12",
   "variant": "F2L3D",
   "players": [
    "WONG",
@@ -2332,7 +2342,7 @@
   "big_bet": 240000,
   "actions": [
    "d dh p1 JdTh9s8s2c",
-   "d dh p2 AsJh8c6d3h",
+   "d dh p2 AsJh8c6d3d",
    "p2 cbr 240000",
    "p1 cc",
    "p1 sd JdTh9s",
@@ -2359,7 +2369,7 @@
   "error": null
  },
  {
-  "time": "1:48:40",
+  "time": "1:48:06",
   "variant": "F2L3D",
   "players": [
    "IVEY",
@@ -2380,14 +2390,15 @@
   "small_bet": 120000,
   "big_bet": 240000,
   "actions": [
-   "d dh p2 KcTs8d8c4h",
+   "d dh p1 KsQd6s5s5c",
+   "d dh p2 KcTs8d8c4c",
    "p2 f"
   ],
   "pot": 180000,
   "error": null
  },
  {
-  "time": "1:49:26",
+  "time": "1:49:28",
   "variant": "F2L3D",
   "players": [
    "WONG",
@@ -2409,13 +2420,11 @@
   "big_bet": 240000,
   "actions": [
    "d dh p1 KsQhTs6h2c",
-   "d dh p2 ??????4d3h",
    "p2 cbr 240000",
    "p1 cc",
    "p1 sd KsQhTs",
    "p2 sd ??????",
    "d dh p1 7s5s2h",
-   "d dh p2 Jc8d6c",
    "p1 cbr 120000",
    "p2 cc",
    "p1 sd 2c",
@@ -2431,10 +2440,10 @@
    "p2 cc"
   ],
   "pot": 1680000,
-  "error": null
+  "error": "ValueError('Unable to repair the hand history')"
  },
  {
-  "time": "1:52:46",
+  "time": "1:52:30",
   "variant": "F2L3D",
   "players": [
    "IVEY",
@@ -2455,7 +2464,7 @@
   "small_bet": 120000,
   "big_bet": 240000,
   "actions": [
-   "d dh p1 Qh6h5h5d4c",
+   "d dh p1 Qh6h5h5d4h",
    "d dh p2 QcJs8c3c2c",
    "p2 cbr 240000",
    "p1 cc",
@@ -2473,7 +2482,7 @@
    "p1 cbr 240000",
    "p2 cc",
    "p1 sd",
-   "p2 sd 8c",
+   "p2 sd 8s",
    "d dh p2 Jc",
    "p1 cc",
    "p2 cc"
@@ -2482,7 +2491,7 @@
   "error": null
  },
  {
-  "time": "1:55:44",
+  "time": "1:55:12",
   "variant": "F2L3D",
   "players": [
    "WONG",
@@ -2504,7 +2513,7 @@
   "big_bet": 240000,
   "actions": [
    "d dh p1 JsTh7s6s5h",
-   "d dh p2 8s8d8c7c2s",
+   "d dh p2 8s8d8c7c2c",
    "p2 cbr 240000",
    "p1 cc",
    "p1 sd JsTh",
@@ -2530,7 +2539,7 @@
   "error": null
  },
  {
-  "time": "1:58:54",
+  "time": "1:58:12",
   "variant": "F2L3D",
   "players": [
    "IVEY",
@@ -2551,7 +2560,7 @@
   "small_bet": 120000,
   "big_bet": 240000,
   "actions": [
-   "d dh p1 Kh8s6s4c2d",
+   "d dh p1 Kh8s6s4c2h",
    "d dh p2 JsJd8d6h6c",
    "p2 f"
   ],
@@ -2559,7 +2568,7 @@
   "error": null
  },
  {
-  "time": "1:59:50",
+  "time": "1:59:12",
   "variant": "F2L3D",
   "players": [
    "WONG",
@@ -2580,8 +2589,8 @@
   "small_bet": 120000,
   "big_bet": 240000,
   "actions": [
-   "d dh p1 KsJs8c6h2d",
-   "d dh p2 Ah8h7c5h3s",
+   "d dh p1 KsJs8c6h2h",
+   "d dh p2 Ah8h7c5h3d",
    "p2 cbr 240000",
    "p1 cc",
    "p1 sd KsJs",
@@ -2609,7 +2618,7 @@
   "error": null
  },
  {
-  "time": "2:03:14",
+  "time": "2:02:30",
   "variant": "F2L3D",
   "players": [
    "IVEY",
@@ -2630,15 +2639,15 @@
   "small_bet": 120000,
   "big_bet": 240000,
   "actions": [
-   "d dh p1 KhKcJd4d2h",
-   "d dh p2 AhAd9s9c2s",
+   "d dh p1 KhKcJd4d2c",
+   "d dh p2 AhAd9s9c2h",
    "p2 f"
   ],
   "pot": 180000,
   "error": null
  },
  {
-  "time": "2:03:58",
+  "time": "2:03:30",
   "variant": "F2L3D",
   "players": [
    "WONG",
@@ -2659,6 +2668,7 @@
   "small_bet": 120000,
   "big_bet": 240000,
   "actions": [
+   "d dh p1 AsKsTs8h7c",
    "p2 cbr 240000",
    "p1 f"
   ],
@@ -2666,7 +2676,7 @@
   "error": null
  },
  {
-  "time": "2:04:52",
+  "time": "2:04:18",
   "variant": "F2L3D",
   "players": [
    "IVEY",
@@ -2687,15 +2697,15 @@
   "small_bet": 120000,
   "big_bet": 240000,
   "actions": [
-   "d dh p1 Td9s8h7d3c",
-   "d dh p2 QdQcTh9c2c",
+   "d dh p1 Td9s8h7d3h",
+   "d dh p2 QdQcTh9c2s",
    "p2 f"
   ],
   "pot": 180000,
   "error": null
  },
  {
-  "time": "2:05:42",
+  "time": "2:05:12",
   "variant": "F2L3D",
   "players": [
    "WONG",
@@ -2717,7 +2727,7 @@
   "big_bet": 240000,
   "actions": [
    "d dh p1 QcTc2s2d2c",
-   "d dh p2 7s6s6c4d4h",
+   "d dh p2 7s6s6c4d4c",
    "p2 cbr 240000",
    "p1 f"
   ],
@@ -2725,7 +2735,7 @@
   "error": null
  },
  {
-  "time": "2:06:36",
+  "time": "2:06:06",
   "variant": "F2L3D",
   "players": [
    "IVEY",
@@ -2776,7 +2786,7 @@
   "big_bet": 240000,
   "actions": [
    "d dh p1 AsQdJs9s8c",
-   "d dh p2 Jc7h5d4h3s",
+   "d dh p2 Jc7h5d4h3c",
    "p2 cbr 240000",
    "p1 f"
   ],
@@ -2784,7 +2794,7 @@
   "error": null
  },
  {
-  "time": "2:08:50",
+  "time": "2:08:18",
   "variant": "F2L3D",
   "players": [
    "IVEY",
@@ -2805,15 +2815,15 @@
   "small_bet": 120000,
   "big_bet": 240000,
   "actions": [
-   "d dh p1 Qh9h6c4c3d",
-   "d dh p2 AsAhKd6d4s",
+   "d dh p1 Qh9h6c4c3h",
+   "d dh p2 AsAhKd6d4d",
    "p2 f"
   ],
   "pot": 180000,
   "error": null
  },
  {
-  "time": "2:10:00",
+  "time": "2:09:30",
   "variant": "F2L3D",
   "players": [
    "WONG",
@@ -2835,14 +2845,14 @@
   "big_bet": 240000,
   "actions": [
    "d dh p1 Kd8c6d3s3h",
-   "d dh p2 AhKhJd9s4c",
+   "d dh p2 AhKhJd9s4h",
    "p2 f"
   ],
   "pot": 180000,
   "error": null
  },
  {
-  "time": "2:10:42",
+  "time": "2:10:12",
   "variant": "F2L3D",
   "players": [
    "IVEY",
@@ -2863,8 +2873,8 @@
   "small_bet": 120000,
   "big_bet": 240000,
   "actions": [
-   "d dh p1 QsTs9c4h4d",
-   "d dh p2 AdKd8s7h2c",
+   "d dh p1 QsTs9c4h4c",
+   "d dh p2 AdKd8s7h2s",
    "p2 cbr 240000",
    "p1 f"
   ],
@@ -2872,7 +2882,7 @@
   "error": null
  },
  {
-  "time": "2:11:34",
+  "time": "2:11:06",
   "variant": "F2L3D",
   "players": [
    "WONG",
@@ -2898,7 +2908,7 @@
    "p2 cbr 240000",
    "p1 cc",
    "p1 sd AcTd9s",
-   "p2 sd Js6h5d",
+   "p2 sd Js6h5c",
    "d dh p1 4s4d3d",
    "d dh p2 QcTc2c",
    "p1 cc",
@@ -2920,7 +2930,7 @@
   "error": null
  },
  {
-  "time": "2:14:36",
+  "time": "2:14:00",
   "variant": "F2L3D",
   "players": [
    "IVEY",
@@ -2941,15 +2951,15 @@
   "small_bet": 120000,
   "big_bet": 240000,
   "actions": [
-   "d dh p1 KsTsTc4h2c",
-   "d dh p2 AcJc9h8s7d",
+   "d dh p1 KsTsTc4h2d",
+   "d dh p2 AcJc9h8s7s",
    "p2 f"
   ],
   "pot": 180000,
   "error": null
  },
  {
-  "time": "2:15:14",
+  "time": "2:14:48",
   "variant": "F2L3D",
   "players": [
    "WONG",
@@ -2970,7 +2980,7 @@
   "small_bet": 120000,
   "big_bet": 240000,
   "actions": [
-   "d dh p1 AcQcJc8s2c",
+   "d dh p1 AcQcJc8s2h",
    "d dh p2 QdTd7s4h3h",
    "p2 cbr 240000",
    "p1 cc",
@@ -2998,7 +3008,7 @@
   "error": null
  },
  {
-  "time": "2:18:50",
+  "time": "2:18:48",
   "variant": "F2L3D",
   "players": [
    "IVEY",
@@ -3019,15 +3029,15 @@
   "small_bet": 120000,
   "big_bet": 240000,
   "actions": [
-   "d dh p1 AsTc5h4s4h",
-   "d dh p2 AhAdJd8d4c",
+   "d dh p1 AsTc5h4s4d",
+   "d dh p2 AhAdJd8d4h",
    "p2 f"
   ],
   "pot": 180000,
   "error": null
  },
  {
-  "time": "2:19:50",
+  "time": "2:19:24",
   "variant": "F2L3D",
   "players": [
    "WONG",
@@ -3048,8 +3058,8 @@
   "small_bet": 120000,
   "big_bet": 240000,
   "actions": [
-   "d dh p1 Js8s8h8d6c",
-   "d dh p2 JhJc6d4h3d",
+   "d dh p1 Js8s8h8d6s",
+   "d dh p2 JhJc6d4h3c",
    "p2 cbr 240000",
    "p1 cbr 250000",
    "p2 cc",

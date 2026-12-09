@@ -1,25 +1,6 @@
 [1]
 variant = 'FT'
 ante_trimming_status = false
-antes = [0, 0, 0, 0]
-blinds_or_straddles = [15000, 30000, 0, 0]
-small_bet = 30000
-big_bet = 60000
-starting_stacks = [1807000, 238000, 988000, 835000]
-actions = ['d dh p1 7c6c', 'd dh p2 AdTs', 'd dh p3 5c3d', 'd dh p4 Kh4h', 'p3 f', 'p4 cbr 60000', 'p1 f', 'p2 cbr 90000', 'p4 cc', 'd db ThJhJd', 'p2 cbr 30000', 'p4 cbr 60000', 'p2 cbr 90000', 'p4 cbr 120000', 'p2 cbr 148000', 'p4 cc', 'p2 sm AdTs', 'p4 sm Kh4h', 'd db 9h', 'd db 3h']
-event = '''WSOP 2019 Bracelet Events ｜ Episodes ｜ Event #77 $3K Limit Hold'em 6-Handed'''
-city = 'Las Vegas'
-region = 'Nevada'
-country = 'United States of America'
-year = 2019
-players = ['''O'HARA''', 'EVESLAGE', 'DAO', 'ALINAT']
-finishing_stacks = [1792000, 0, 988000, 1088000]
-_time = '0:13:10'
-_note = '''WSOP limit cap of one bet and four raises (2023 Tournament Rule 100b, Live Action Rule 126; four players are left, so the cap holds although the flop is heads-up): Eveslage BET 30,000 (0:13:50), Alinat RAISE TO 60,000 (0:14:00), Eveslage RE-RAISE TO 90,000 (0:14:08), Alinat RE-RAISE TO 120K (0:14:20), Eveslage RAISE ALL-IN 148K (0:14:30), Alinat CALL 28,000 (0:14:44), with POT 225,000 to 491,000 confirming each step. The pipeline's actions are unchanged and match the frames (turn 9h 0:15:10, river 3h 0:15:20); Eveslage is out in 4TH PLACE (0:15:30), and the header after the hand (0:15:26) matches Dao 988,000 and O'Hara 1,792,000 but shows ALINAT 1,087,000 and EVESLAGE 5,000, a graphics slip against the all-in amounts (PokerKit: Alinat 1,088,000, Eveslage 0).'''
-
-[2]
-variant = 'FT'
-ante_trimming_status = false
 max_completion_betting_or_raising_count = inf
 antes = [0, 0]
 blinds_or_straddles = [40000, 80000]

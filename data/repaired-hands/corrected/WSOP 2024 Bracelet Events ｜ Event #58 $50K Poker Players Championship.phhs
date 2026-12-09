@@ -1,0 +1,94 @@
+[1]
+variant = 'F7S/8'
+ante_trimming_status = false
+antes = [100000, 100000, 100000]
+bring_in = 100000
+small_bet = 300000
+big_bet = 600000
+starting_stacks = [9450000, 5400000, 11850000]
+actions = ['d dh p1 KsKh9s', 'd dh p2 6c5hTh', 'd dh p3 Qs7c3c', 'p3 pb', 'p1 cbr 300000', 'p2 f', 'p3 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #58 $50K Poker Players Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+players = ['YOCKEY', 'BREWER', 'NEGREANU']
+finishing_stacks = [9750000, 5300000, 11650000]
+_time = '2:44:12'
+_note = 'The pipeline keeps this hand as seven-card stud (F7S); the game is stud hi-lo: the lower-right graphic reads STUD HI/LO 8 OR BETTER in every frame with graphics, from 2:44:14 to 2:44:32, and each player box shows two equities (high | low, e.g. 18% | 23% at 2:44:16). Everything else checks out against the frames (LIMITS 300K/600K - 100K and stacks at 2:44:12, cards, Negreanu brings in with the 3c, Yockey completes, POT 700,000 at 2:44:28) and the finishing stacks match the next header at 2:44:36; only the variant changed.'
+
+[2]
+variant = 'F7S/8'
+ante_trimming_status = false
+antes = [100000, 100000, 100000]
+bring_in = 100000
+small_bet = 300000
+big_bet = 600000
+starting_stacks = [9750000, 5300000, 11650000]
+actions = ['d dh p1 JdTh3h', 'd dh p2 4h2s2c', 'd dh p3 Tc7d7c', 'p2 pb', 'p3 cbr 300000', 'p1 f', 'p2 cc', 'd dh p2 Ks', 'd dh p3 Js', 'p2 cc', 'p3 cbr 300000', 'p2 cc', 'd dh p2 6s', 'd dh p3 Kh', 'p3 cbr 600000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #58 $50K Poker Players Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+players = ['YOCKEY', 'BREWER', 'NEGREANU']
+finishing_stacks = [9650000, 4600000, 12450000]
+_time = '2:44:36'
+_note = 'The pipeline keeps this hand as seven-card stud (F7S); the game is stud hi-lo: the lower-right graphic reads STUD HI/LO 8 OR BETTER in every frame with graphics, from 2:45:08 to 2:46:12, and each player box shows two equities (high | low). Everything else checks out against the frames (cards, Brewer brings in with the 2c, Negreanu completes, the fourth-street check, bet and call at 2:45:26-2:45:28, Negreanu BET 600K on fifth at 2:45:40, Brewer FOLD and POT 2,100,000 at 2:46:06) and the finishing stacks match the next header at 2:46:18; only the variant changed.'
+
+[3]
+variant = 'F7S/8'
+ante_trimming_status = false
+antes = [100000, 100000, 100000]
+bring_in = 100000
+small_bet = 300000
+big_bet = 600000
+starting_stacks = [9650000, 4600000, 12450000]
+actions = ['d dh p1 5h3cQs', 'd dh p2 Ah3sTc', 'd dh p3 Th8d4c', 'p3 pb', 'p1 f', 'p2 cc', 'd dh p2 As', 'd dh p3 2d', 'p2 cc', 'p3 cc', 'd dh p2 6c', 'd dh p3 7h', 'p2 cbr 600000', 'p3 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #58 $50K Poker Players Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+players = ['YOCKEY', 'BREWER', 'NEGREANU']
+finishing_stacks = [9550000, 4900000, 12250000]
+_time = '2:46:18'
+_note = '''The pipeline keeps this hand as seven-card stud (F7S); the game is stud hi-lo: the lower-right graphic reads STUD HI/LO 8 OR BETTER in every frame with graphics, from 2:46:50 to 2:47:38. Yockey's up card is the Qs, with 5h 3c down (clip at 2:46:51-2:46:53), not the 5h the pipeline had, so his third street is now 5h3cQs; the bring-in (Negreanu, 4c) is unchanged. The rest checks out (Brewer As on fourth and BET 600K on fifth at 2:47:16-2:47:18, Negreanu FOLD and POT 1,100,000 at 2:47:36) and the finishing stacks match the next header at 2:47:42.'''
+
+[4]
+variant = 'F7S/8'
+ante_trimming_status = false
+antes = [100000, 100000, 100000]
+bring_in = 100000
+small_bet = 300000
+big_bet = 600000
+starting_stacks = [9550000, 4900000, 12250000]
+actions = ['d dh p1 KdJh5s', 'd dh p2 8s7c5d', 'd dh p3 Ks8dQc', 'p2 pb', 'p3 f', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #58 $50K Poker Players Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+players = ['YOCKEY', 'BREWER', 'NEGREANU']
+finishing_stacks = [9450000, 5100000, 12150000]
+_time = '2:47:42'
+_note = '''The pipeline keeps this hand as seven-card stud (F7S); the game is stud hi-lo: the lower-right graphic reads STUD HI/LO 8 OR BETTER throughout this hand (2:48:14-2:48:26), as in the hands before it (2:46:50-2:47:38). Nothing else changed: cards, Brewer's 100K bring-in on the 5d (2:48:16), the folds (2:48:18-2:48:20) and the 400,000 pot match the frames, and the finishing stacks match the next header at 2:48:30.'''
+
+[5]
+variant = 'F7S/8'
+ante_trimming_status = false
+antes = [100000, 100000, 100000]
+bring_in = 100000
+small_bet = 300000
+big_bet = 600000
+starting_stacks = [9450000, 5100000, 12150000]
+actions = ['d dh p1 8c7h8s', 'd dh p2 Kc8hKd', 'd dh p3 6d2d7s', 'p3 pb', 'p1 cbr 300000', 'p2 cc', 'p3 cc', 'd dh p1 5s', 'd dh p2 Ac', 'd dh p3 Qc', 'p2 cbr 300000', 'p3 f', 'p1 cbr 600000', 'p2 cc', 'd dh p1 5h', 'd dh p2 9h', 'p1 cbr 600000', 'p2 cc', 'd dh p1 Jd', 'd dh p2 3h', 'p1 cbr 600000', 'p2 cc', 'd dh p1 7c', 'd dh p2 Qh', 'p1 cc', 'p2 cc', 'p1 sm 8c7h8s5s5hJd7c', 'p2 sm']
+event = 'WSOP 2024 Bracelet Events ｜ Event #58 $50K Poker Players Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+players = ['YOCKEY', 'BREWER', 'NEGREANU']
+finishing_stacks = [12050000, 2900000, 11750000]
+_time = '2:48:30'
+_note = '''The pipeline keeps this hand as seven-card stud (F7S); the game is stud hi-lo: the lower-right graphic reads STUD HI/LO 8 OR BETTER throughout this hand (2:49:02-2:51:12) and again at 2:51:46. Nothing else changed: every card (Brewer's fourth-street card is the Ac, 2:49:34 and 2:50:14), action and pot (1.2M, 2.4M, 3.6M, 4.8M) matches the frames; neither showdown hand has an 8-or-better low, so Yockey's two pair takes the whole 4.8M and the finishing stacks match the header at 2:51:14 and 2:51:46.'''

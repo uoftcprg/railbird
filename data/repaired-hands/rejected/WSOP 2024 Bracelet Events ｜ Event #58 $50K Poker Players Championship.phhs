@@ -1,21 +1,21 @@
 [1]
-variant = 'FR'
+variant = 'FO/8'
 ante_trimming_status = false
-antes = [100000, 100000]
-bring_in = 100000
-small_bet = 300000
-big_bet = 600000
-starting_stacks = [18550000, 8150000]
-actions = ['d dh p1 AdQd7s', 'd dh p2 Ks6dKd', 'p2 pb', 'p1 cbr 300000', 'p2 f']
+antes = [0, 0]
+blinds_or_straddles = [250000, 500000]
+small_bet = 500000
+big_bet = 1000000
+starting_stacks = [1950000, 24750000]
+actions = ['d dh p1 JsJhTd6c', 'd dh p2 Qd4s3h2h', 'p2 cbr 1000000', 'p1 cc', 'd db 4h2dJd', 'p1 cbr 500000', 'p2 cbr 1000000', 'p1 cc', 'p2 sm Qd4s3h2h', 'p1 sm JsJhTd6c', 'd db Qc', 'd db 5s']
 event = 'WSOP 2024 Bracelet Events ｜ Event #58 $50K Poker Players Championship'
 city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
 players = ['YOCKEY', 'NEGREANU']
-finishing_stacks = [18750000, 7950000]
-_time = '3:33:24'
-_note = '''Dealt Negreanu's third street, Ks 6d down and Kd up (3:33:38), which was missing, so PokerKit could not give him the bring-in. Yockey's completion to 300K is not captioned but the pot goes from 300,000 to 600,000 (3:33:38-3:33:40) before Negreanu folds (3:33:42); finishing stacks match the TABLE at 3:33:44 (18,750,000 and 7,950,000).'''
+finishing_stacks = [3900000, 22800000]
+_time = '6:17:00'
+_note = '''Negreanu's flop raise is shown as RAISE TO 950K (6:18:04) because Yockey had only 450K behind after his 500K bet (6:17:54); in limit it is a full raise to 1M, and Yockey calls all in (ALL IN 950K, 6:18:06, pot 3,900,000). Turn Qc (6:18:40) and river 5s (6:19:00) are on the board graphic; Yockey's set of jacks scoops with no low and the stacks match the next header (3,900,000 / 22,800,000, 6:19:20).'''
 
 [2]
 variant = 'PO'

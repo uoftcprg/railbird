@@ -5,19 +5,57 @@ antes = [0, 0, 0, 0]
 blinds_or_straddles = [20000, 40000, 0, 0]
 small_bet = 40000
 big_bet = 80000
-starting_stacks = [1490000, 2260000, 3745000, 1450000]
-actions = ['d dh p1 AsAd8c3h2c', 'd dh p2 Qd8d7c5h5d', 'd dh p3 KdKcQcJd8h', 'd dh p4 ??????????', 'p3 f', 'p4 f', 'p1 cbr 80000', 'p2 cc', 'p1 sd AsAd', 'p2 sd Qd5d', 'd dh p1 9h2s', 'd dh p2 7h3c', 'p1 cc', 'p2 cbr 40000', 'p1 cc', 'p1 sd 9h2c', 'p2 sd 7h', 'd dh p1 7s2h', 'd dh p2 Tc', 'p1 cc', 'p2 cbr 80000', 'p1 cc', 'p1 sd 2h', 'p2 sd', 'd dh p1 Qh', 'p1 cc', 'p2 cc', 'p1 sm 8c3h2s7sQh', 'p2 sm 8d7c5h3cTc']
+starting_stacks = [770000, 1860000, 4105000, 2210000]
+actions = ['d dh p1 AsAhAd4h2c', 'd dh p2 ??????????', 'd dh p3 TsTc7d6s4s', 'd dh p4 KsTd7c6c2h', 'p3 f', 'p4 cbr 80000', 'p1 f', 'p2 cc', 'p2 sd ??????', 'p4 sd KsTd', 'd dh p2 ??????', 'd dh p4 Ac5c', 'p2 cc', 'p4 cbr 40000', 'p2 f']
 event = 'WSOP 2024 Bracelet Events ｜ Event #29 $10K Limit 2-7 Triple Draw Championship (Part 1)'
 city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
 players = ['WONG', 'IVEY', 'MERCIER', 'GLASER']
-finishing_stacks = [1290000, 2460000, 3745000, 1450000]
-_time = '0:42:06'
-_note = 'Filled in the unread fifth cards (Wong 2c, Ivey 5d, Mercier 8h; 0:42:32, 0:42:48) and fixed the discards from the box graphics, which put the new cards first: Ivey threw Qd5d for 7h3c (0:43:04); Wong threw 9h2c for 7s2h (0:43:28 -> 0:43:32) and then 2h for Qh (0:44:00). Ivey stands pat and wins with T-8-7-5-3 after Wong checks, with no bet shown (0:44:17).'
+finishing_stacks = [750000, 1780000, 4105000, 2310000]
+_time = '0:09:00'
+_note = '''Ivey's box shows DRAWS 3 at 0:10:10 but never updates (still Kc Qs 9h 6d 2s through his fold at 0:10:20), so his discards are unknown and his cards are dealt as unknown from the start; the pipeline had kept his known hand with unknown discards. Wong's hand is As Ah Ad 4h 2c (0:09:44) and Glaser drew Ac 5c for Ks Td (0:09:48, 0:10:10).'''
 
 [2]
+variant = 'F2L3D'
+ante_trimming_status = false
+antes = [0, 0, 0, 0]
+blinds_or_straddles = [20000, 40000, 0, 0]
+small_bet = 40000
+big_bet = 80000
+starting_stacks = [1410000, 1270000, 2240000, 4025000]
+actions = ['d dh p1 ??????????', 'd dh p2 ??????????', 'd dh p3 ??????????', 'd dh p4 Kc9h8c6s4s', 'p3 cbr 80000', 'p4 f', 'p1 cc', 'p2 f', 'p1 sd ????', 'p3 sd ??', 'd dh p1 ????', 'd dh p3 ??', 'p1 cc', 'p3 cbr 40000', 'p1 cc', 'p1 sd ????', 'p3 sd ??', 'd dh p1 ????', 'd dh p3 ??', 'p1 cc', 'p3 cbr 80000', 'p1 cc', 'p1 sd ??', 'p3 sd ??', 'd dh p1 ??', 'd dh p3 ??', 'p1 cc', 'p3 cc', 'p1 sm', 'p3 sm']
+event = 'WSOP 2024 Bracelet Events ｜ Event #29 $10K Limit 2-7 Triple Draw Championship (Part 1)'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+players = ['GLASER', 'WONG', 'IVEY', 'MERCIER']
+finishing_stacks = [1210000, 1230000, 2480000, 4025000]
+_time = '0:30:00'
+_note = '''Glaser's box never updates after his second and third draws (DRAWS 2 at 0:31:14, DRAWS 1 at 0:32:20; still Ks Td 5c 3c 2h through 0:32:54), and Ivey's box shows 8s 8d 7d 4d 3s through three DRAWS 1 labels (0:31:00, 0:31:16) and only Ah 8s 7c 4d 3s at 0:32:36, so neither player's discards can be identified and both hands are dealt as unknown from the start (Glaser's shown cards: Ad Kd 5c 3c 2h at 0:30:46, then Ks Td 5c 3c 2h after DRAWS 2 at 0:31:00). After both check (0:32:49) Glaser mucks (FOLD, 0:32:54) and Ivey wins the 440K pot (2.5M), matching the 0:33:00 header.'''
+
+[3]
+variant = 'F2L3D'
+ante_trimming_status = false
+antes = [0, 0, 0, 0]
+blinds_or_straddles = [20000, 40000, 0, 0]
+small_bet = 40000
+big_bet = 80000
+starting_stacks = [1230000, 2480000, 4025000, 1210000]
+actions = ['d dh p1 QsQc9h3c2d', 'd dh p2 Ac7h7c4h3s', 'd dh p3 AhAd9s8s6s', 'd dh p4 ??????????', 'p3 f', 'p4 f', 'p1 cc', 'p2 cbr 80000', 'p1 cc', 'p1 sd QsQc9h', 'p2 sd Ac7h', 'd dh p1 ??????', 'd dh p2 Jd9d', 'p1 cc', 'p2 cbr 40000', 'p1 cc', 'p1 sd ??????', 'p2 sd Jd', 'd dh p1 8h6h4d', 'd dh p2 3h', 'p1 cc', 'p2 cbr 80000', 'p1 cbr 160000', 'p2 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #29 $10K Limit 2-7 Triple Draw Championship (Part 1)'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+players = ['WONG', 'IVEY', 'MERCIER', 'GLASER']
+finishing_stacks = [1430000, 2280000, 4025000, 1210000]
+_time = '0:33:00'
+_note = '''Wong's first draw is shown as DRAWS 3 (0:34:33) but his box never updates and still shows QsQc9h3c2d until the second draw (DRAWS 3, 0:34:46-0:34:54 -> 8h6h4d3c2d); since he ends with 3c2d he must have kept them both draws, so he discarded QsQc9h for three unknown cards and then discarded those three for 8h6h4d. Pipeline had unknown discards from a known hand; betting unchanged, Ivey folds to the raise at 0:35:46, stacks match the next header (0:35:54).'''
+
+[4]
 variant = 'F2L3D'
 ante_trimming_status = false
 antes = [0, 0, 0, 0]
@@ -34,28 +72,28 @@ year = 2024
 players = ['IVEY', 'MERCIER', 'GLASER', 'WONG']
 finishing_stacks = [1980000, 3765000, 1450000, 1750000]
 _time = '0:51:18'
-_note = '''Mercier's box keeps showing his first five cards (Jc5s5h4d4c) through DRAWS 3, DRAWS 2 and DRAWS 1 (0:52:10-0:53:38), so his discards are unknown and his cards are now dealt as unknown. Ivey's fifth card is 3c (0:52:10); he threw 9c7s3h for Ah6d6c (0:52:26) and Ah6c for Jh8d (0:53:02), then stood pat and won when both checked and Mercier mucked (0:53:26-0:53:38).'''
+_note = '''Mercier's box keeps showing his first five cards (Jc5s5h4d4c) through DRAWS 3, DRAWS 2 and DRAWS 1 (0:52:10-0:53:38), so his discards are unknown and his cards are now dealt as unknown. Ivey's fifth card is 3c (0:52:10); he threw 9c7s3h for Ah6d6c (0:52:26) and Ah6c for Jh8d (0:53:02), then stood pat and won when both checked and Mercier mucked (0:53:26-0:53:38). Rechecked against the new log: it names Mercier's first hand Jc5s5h4d4c, but his box never changes after any of his draws (0:52:26-0:53:38), so no more cards can be filled in; Glaser's and Wong's folded cards are only card backs (0:51:46-0:51:56).'''
 
-[3]
+[5]
 variant = 'F2L3D'
 ante_trimming_status = false
 antes = [0, 0, 0, 0]
-blinds_or_straddles = [25000, 50000, 0, 0]
-small_bet = 50000
-big_bet = 100000
-starting_stacks = [3750000, 710000, 3645000, 840000]
-actions = ['d dh p1 AcQd8s5s2d', 'd dh p2 8c5c4h3d2c', 'd dh p3 Jc9s7d4d2h', 'd dh p4 AsJd8h6c4c', 'p3 cbr 100000', 'p4 f', 'p1 cc', 'p2 cbr 150000', 'p3 cc', 'p1 cc', 'p1 sd AcQd', 'p2 sd', 'p3 sd Jc9s', 'd dh p1 Td6s', 'd dh p3 7c3h', 'p1 cc', 'p2 cbr 50000', 'p3 cc', 'p1 cc', 'p1 sd Td', 'p2 sd', 'p3 sd 7c', 'd dh p1 Qs', 'd dh p3 7h', 'p1 cc', 'p2 cbr 100000', 'p3 cc', 'p1 cc', 'p1 sd Qs', 'p2 sd', 'p3 sd 7h', 'd dh p1 5h', 'd dh p3 6h', 'p1 cc', 'p2 cc', 'p3 cbr 100000', 'p1 f', 'p2 cc', 'p3 sm 7d4d2h3h6h', 'p2 sm']
+blinds_or_straddles = [20000, 40000, 0, 0]
+small_bet = 40000
+big_bet = 80000
+starting_stacks = [910000, 2250000, 1720000, 4065000]
+actions = ['d dh p1 KdJs4d4c3h', 'd dh p2 ??????????', 'd dh p3 Th8c7c6h6c', 'd dh p4 ??????????', 'p3 f', 'p4 f', 'p1 cc', 'p2 cc', 'p1 sd KdJs4c', 'p2 sd ??????', 'd dh p1 Jh5d3s', 'd dh p2 ??????', 'p1 cc', 'p2 cbr 40000', 'p1 cc', 'p1 sd Jh3h', 'p2 sd ??', 'd dh p1 Ks2s', 'd dh p2 ??', 'p1 cc', 'p2 cbr 80000', 'p1 cc', 'p1 sd Ks', 'p2 sd ??', 'd dh p1 5h', 'd dh p2 Td', 'p1 cc', 'p2 cbr 80000', 'p1 cbr 160000', 'p2 f']
 event = 'WSOP 2024 Bracelet Events ｜ Event #29 $10K Limit 2-7 Triple Draw Championship (Part 1)'
 city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-players = ['MERCIER', 'GLASER', 'WONG', 'IVEY']
-finishing_stacks = [3450000, 310000, 4345000, 840000]
-_time = '2:15:12'
-_note = '''After Glaser's 3-bet to 150K, Wong (next to act, highlighted at 2:16:12) calls before Mercier; the calls were in the wrong order, which auto-folded Wong. Filled in the unread fifth cards (Mercier 2d, Glaser 2c, Wong 2h, Ivey 4c; 2:15:52-2:16:12); the draws and later betting were already right (checked 2:16:38-2:17:56).'''
+players = ['GLASER', 'WONG', 'IVEY', 'MERCIER']
+finishing_stacks = [1150000, 2010000, 1720000, 4065000]
+_time = '1:13:36'
+_note = '''Wong's cards are blank until after the second draw (8d7h7d3c2d at 1:15:20), so his cards are dealt as unknown throughout and his third-draw discard (7h -> Td, 1:15:44-1:15:48) is written as one unknown card with Td dealt; the pipeline discarded a known 7h from an unknown hand. Glaser's cards and all betting checked in the frames (1:14:34 KdJs4d4c3h, 1:15:12 Jh5d3s4d3h, 1:15:20 Ks2s5d3s4d, 1:15:50 5h2s5d3s4d, raise to 160K 1:16:30, Wong folds 1:18:04); stacks match the next header (1:18:24).'''
 
-[4]
+[6]
 variant = 'F2L3D'
 ante_trimming_status = false
 antes = [0, 0, 0, 0]
@@ -74,26 +112,26 @@ finishing_stacks = [1065000, 3375000, 285000, 4220000]
 _time = '2:21:54'
 _note = '''Mercier's box still shows his first hand QcJs8h6c2s after his first DRAWS 2 (2:22:56-2:23:16) and Jc8h8d6c2s after the second DRAWS 2 (2:23:22); since 8h6c2s survive both draws, he threw QcJs for two unseen cards and then those two for Jc8d, so the first-draw cards are dealt as unknown. Also filled in the unread fifth cards (Ivey 4s, Mercier 2s, Glaser 5c, Wong 2d; 2:22:24-2:22:44).'''
 
-[5]
+[7]
 variant = 'F2L3D'
 ante_trimming_status = false
 antes = [0, 0, 0, 0]
-blinds_or_straddles = [30000, 60000, 0, 0]
-small_bet = 60000
-big_bet = 120000
-starting_stacks = [905000, 4450000, 1180000, 2410000]
-actions = ['d dh p1 Qc7h3s3d2s', 'd dh p2 ??????????', 'd dh p3 ??????????', 'd dh p4 KhTc9s6c3h', 'p3 f', 'p4 f', 'p1 cbr 120000', 'p2 cc', 'p1 sd Qc3s', 'p2 sd ??????', 'd dh p1 Jd8h', 'd dh p2 ??????', 'p1 cbr 60000', 'p2 cc', 'p1 sd Jd', 'p2 sd ????', 'd dh p1 4h', 'd dh p2 ????', 'p1 cbr 120000', 'p2 cc', 'p1 sd', 'p2 sd ??', 'd dh p2 ??', 'p1 cbr 120000', 'p2 f']
+blinds_or_straddles = [25000, 50000, 0, 0]
+small_bet = 50000
+big_bet = 100000
+starting_stacks = [235000, 3770000, 1590000, 3350000]
+actions = ['d dh p1 KhKc8s6c2c', 'd dh p2 ??????????', 'd dh p3 KdQsQc7h2s', 'd dh p4 As9c7d5h2d', 'p3 f', 'p4 cbr 100000', 'p1 cbr 150000', 'p2 cbr 200000', 'p4 cc', 'p1 cc', 'p1 sd KhKc', 'p2 sd ????', 'p4 sd As9c', 'd dh p1 3s3c', 'd dh p2 ????', 'd dh p4 Td5d', 'p1 cc', 'p2 cc', 'p4 cc', 'p1 sd 3s', 'p2 sd ??', 'p4 sd Td5d', 'd dh p1 3h', 'd dh p2 ??', 'd dh p4 QdTh', 'p1 cc', 'p2 cc', 'p4 cc', 'p1 sd 3c', 'p2 sd ??', 'p4 sd QdTh', 'd dh p1 4d', 'd dh p2 ??', 'd dh p4 Jd4s', 'p1 cbr 35000', 'p2 cc', 'p4 cc', 'p1 sm 8s6c2c3h4d', 'p2 sm ??????????', 'p4 sm 7d5h2dJd4s']
 event = 'WSOP 2024 Bracelet Events ｜ Event #29 $10K Limit 2-7 Triple Draw Championship (Part 1)'
 city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-players = ['IVEY', 'MERCIER', 'GLASER', 'WONG']
-finishing_stacks = [1205000, 4150000, 1180000, 2410000]
-_time = '3:13:00'
-_note = '''Mercier's box never updates after his last DRAWS 1 (still Js7d8c4s5d, 3:15:04-3:15:54), so his last discard is unknown and his cards are now dealt as unknown (the broadcast shows KdJhTs5d4d at 3:13:50, Ad8c4s for KdJhTs at 3:14:14 and Js7d for Ad4d at 3:14:36). Filled in Ivey's 2s (3:13:58) and Wong's 6c3h (3:13:40); Ivey's draws and the betting were already right.'''
+players = ['GLASER', 'WONG', 'IVEY', 'MERCIER']
+finishing_stacks = [705000, 3535000, 1590000, 3115000]
+_time = '2:26:18'
+_note = '''Pre-draw calls reordered to Mercier then Glaser (Wong's 4-bet to 200K, then both CALL at 2:27:34-2:27:36). Wong's box never updates after his third-draw DRAWS 1 (still 4c4h7s6s3d at 2:28:48-2:29:56) and he mucks, so his cards are dealt as unknown throughout (shown: JhTc7s6s3d, JhTc -> 6h4h at 2:27:56, 6h -> 4c at 2:28:24). Glaser's 35K all-in (2:29:40) is called by Wong and Mercier; Glaser's 8-6-4-3-2 beats Mercier's J-7 and takes 705K (2:29:58).'''
 
-[6]
+[8]
 variant = 'F2L3D'
 ante_trimming_status = false
 antes = [0, 0, 0, 0]
@@ -112,7 +150,64 @@ finishing_stacks = [1445000, 3940000, 1060000, 2500000]
 _time = '3:21:00'
 _note = '''Mercier's cards first appear after his first DRAWS 2 (Ks8c5s5c3d at 3:21:54), so which of them were new is unknown; his second-draw discards (Ks5c) are now unknown cards and only the As8s he drew is dealt (3:22:14). Filled in Ivey's AdQd7s5h4d (3:21:36) and Wong's Tc8d7h7c6s (3:21:32); Glaser's hand stays unknown until his win (9s6h5d3h2c at 3:22:28).'''
 
-[7]
+[9]
+variant = 'F2L3D'
+ante_trimming_status = false
+antes = [0, 0, 0, 0]
+blinds_or_straddles = [30000, 60000, 0, 0]
+small_bet = 60000
+big_bet = 120000
+starting_stacks = [2710000, 1085000, 4180000, 970000]
+actions = ['d dh p1 KdJd9h8h8d', 'd dh p2 AsKc7s5s3s', 'd dh p3 JcTh6d4h3c', 'd dh p4 ??????????', 'p3 f', 'p4 cbr 120000', 'p1 f', 'p2 cc', 'p2 sd AsKc', 'p4 sd ????', 'd dh p2 3d2d', 'd dh p4 ????', 'p2 cbr 60000', 'p4 cc', 'p2 sd 3d', 'p4 sd ??', 'd dh p2 4d', 'd dh p4 ??', 'p2 cbr 120000', 'p4 cbr 240000', 'p2 cbr 360000', 'p4 cc', 'p2 sd', 'p4 sd', 'p2 cbr 120000', 'p4 cc', 'p2 sm 7s5s3s2d4d', 'p4 sm']
+event = 'WSOP 2024 Bracelet Events ｜ Event #29 $10K Limit 2-7 Triple Draw Championship (Part 1)'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+players = ['WONG', 'IVEY', 'MERCIER', 'GLASER']
+finishing_stacks = [2680000, 1775000, 4180000, 310000]
+_time = '3:26:24'
+_note = '''Glaser's box is blank until after the first draw (3:27:04-3:27:16), so his DRAWS 2 discards are unknown and his cards are dealt as unknown throughout; he is shown with Qd 3h 6c 4c 2s after the first draw (3:27:36), draws the 8c for the Qd (3:28:02) and loses at showdown with 8c 3h 6c 4c 2s to Ivey's 7-5-4-3-2 (3:30:12). The pipeline dealt Glaser's second-draw cards as known while his earlier cards were unknown.'''
+
+[10]
+variant = 'F2L3D'
+ante_trimming_status = false
+antes = [0, 0, 0, 0]
+blinds_or_straddles = [30000, 60000, 0, 0]
+small_bet = 60000
+big_bet = 120000
+starting_stacks = [1535000, 4660000, 220000, 2530000]
+actions = ['d dh p1 AdJs9s9c8d', 'd dh p2 ??????????', 'd dh p3 Qh9h8s7d2c', 'd dh p4 AsKcQsTh3c', 'p3 cbr 120000', 'p4 f', 'p1 f', 'p2 cc', 'p2 sd ??????', 'p3 sd Qh9h', 'd dh p2 ??????', 'd dh p3 Jd7c', 'p2 cc', 'p3 cc', 'p2 sd ????', 'p3 sd Jd7c', 'd dh p2 ????', 'd dh p3 5d4d', 'p2 cbr 120000', 'p3 cc', 'p2 sd ??', 'p3 sd', 'd dh p2 ??', 'p2 sm ??????????', 'p3 sm 8s7d2c5d4d']
+event = 'WSOP 2024 Bracelet Events ｜ Event #29 $10K Limit 2-7 Triple Draw Championship (Part 1)'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+players = ['Ivey', 'Mercier', 'Glaser', 'Wong']
+finishing_stacks = [1505000, 4440000, 470000, 2530000]
+_time = '3:41:12'
+_note = '''Mercier's last-round BET 100K (3:43:20) is the amount Glaser could call; in limit it is a full bet of 120K, and Glaser's ALL IN 100K (3:43:38) is a call. Mercier's box still shows Ts Tc 7h 5h 4c after his third-draw DRAWS 1 and when he folds (3:43:40-3:43:56), so that discard is unknown and his cards are dealt as unknown from the start (shown: Jc 5s 5h 4h 4c 3:42:00, Kh 7h 5c 5h 4c 3:42:48, Ts Tc 7h 5h 4c 3:43:10). Glaser's draws Qh9h->Jd7c (3:42:34) and Jd7c->5d4d (3:43:20) are as shown; he wins 470K (3:43:54).'''
+
+[11]
+variant = 'F2L3D'
+ante_trimming_status = false
+antes = [0, 0, 0, 0]
+blinds_or_straddles = [30000, 60000, 0, 0]
+small_bet = 60000
+big_bet = 120000
+starting_stacks = [410000, 2530000, 1595000, 4410000]
+actions = ['d dh p1 QhQd6s6d2d', 'd dh p2 Qs8c7c4c3d', 'd dh p3 JsTs5d4h2h', 'd dh p4 ??????????', 'p3 cbr 120000', 'p4 cbr 180000', 'p1 f', 'p2 f', 'p3 cc', 'p3 sd JsTs', 'p4 sd ????', 'd dh p3 Jc7s', 'd dh p4 ????', 'p3 cbr 60000', 'p4 cc', 'p3 sd Jc', 'p4 sd ??', 'd dh p3 6h', 'd dh p4 ??', 'p3 cbr 120000', 'p4 cc', 'p3 sd', 'p4 sd ??', 'd dh p4 ??', 'p3 cbr 120000', 'p4 cbr 240000', 'p3 cc', 'p4 sm', 'p3 sm 5d4h2h7s6h']
+event = 'WSOP 2024 Bracelet Events ｜ Event #29 $10K Limit 2-7 Triple Draw Championship (Part 1)'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+players = ['Glaser', 'Wong', 'Ivey', 'Mercier']
+finishing_stacks = [380000, 2470000, 2285000, 3810000]
+_time = '3:45:06'
+_note = '''Mercier's box keeps showing 7d 4d 5h 4s 2s after his DRAWS 1 on the second and third draws (3:46:34-3:48:02), so those discards are unknown and his cards are dealt as unknown from the start (shown: As Tc 5h 4s 2s at 3:45:40, 7d 4d 5h 4s 2s after the first draw at 3:46:12). Ivey's draws (JsTs->Jc7s 3:46:12, Jc->6h 3:46:38) and the betting are as shown; Ivey wins the 1,290,000 pot, which matches the next header (IVEY 2,285,000, MERCIER 3,810,000 at 3:48:54).'''
+
+[12]
 variant = 'F2L3D'
 ante_trimming_status = false
 antes = [0, 0, 0]
@@ -128,10 +223,29 @@ country = 'United States of America'
 year = 2024
 players = ['IVEY', 'MERCIER', 'WONG']
 finishing_stacks = [1460000, 4755000, 2730000]
-_time = '3:55:22'
+_time = '3:54:54'
 _note = '''Mercier's second-draw card was never shown (the graphic keeps Js2s5s4h3d after DRAWS 1 at 3:56:12-3:56:40), but his final hand 8d5s4h3d2s (3:57:14-3:57:22) forces the draws: Js out and an unknown card in on draw 2, that card out and 8d in on draw 3. Also dealt Wong's folded hand AsKc9c6c2h (3:55:26); everything else is as broadcast (3:55:34-3:57:16).'''
 
-[8]
+[13]
+variant = 'F2L3D'
+ante_trimming_status = false
+antes = [0, 0, 0]
+blinds_or_straddles = [30000, 60000, 0]
+small_bet = 60000
+big_bet = 120000
+starting_stacks = [4905000, 2730000, 1310000]
+actions = ['d dh p1 ??????????', 'd dh p2 KcTc9s6d2h', 'd dh p3 JhJc9c8c2s', 'p3 f', 'p1 cbr 120000', 'p2 cc', 'p1 sd ????', 'p2 sd KcTc9s', 'd dh p1 ????', 'd dh p2 AcTh8d', 'p1 cbr 60000', 'p2 cc', 'p1 sd ??', 'p2 sd AcTh', 'd dh p1 ??', 'd dh p2 ????', 'p1 cbr 120000', 'p2 cc', 'p1 sd ??', 'p2 sd ??', 'd dh p1 ??', 'd dh p2 ??', 'p1 cbr 120000', 'p2 cc', 'p1 sm', 'p2 sm']
+event = 'WSOP 2024 Bracelet Events ｜ Event #29 $10K Limit 2-7 Triple Draw Championship (Part 1)'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+players = ['Mercier', 'Wong', 'Ivey']
+finishing_stacks = [4485000, 3150000, 1310000]
+_time = '4:00:24'
+_note = '''Mercier's box stays 4s 5h 6c 3h 2d after his third-draw DRAWS 1 (4:01:54-4:02:42), so that discard is unknown and his cards are dealt as unknown from the start (shown: Qs 6c 3h 2d 2c 4:00:58, Qc 5h 6c 3h 2d 4:01:16, 4s 5h 6c 3h 2d 4:01:30). Wong's box stays Ac Th 8d 6d 2h through his DRAWS 2 and DRAWS 1 (4:01:30-4:02:38) and then shows 8d 6d 5d 4c 2h (4:02:40); since 8d 6d 2h are kept, his second-draw discards were Ac Th, but which of his two new cards he threw on the third draw is not shown, so those cards are dealt as unknown. Mercier mucks (FOLD, 4:02:42) and Wong wins 840K, matching the next header (4:02:48).'''
+
+[14]
 variant = 'F2L3D'
 ante_trimming_status = false
 antes = [0, 0, 0]
@@ -147,10 +261,10 @@ country = 'United States of America'
 year = 2024
 players = ['WONG', 'IVEY', 'MERCIER']
 finishing_stacks = [2700000, 1400000, 4845000]
-_time = '4:06:58'
-_note = '''Wong's second-draw discards are never shown (DRAWS 3 at 4:07:54, but the graphic keeps Jh9h9d5h2c until his fold at 4:08:00), so his cards are dealt as unknown; the broadcast showed Qc Tc 5h 5c 2c (4:07:04) and Qc Tc 5c -> Jh 9h 9d on the first draw (4:07:26). Ivey's first draw discards Th 2h, not Th 2s: he keeps 2s (Th5d3h2s2h at 4:07:14 -> Kh9c5d3h2s at 4:07:26).'''
+_time = '4:06:36'
+_note = '''Wong's second-draw discards are never shown (DRAWS 3 at 4:07:54, but the graphic keeps Jh9h9d5h2c until his fold at 4:08:00), so his cards are dealt as unknown; the broadcast showed Qc Tc 5h 5c 2c (4:07:04) and Qc Tc 5c -> Jh 9h 9d on the first draw (4:07:26). Ivey's first draw discards Th 2h, not Th 2s: he keeps 2s (Th5d3h2s2h at 4:07:14 -> Kh9c5d3h2s at 4:07:26). Rechecked against the reread log: nothing more can be filled in, since Wong's box still shows Jh9h9d5h2c from his DRAWS 3 (4:07:54) through his fold (4:08:00-4:08:02), so his second-draw discards stay unknown; Ivey's cards were already complete. Finishing stacks match the 4:08:06 header (Wong 2,700,000, Ivey 1,400,000, Mercier 4,845,000).'''
 
-[9]
+[15]
 variant = 'F2L3D'
 ante_trimming_status = false
 antes = [0, 0, 0]
@@ -169,26 +283,7 @@ finishing_stacks = [1080000, 5075000, 2790000]
 _time = '4:37:54'
 _note = '''Ivey's pre-draw cards are never shown (card backs 4:38:28-4:39:08), so which card he drew to 7d5d4d3d2d (4:39:10) is unknown and his hand is dealt as unknown; the cards he drew later are kept: 5d out, 4c in (4:39:32) and 4d out, As in (4:39:56). Mercier's 8d7c5s3c2s (4:38:36) and Wong's folded QcJd9h6h5h (4:38:16) are now dealt; Mercier stands pat three times and wins the 1,120,000 pot after Ivey checks the last round (4:39:58-4:40:00).'''
 
-[10]
-variant = 'F2L3D'
-ante_trimming_status = false
-antes = [0, 0, 0]
-blinds_or_straddles = [40000, 80000, 0]
-small_bet = 80000
-big_bet = 160000
-starting_stacks = [520000, 5155000, 3270000]
-actions = ['d dh p1 Ad8c7d7c2d', 'd dh p2 Ac9s8s8d4h', 'd dh p3 KdQsTd9c6s', 'p3 f', 'p1 cbr 160000', 'p2 cc', 'p1 sd Ad7d', 'p2 sd Ac9s8d', 'd dh p1 Qc2s', 'd dh p2 Tc3c2h', 'p1 cc', 'p2 cbr 80000', 'p1 cc', 'p1 sd Qc2s', 'p2 sd Tc', 'd dh p1 6c2c', 'd dh p2 9h', 'p1 cc', 'p2 cbr 160000', 'p1 cc', 'p1 sd 2c', 'p2 sd', 'd dh p1 Kc', 'p1 cc', 'p2 cbr 160000', 'p1 f']
-event = 'WSOP 2024 Bracelet Events ｜ Event #29 $10K Limit 2-7 Triple Draw Championship (Part 1)'
-city = 'Las Vegas'
-region = 'Nevada'
-country = 'United States of America'
-year = 2024
-players = ['IVEY', 'MERCIER', 'WONG']
-finishing_stacks = [120000, 5555000, 3270000]
-_time = '4:43:30'
-_note = '''Mercier's last bet is shown as BET 120K (4:45:46) because Ivey had only 120K left; in limit it is the full 160K bet, and Ivey folds (4:45:50), so the pot is the 800,000 shown before that bet (4:45:22-4:45:44; the 920,000 at 4:45:46 counts the uncalled bet). Filled in the fifth cards from the frames: Ivey 2d, Mercier 4h, Wong 6s (4:43:52-4:44:22).'''
-
-[11]
+[16]
 variant = 'F2L3D'
 ante_trimming_status = false
 antes = [0, 0, 0]
@@ -205,9 +300,9 @@ year = 2024
 players = ['MERCIER', 'WONG', 'IVEY']
 finishing_stacks = [4515000, 2830000, 1600000]
 _time = '5:06:54'
-_note = '''Ivey's draws are never shown: the graphic keeps Ad Jh 5c 4c 2c (5:07:34) after DRAWS 2 (5:07:50) and DRAWS 1 (5:08:22-5:08:36), so his discards are unknown and his cards are dealt as unknown. Filled in the fifth cards and Wong's draws from the frames: Mercier Ac6d6c5s3s (5:07:38), Wong Ah8h7h6h4h (5:07:42), Ah->5h (5:08:06), 7h->4s (5:08:24); Wong folds to Ivey's 160K bet (5:08:38).'''
+_note = '''Ivey's draws are never shown: the graphic keeps Ad Jh 5c 4c 2c (5:07:34) after DRAWS 2 (5:07:50) and DRAWS 1 (5:08:22-5:08:36), so his discards are unknown and his cards are dealt as unknown. Filled in the fifth cards and Wong's draws from the frames: Mercier Ac6d6c5s3s (5:07:38), Wong Ah8h7h6h4h (5:07:42), Ah->5h (5:08:06), 7h->4s (5:08:24); Wong folds to Ivey's 160K bet (5:08:38). Rechecked against the reread log: nothing more can be filled in, since Ivey's box shows Ad Jh 5c 4c 2c unchanged through DRAWS 2 (5:07:50-5:08:06) and DRAWS 1 (5:08:28-5:08:40). Finishing stacks match the 5:08:48 header (Mercier 4,515,000, Wong 2,830,000, Ivey 1,600,000).'''
 
-[12]
+[17]
 variant = 'F2L3D'
 ante_trimming_status = false
 antes = [0, 0, 0]
@@ -224,9 +319,9 @@ year = 2024
 players = ['WONG', 'IVEY', 'MERCIER']
 finishing_stacks = [2510000, 1920000, 4515000]
 _time = '5:08:48'
-_note = '''Wong's second-draw discards are never shown (DRAWS 2 at 5:10:06, but the graphic keeps Jd6c6h4h2d until his fold at 5:10:22), so his cards are dealt as unknown; the broadcast showed Ks9h6h4h2d (5:09:32) and Ks9h->Jd6c on the first draw (5:09:48). Filled in the fifth cards from the frames: Ivey 8c6s5h4s3s (stands pat twice, 5:09:32-5:10:16) and Mercier's folded AhKhQcTd3d (5:09:16).'''
+_note = '''Wong's second-draw discards are never shown (DRAWS 2 at 5:10:06, but the graphic keeps Jd6c6h4h2d until his fold at 5:10:22), so his cards are dealt as unknown; the broadcast showed Ks9h6h4h2d (5:09:32) and Ks9h->Jd6c on the first draw (5:09:48). Filled in the fifth cards from the frames: Ivey 8c6s5h4s3s (stands pat twice, 5:09:32-5:10:16) and Mercier's folded AhKhQcTd3d (5:09:16). Rechecked against the reread log: nothing more can be filled in, since Wong's box shows Jd6c6h4h2d unchanged from DRAWS 2 (5:10:06) to his fold (5:10:22-5:10:26); the log's 'Jd 8c 6h 4h 2d' at 5:10:28 is a misread. Finishing stacks match the 5:10:30 header (Wong 2,510,000, Ivey 1,920,000, Mercier 4,515,000).'''
 
-[13]
+[18]
 variant = 'F2L3D'
 ante_trimming_status = false
 antes = [0, 0, 0]
@@ -243,9 +338,66 @@ year = 2024
 players = ['IVEY', 'MERCIER', 'WONG']
 finishing_stacks = [2880000, 4195000, 1870000]
 _time = '5:10:30'
-_note = '''Mercier's second-draw discards are never shown (DRAWS 2 at 5:12:10, but the graphic keeps Qh8h8s4d2h until his fold at 5:12:30), so his cards are dealt as unknown; the broadcast showed Qs Jd 8s 4d 2h and Qs Jd -> Qh 8h on the first draw (5:11:16-5:11:42). Ivey's later draws are not shown either (graphic stays Jh5h7h3s2c), but his showdown hand 7h5h4s3s2c (5:13:10-5:13:18) forces Jh out and an unknown card in on draw 2, that card out and 4s in on draw 3. Fifth cards from the frames: Ivey 2c, Wong 2d (5:11:16).'''
+_note = '''Mercier's second-draw discards are never shown (DRAWS 2 at 5:12:10, but the graphic keeps Qh8h8s4d2h until his fold at 5:12:30), so his cards are dealt as unknown; the broadcast showed Qs Jd 8s 4d 2h and Qs Jd -> Qh 8h on the first draw (5:11:16-5:11:42). Ivey's later draws are not shown either (graphic stays Jh5h7h3s2c), but his showdown hand 7h5h4s3s2c (5:13:10-5:13:18) forces Jh out and an unknown card in on draw 2, that card out and 4s in on draw 3. Fifth cards from the frames: Ivey 2c, Wong 2d (5:11:16). Rechecked against the reread log: nothing more can be filled in. Mercier's box shows Qh8h8s4d2h and Ivey's Jh5h7h3s2c unchanged after their second draws (5:12:12-5:12:30), so Mercier's second-draw discards stay unknown. Finishing stacks match the 5:13:24 header (Ivey 2,880,000, Mercier 4,195,000, Wong 1,870,000).'''
 
-[14]
+[19]
+variant = 'F2L3D'
+ante_trimming_status = false
+antes = [0, 0, 0]
+blinds_or_straddles = [40000, 80000, 0]
+small_bet = 80000
+big_bet = 160000
+starting_stacks = [4315000, 1750000, 2880000]
+actions = ['d dh p1 ??????????', 'd dh p2 AdTs7s6c2s', 'd dh p3 ??????????', 'p3 f', 'p1 cbr 160000', 'p2 cc', 'p1 sd ??????', 'p2 sd AdTs', 'd dh p1 ??????', 'd dh p2 6d2d', 'p1 cc', 'p2 cc', 'p1 sd ????', 'p2 sd 6c2d', 'd dh p1 ????', 'd dh p2 8c2h', 'p1 cc', 'p2 cbr 160000', 'p1 f']
+event = 'WSOP 2024 Bracelet Events ｜ Event #29 $10K Limit 2-7 Triple Draw Championship (Part 1)'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+players = ['MERCIER', 'WONG', 'IVEY']
+finishing_stacks = [4155000, 1910000, 2880000]
+_time = '5:17:12'
+_note = '''Mercier's box keeps showing his first hand As Ah Kh 8h 3c (5:17:48) through DRAWS 3 (5:18:06) and DRAWS 2 (5:18:22-5:18:40) until his fold at 5:18:46, so his discards are unknown and his cards are now dealt as unknown. Wong's draws are as shown: Ad Ts -> 6d 2d (5:18:10) and 6c 2d -> 8c 2h (5:18:34); Ivey folds unseen cards (5:17:46), Mercier raises to 160K, Wong calls, both check after draw 1, and Mercier folds to Wong's 160K bet (5:18:44-5:18:46; next TABLE 5:18:54 has Mercier 4,155,000, Wong 1,910,000).'''
+
+[20]
+variant = 'F2L3D'
+ante_trimming_status = false
+antes = [0, 0, 0]
+blinds_or_straddles = [40000, 80000, 0]
+small_bet = 80000
+big_bet = 160000
+starting_stacks = [1880000, 4315000, 2750000]
+actions = ['d dh p1 QdTc6d4s3s', 'd dh p2 ??????????', 'd dh p3 AcKsQc9d7d', 'p3 f', 'p1 cbr 160000', 'p2 cc', 'p1 sd QdTc', 'p2 sd ????', 'd dh p1 Kh8d', 'd dh p2 ????', 'p1 cbr 80000', 'p2 cc', 'p1 sd Kh', 'p2 sd ??', 'd dh p1 4d', 'd dh p2 ??', 'p1 cbr 160000', 'p2 cc', 'p1 sd 4d', 'p2 sd', 'd dh p1 2s', 'p1 cbr 160000', 'p2 cc', 'p1 sm 6d4s3s8d2s', 'p2 sm']
+event = 'WSOP 2024 Bracelet Events ｜ Event #29 $10K Limit 2-7 Triple Draw Championship (Part 1)'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+players = ['IVEY', 'MERCIER', 'WONG']
+finishing_stacks = [2440000, 3755000, 2750000]
+_time = '5:25:48'
+_note = '''Mercier's box shows Qh 9h 6c 3d 3c (5:26:36) and Qh 3c -> Kd 5c on the first draw (5:26:54), but it keeps Kd 5c 9h 6c 3d after his second-draw DRAWS 1 (5:27:16) through his fold at 5:28:08, so that discard is unknown and his cards are now dealt as unknown. Ivey's draws are as shown: Qd Tc -> Kh 8d (5:26:54), Kh -> 4d (5:27:16), 4d -> 2s (5:27:44-5:27:46); he wins 1,120,000 after Mercier calls 160K and folds (5:27:58-5:28:08; next TABLE 5:28:18 has Ivey 2,440,000, Mercier 3,755,000). Wong's folded AcKsQc9d7d is now dealt (5:26:18).'''
+
+[21]
+variant = 'F2L3D'
+ante_trimming_status = false
+antes = [0, 0, 0]
+blinds_or_straddles = [40000, 80000, 0]
+small_bet = 80000
+big_bet = 160000
+starting_stacks = [2680000, 3475000, 2790000]
+actions = ['d dh p1 ??????????', 'd dh p2 8d7s5s4d3s', 'd dh p3 AdQh9c8h5c', 'p3 f', 'p1 cbr 160000', 'p2 cbr 240000', 'p1 cc', 'p1 sd ????', 'p2 sd', 'd dh p1 ????', 'p1 cc', 'p2 cbr 80000', 'p1 cc', 'p1 sd ??', 'p2 sd', 'd dh p1 ??', 'p1 cc', 'p2 cbr 160000', 'p1 cc', 'p1 sd', 'p2 sd', 'p1 cc', 'p2 cbr 160000', 'p1 cc', 'p2 sm 8d7s5s4d3s', 'p1 sm']
+event = 'WSOP 2024 Bracelet Events ｜ Event #29 $10K Limit 2-7 Triple Draw Championship (Part 1)'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+players = ['IVEY', 'MERCIER', 'WONG']
+finishing_stacks = [2040000, 4115000, 2790000]
+_time = '5:43:18'
+_note = '''Ivey's box shows Js 9d 8s 6c 2d (5:43:56) and Js 9d -> Kd 3d on the first draw (5:44:50), but it keeps Kd 3d 8s 6c 2d after his second-draw DRAWS 1 (5:45:06) through his fold at 5:45:52, so that discard is unknown and his cards are now dealt as unknown. Mercier stands pat three times with 8d 7s 5s 4d 3s and wins 1,280,000 (5:45:52; next TABLE 5:46:00 has Ivey 2,040,000, Mercier 4,115,000); Wong's folded AdQh9c8h5c is dealt (5:43:48).'''
+
+[22]
 variant = 'F2L3D'
 ante_trimming_status = false
 antes = [0, 0, 0]
@@ -262,9 +414,9 @@ year = 2024
 players = ['WONG', 'IVEY', 'MERCIER']
 finishing_stacks = [3290000, 1100000, 4555000]
 _time = '5:55:12'
-_note = '''Ivey's second and third draws are never shown (the graphic keeps 7s7c5d4d3d after DRAWS 1 at 5:56:34 and 5:56:52, and he mucks at 5:57:20), so his cards are dealt as unknown; the broadcast showed Qd Qc 5d 4d 3d (5:56:10) and Qd Qc -> 7s 7c on the first draw (5:56:20). Mercier's second draw is not shown either, but he stands pat on the third and shows Ts7h6h4c2h (5:57:16), so it was Jd out, Ts in. Filled in Wong's folded QsJsTc5s4s and Mercier's 2h (5:56:04).'''
+_note = '''Ivey's second and third draws are never shown (the graphic keeps 7s7c5d4d3d after DRAWS 1 at 5:56:34 and 5:56:52, and he mucks at 5:57:20), so his cards are dealt as unknown; the broadcast showed Qd Qc 5d 4d 3d (5:56:10) and Qd Qc -> 7s 7c on the first draw (5:56:20). Mercier's second draw is not shown either, but he stands pat on the third and shows Ts7h6h4c2h (5:57:16), so it was Jd out, Ts in. Filled in Wong's folded QsJsTc5s4s and Mercier's 2h (5:56:04). Re-checked against the frames after the re-read: the box still never updates after that DRAWS label, so the cards the new log names cannot be filled in without guessing the discard; the draft is already as complete as the frames allow.'''
 
-[15]
+[23]
 variant = 'F2L3D'
 ante_trimming_status = false
 antes = [0, 0, 0]
@@ -281,9 +433,9 @@ year = 2024
 players = ['IVEY', 'MERCIER', 'WONG']
 finishing_stacks = [700000, 4955000, 3290000]
 _time = '5:57:24'
-_note = '''Ivey's second and third draws are never shown (the graphic keeps Kd6c6d5d3s after DRAWS 2 at 5:58:42 and DRAWS 1 at 5:58:56, and he mucks at 5:59:14), so his cards are dealt as unknown; the broadcast showed Qc Js 6d 5d 3s (5:58:10) and Qc Js -> Kd 6c on the first draw (5:58:30). Filled in Mercier's fifth card 3h (5:58:10) and Wong's folded KsJh9h7h3c (5:57:48).'''
+_note = '''Ivey's second and third draws are never shown (the graphic keeps Kd6c6d5d3s after DRAWS 2 at 5:58:42 and DRAWS 1 at 5:58:56, and he mucks at 5:59:14), so his cards are dealt as unknown; the broadcast showed Qc Js 6d 5d 3s (5:58:10) and Qc Js -> Kd 6c on the first draw (5:58:30). Filled in Mercier's fifth card 3h (5:58:10) and Wong's folded KsJh9h7h3c (5:57:48). Re-checked against the frames after the re-read: the box still never updates after that DRAWS label, so the cards the new log names cannot be filled in without guessing the discard; the draft is already as complete as the frames allow.'''
 
-[16]
+[24]
 variant = 'F2L3D'
 ante_trimming_status = false
 antes = [0, 0, 0]
@@ -300,9 +452,9 @@ year = 2024
 players = ['MERCIER', 'WONG', 'IVEY']
 finishing_stacks = [4715000, 3050000, 1180000]
 _time = '5:59:18'
-_note = '''Wong broke his pair of 3s on the second draw (DRAWS 1, 6:00:46) but his box never changed (5d 3c 7h 4c 3h from 6:00:40 to his fold at 6:01:24), so which 3 he threw and what he drew are not shown; both 3s (3h dealt, 3c drawn on the first draw at 6:00:20) are written as ?? so the unknown discard guesses nothing. Mercier's fifth card is 2h, not 2d (red heart, 6:00:10); his first-draw cards 9s 7c only appear at 6:00:40 and the 9s becomes Js after the second draw (6:00:56).'''
+_note = '''Wong broke his pair of 3s on the second draw (DRAWS 1, 6:00:46) but his box never changed (5d 3c 7h 4c 3h from 6:00:40 to his fold at 6:01:24), so which 3 he threw and what he drew are not shown; both 3s (3h dealt, 3c drawn on the first draw at 6:00:20) are written as ?? so the unknown discard guesses nothing. Mercier's fifth card is 2h, not 2d (red heart, 6:00:10); his first-draw cards 9s 7c only appear at 6:00:40 and the 9s becomes Js after the second draw (6:00:56). Re-checked against the frames after the re-read: the box still never updates after that DRAWS label, so the cards the new log names cannot be filled in without guessing the discard; the draft is already as complete as the frames allow.'''
 
-[17]
+[25]
 variant = 'F2L3D'
 ante_trimming_status = false
 antes = [0, 0, 0]
@@ -319,9 +471,9 @@ year = 2024
 players = ['IVEY', 'MERCIER', 'WONG']
 finishing_stacks = [1580000, 4235000, 3130000]
 _time = '6:02:30'
-_note = '''Mercier drew 1 on the third draw (DRAWS 1, 6:04:14) but his box kept showing Tc 6d 5c 4d 3c (from 6:03:28 through his muck at 6:04:48), so his discard and new card are not shown; his two dealt cards 4d 3c and his first-draw cards Tc 6d 5c are written as ?? so the unknown discard guesses nothing. Also fixed Wong's 7d (was 7h, 6:03:02); Ivey's 9h->7s second draw shows when he tables 8s 7s 6c 4h 3d at 6:04:44.'''
+_note = '''Mercier drew 1 on the third draw (DRAWS 1, 6:04:14) but his box kept showing Tc 6d 5c 4d 3c (from 6:03:28 through his muck at 6:04:48), so his discard and new card are not shown; his two dealt cards 4d 3c and his first-draw cards Tc 6d 5c are written as ?? so the unknown discard guesses nothing. Also fixed Wong's 7d (was 7h, 6:03:02); Ivey's 9h->7s second draw shows when he tables 8s 7s 6c 4h 3d at 6:04:44. Re-checked against the frames after the re-read: the box still never updates after that DRAWS label, so the cards the new log names cannot be filled in without guessing the discard; the draft is already as complete as the frames allow.'''
 
-[18]
+[26]
 variant = 'F2L3D'
 ante_trimming_status = false
 antes = [0, 0, 0]
@@ -338,4 +490,4 @@ year = 2024
 players = ['WONG', 'IVEY', 'MERCIER']
 finishing_stacks = [3730000, 2260000, 2955000]
 _time = '6:07:24'
-_note = '''Mercier drew 1 on the second and third draws (DRAWS 1, 6:09:06 and 6:09:36) but his box kept showing Qc 8h 5s 4d 3s (from 6:08:46 through his muck at 6:10:18), so those discards and new cards are not shown; his dealt 5s 4d 3s and first-draw Qc 8h are written as ?? so the unknown discards guess nothing. Also fixed Wong's 4c (was 4h; green club at 6:08:09).'''
+_note = '''Mercier drew 1 on the second and third draws (DRAWS 1, 6:09:06 and 6:09:36) but his box kept showing Qc 8h 5s 4d 3s (from 6:08:46 through his muck at 6:10:18), so those discards and new cards are not shown; his dealt 5s 4d 3s and first-draw Qc 8h are written as ?? so the unknown discards guess nothing. Also fixed Wong's 4c (was 4h; green club at 6:08:09). Re-checked against the frames after the re-read: the box still never updates after that DRAWS label, so the cards the new log names cannot be filled in without guessing the discard; the draft is already as complete as the frames allow.'''
