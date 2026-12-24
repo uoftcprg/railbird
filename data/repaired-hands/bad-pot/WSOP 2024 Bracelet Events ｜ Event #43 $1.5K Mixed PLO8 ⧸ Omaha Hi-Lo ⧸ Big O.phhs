@@ -16,21 +16,3 @@ players = ['ADCOCK', 'HELLMUTH', 'JUVANCIC', 'LAMBE', 'EDENGREN', 'SEIDENSTICKER
 finishing_stacks = [4655000, 1775000, 8335000, 555000, 5405000, 610000]
 _time = '1:01:12'
 _note = '''Limit Omaha hi-lo (FO/8): the header is LIMITS 150K/300K (1:01:12, 1:02:00) and every box shows four hole cards. No change to the actions: Juvancic's 4-bet is shown as 4-BET TO 495K (1:02:56), Seidensticker's all-in total since he had only 45K behind, and in limit it is the full raise to 600K that Seidensticker calls all in (ALL IN 495K, 1:03:02); the uncalled 105K goes back, so the POT shows 1,220,000 (1:03:02-1:04:32), the pot actually won (the brief 'CALL 150K' at 1:02:54 is replaced by the 4-bet at 1:02:56). Cards and board Qc 5s 3h Ac 5h checked in the frames; Seidensticker's aces full take the high and Juvancic's 6-5-4-3-A the low (both '115K' won at 1:04:32), and the finishing stacks match the TABLE at 1:04:42.'''
-
-[2]
-variant = 'P5O/8'
-ante_trimming_status = false
-antes = [0, 160000, 0]
-blinds_or_straddles = [80000, 160000, 0]
-min_bet = 160000
-starting_stacks = [3285000, 8755000, 9295000]
-actions = ['d dh p1 KsKd6d4s2c', 'd dh p2 9d5c4d2s2d', 'd dh p3 AdJh9c7h2h', 'p3 cbr 350000', 'p1 cc', 'p2 cc', 'd db Ac3cKc', 'p1 cc', 'p2 cc', 'p3 cc', 'd db 6h', 'p1 cbr 400000', 'p2 cc', 'p3 f', 'd db Td', 'p1 cbr 2010000', 'p2 cc', 'p1 sm KsKd6d4s2c', 'p2 sm 9d5c4d2s2d']
-event = 'WSOP 2024 Bracelet Events ｜ Event #43 $1.5K Mixed PLO8 ⧸ Omaha Hi-Lo ⧸ Big O'
-city = 'Las Vegas'
-region = 'Nevada'
-country = 'United States of America'
-year = 2024
-players = ['SEIDENSTICKER', 'JUVANCIC', 'EDENGREN']
-finishing_stacks = [5047500, 7342500, 8945000]
-_time = '4:04:18'
-_note = '''Checked against the frames; no changes. Big O; stacks from the TABLE at 4:04:44, Edengren AdJh9c7h2h and Juvancic 9d5c4d2s2d at 4:05:30, Seidensticker KsKd6d4s2c at the showdown at 4:07:48, board Ac 3c Kc 6h Td. The actions and pots (1.21M at 4:05:30, 2.01M at 4:06:26, 4.02M after the 2.01M river bet at 4:07:00, 6.03M after Juvancic's call at 4:07:48) match the boxes. The old pot-check failure was a split-pot artifact (Seidensticker's kings win the high and the 6-4-3-2-A lows split), and the finishing stacks match the TABLE at 4:08:24 except the 2,500 odd chip, because PokerKit gives each low half 1,507,500.'''

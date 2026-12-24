@@ -1,6 +1,6 @@
 # Railbird
 
-We reconstructed 5,726 hands from 183 World Series of Poker broadcasts.
+We reconstructed 5,737 hands from 183 World Series of Poker broadcasts.
 The hand histories follow the [Poker Hand History (PHH) standard](https://github.com/uoftcprg/phh-std).
 
 ## Checking the released hands
@@ -24,9 +24,9 @@ The second command also rebuilds two tables from the paper's supplement.
 * `proposals.csv` lists all 6,057 proposals in order.
   A blank hand number marks a rejection.
   For a kept hand, `pot` is the amount Opus reported and `pot_in_log` is the largest amount read directly from the log.
-  The two agree in 5,615 hands.
+  The two agree in 5,626 hands.
 * `fold_sources.csv` identifies each fold by broadcast, hand, and action number, starting at 1.
-  We know the player's starting cards for 13,118 of 14,701 folds.
+  We know the player's starting cards for 13,131 of 14,715 folds.
   PokerKit supplied 77 folds during replay.
   Independently, `transcript_marker` records whether the log showed FOLD beside the player's unambiguous surname.
   A zero alone cannot tell us what the broadcast showed.
@@ -34,12 +34,12 @@ The second command also rebuilds two tables from the paper's supplement.
 For the stack comparison, we use consecutive proposals on the same 2024 live stream.
 Both must have been kept, have the same players, and be free of broadcast replays listed in `data/duplicates.csv`.
 In particular, we never skip over a rejected proposal.
-Matching players by name, every finishing stack agrees with the next starting stack in 3,482 of 3,605 pairs.
+Matching players by name, every finishing stack agrees with the next starting stack in 3,487 of 3,611 pairs.
 When the first hand is no-limit hold'em and ends before the flop, the count is 1,371 of 1,408.
 
-The 332 records in `data/repaired-hands/` are separate.
-They include 290 repairs of rejected proposals, 41 corrections to kept hands and one missed hand.
-Appending all 332 would double-count some hands.
+The 321 records in `data/repaired-hands/` are separate.
+They include 279 repairs of rejected proposals, 41 corrections to kept hands and one missed hand.
+Appending all 321 would double-count some hands.
 
 ## Replaying hands and checking big blind decisions
 
@@ -51,9 +51,8 @@ python3 verify.py --replay
 python3 big_blind.py
 ```
 
-The first command replays all 6,057 proposals.
+The first command replays every proposal, checks which hands we kept and verifies their actions and finishing stacks.
 If the pot is split, we add up the amounts awarded to all winners.
-The actions and finishing stacks match for all 5,726 hands in the paper and 11 hands in `data/repaired-hands/bad-pot/`.
 
 The second command checks the 484 big blind decisions.
 We pair each suited hand with every offsuit hand of the same ranks.
@@ -72,11 +71,12 @@ python3 evaluation/compare.py /path/to/phh-dataset/data/wsop/2023/43/5 "$SUPPLEM
 ```
 
 * The top payouts in `prize/prizes.csv` come from official WSOP results.
-  The comparison covers 5,485 hands in 117 tournaments.
+  The comparison covers 5,496 hands in 117 tournaments.
   The trajectory file gives each player's equity over the 230 hands at the 2024 Main Event final table.
 * `evaluation/2s.phhs`, `8s.phhs` and `rules.phhs` are the saved predictions for the 2023 Poker Players Championship.
   The 83 manual annotations come from the [PHH dataset at the revision used in the paper](https://github.com/uoftcprg/phh-dataset/tree/e01f44652afcbb6052a0af19beb1ed3eda80fea4/data/wsop/2023/43/5).
   The two-second run matches 66 hands before the six corrections in `evaluation/corrections.py` and 72 afterwards.
+  Of the 39 hands of hold'em and Omaha, the rules recover 25 exactly and Opus recovers 34.
   Corrections are applied in memory.
 
 The PokerNews comparison uses an independent collection of final-day reports.
@@ -113,7 +113,6 @@ Each frame is sampled two seconds after the preceding one.
 To sample every eight seconds, add `--eight-seconds` to the last command.
 This uses the readings from every fourth frame, beginning with the first, and writes to `data/hands-8s/`.
 The rule-based baseline takes a two-second log as input, e.g., `python3 "$REPO/rules.py" "data/hands/WSOP 2024 Event #1.txt" baseline.json`.
-With the same split-pot check as Opus, the baseline recovers 25 of 39 hands, one more than in the saved predictions.
 
 New model calls can yield different proposals.
 As described in the paper, we also resubmitted two portions of the log in which Opus had missed hands.

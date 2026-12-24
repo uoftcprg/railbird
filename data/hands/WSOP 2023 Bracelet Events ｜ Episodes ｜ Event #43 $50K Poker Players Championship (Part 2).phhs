@@ -168,6 +168,25 @@ _time = '0:26:22'
 [10]
 variant = 'FO/8'
 ante_trimming_status = false
+antes = [0, 0, 0]
+blinds_or_straddles = [125000, 250000, 0]
+small_bet = 250000
+big_bet = 500000
+starting_stacks = [23025000, 1300000, 5375000]
+actions = ['d dh p1 Ah7s6d2d', 'd dh p2 KcQc3s2h', 'd dh p3 AcKsQd2s', 'p3 cbr 500000', 'p1 cc', 'p2 cc', 'd db 4s3hQh', 'p1 cbr 250000', 'p2 cbr 500000', 'p3 cc', 'p1 cbr 750000', 'p2 cbr 800000', 'p3 cc', 'p1 cc', 'd db 5s', 'p1 cbr 500000', 'p3 cc', 'd db 5d', 'p1 cbr 500000', 'p3 cc', 'p1 sm Ah7s6d2d', 'p2 sm KcQc3s2h', 'p3 sm AcKsQd2s']
+event = 'WSOP 2023 Bracelet Events ｜ Episodes ｜ Event #43 $50K Poker Players Championship (Part 2)'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2023
+hand = 10
+players = ['RAST', 'ASHTON', 'SHAKERCHI']
+finishing_stacks = [25150000, 0, 4550000]
+_time = '0:29:36'
+
+[11]
+variant = 'FO/8'
+ante_trimming_status = false
 antes = [0, 0]
 blinds_or_straddles = [150000, 300000]
 small_bet = 300000
@@ -179,12 +198,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2023
-hand = 10
+hand = 11
 players = ['SHAKERCHI', 'RAST']
 finishing_stacks = [4550000, 25150000]
 _time = '0:34:36'
 
-[11]
+[12]
 variant = 'FO/8'
 ante_trimming_status = false
 antes = [0, 0]
@@ -198,7 +217,7 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2023
-hand = 11
+hand = 12
 players = ['SHAKERCHI', 'RAST']
 finishing_stacks = [2150000, 27550000]
 _time = '0:36:18'

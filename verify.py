@@ -117,23 +117,15 @@ def compare_stacks(previous, hand, counts):
         counts['equal_preflop'] += finish == start
 
 
-def replay(proposal, hand, path):
+def replay(proposal, hand):
     from hands import check
 
-    # check() writes the error into the proposal. Keep the original intact.
+    # check() records any error in the proposal. Leave the original intact.
     history = check(proposal.copy())
-    if history is None:
-        assert hand is None, (path.name, proposal['time'])
-        return False
-    if hand is None:
-        # The released split-pot repairs are stored separately.
-        repair = DATA / 'repaired-hands' / 'bad-pot' / path.name
-        with repair.open('rb') as file:
-            hands = tomllib.load(file).values()
-        hand, = (h for h in hands if h['_time'] == proposal['time'])
-    assert history.actions == hand['actions']
-    assert history.finishing_stacks == hand['finishing_stacks']
-    return True
+    assert (history is None) == (hand is None), proposal['time']
+    if history is not None:
+        assert history.actions == hand['actions']
+        assert history.finishing_stacks == hand['finishing_stacks']
 
 
 def write_csv(path, header, rows):
@@ -179,7 +171,7 @@ def main():
             if proposal['error'] is not None:
                 proposals.append((video, i, time, '', '', ''))
                 if args.replay:
-                    counts['repairs'] += replay(proposal, None, path)
+                    replay(proposal, None)
                 # The next kept hand is no longer the next proposal.
                 previous = None
                 continue
@@ -191,7 +183,7 @@ def main():
             )
             assert hand['variant'] == proposal['variant']
             if args.replay:
-                replay(proposal, hand, path)
+                replay(proposal, hand)
             by_year[hand['year']] += 1
             variants[hand['variant']] += 1
             start = seconds(time)
@@ -241,21 +233,20 @@ def main():
     assert (len(files), len(proposals), kept_count, by_year[2024]) == (
         183,
         6057,
-        5726,
-        3903,
+        5737,
+        3906,
     )
     assert (counts['complete'], len(folds), known, supplied) == (
-        4683,
-        14701,
-        13118,
+        4693,
+        14715,
+        13131,
         77,
     )
-    assert counts['pots'] == 5615 and marked == 9367
-    assert (counts['equal'], counts['pairs']) == (3482, 3605)
+    assert counts['pots'] == 5626 and marked == 9373
+    assert (counts['equal'], counts['pairs']) == (3487, 3611)
     assert (counts['equal_preflop'], counts['preflop']) == (1371, 1408)
     if args.replay:
-        assert counts['repairs'] == 11
-        print(f"Replayed {kept_count} hands and {counts['repairs']} repairs")
+        print('All proposals replayed successfully.')
     if args.output:
         args.output.mkdir(parents=True, exist_ok=True)
         write_csv(

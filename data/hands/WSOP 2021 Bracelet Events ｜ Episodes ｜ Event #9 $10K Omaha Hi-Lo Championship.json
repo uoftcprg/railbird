@@ -158,7 +158,7 @@
    "p1 cc"
   ],
   "pot": 930000,
-  "error": "ValueError('the pot is 810000, but 930000 is shown')"
+  "error": null
  },
  {
   "time": "0:11:22",

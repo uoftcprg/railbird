@@ -24,6 +24,25 @@ antes = [0, 0, 0]
 blinds_or_straddles = [60000, 120000, 0]
 small_bet = 120000
 big_bet = 240000
+starting_stacks = [4495000, 5055000, 2220000]
+actions = ['d dh p1 JdTs6d3h', 'd dh p2 9s7c5h3c', 'd dh p3 Jh8d4d3s', 'p3 f', 'p1 cc', 'p2 cc', 'd db 9dAs8c', 'p1 cbr 120000', 'p2 cc', 'd db 2c', 'p1 cbr 240000', 'p2 cbr 480000', 'p1 cc', 'd db 5d', 'p1 cc', 'p2 cbr 240000', 'p1 cc', 'p2 sm 9s7c5h3c', 'p1 sm JdTs6d3h']
+event = 'WSOP 2022 Bracelet Events ｜ Episodes ｜ Event #15 $10K Omaha Hi-Lo Championship (Part 2)'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2022
+hand = 2
+players = ['DIRKSEN', 'ZACK', 'BRONSHTEIN']
+finishing_stacks = [4495000, 5055000, 2220000]
+_time = '0:03:38'
+
+[3]
+variant = 'FO/8'
+ante_trimming_status = false
+antes = [0, 0, 0]
+blinds_or_straddles = [60000, 120000, 0]
+small_bet = 120000
+big_bet = 240000
 starting_stacks = [5055000, 2220000, 4495000]
 actions = ['d dh p1 Tc9h6c5d', 'd dh p2 Jh8c6s2d', 'd dh p3 6d3h3c2s', 'p3 cbr 240000', 'p1 f', 'p2 f']
 event = 'WSOP 2022 Bracelet Events ｜ Episodes ｜ Event #15 $10K Omaha Hi-Lo Championship (Part 2)'
@@ -31,12 +50,31 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2022
-hand = 2
+hand = 3
 players = ['ZACK', 'BRONSHTEIN', 'DIRKSEN']
 finishing_stacks = [4995000, 2100000, 4675000]
 _time = '0:05:54'
 
-[3]
+[4]
+variant = 'FO/8'
+ante_trimming_status = false
+antes = [0, 0, 0]
+blinds_or_straddles = [60000, 120000, 0]
+small_bet = 120000
+big_bet = 240000
+starting_stacks = [2100000, 4675000, 4995000]
+actions = ['d dh p1 AdJc3s2h', 'd dh p2 KdQc8c6d', 'd dh p3 Tc8d4s2s', 'p3 f', 'p1 cbr 240000', 'p2 cc', 'd db 7d5cAc', 'p1 cc', 'p2 cbr 120000', 'p1 cbr 240000', 'p2 cc', 'd db 9c', 'p1 cbr 240000', 'p2 cc', 'd db Jd', 'p1 cbr 240000', 'p2 cc', 'p1 sm AdJc3s2h', 'p2 sm KdQc8c6d']
+event = 'WSOP 2022 Bracelet Events ｜ Episodes ｜ Event #15 $10K Omaha Hi-Lo Championship (Part 2)'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2022
+hand = 4
+players = ['BRONSHTEIN', 'DIRKSEN', 'ZACK']
+finishing_stacks = [2100000, 4675000, 4995000]
+_time = '0:06:24'
+
+[5]
 variant = 'FO/8'
 ante_trimming_status = false
 antes = [0, 0, 0]
@@ -50,12 +88,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2022
-hand = 3
+hand = 5
 players = ['DIRKSEN', 'ZACK', 'BRONSHTEIN']
 finishing_stacks = [6115000, 5475000, 180000]
 _time = '0:08:54'
 
-[4]
+[6]
 variant = 'FO/8'
 ante_trimming_status = false
 antes = [0, 0, 0]
@@ -69,12 +107,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2022
-hand = 4
+hand = 6
 players = ['ZACK', 'BRONSHTEIN', 'DIRKSEN']
 finishing_stacks = [5655000, 0, 6115000]
 _time = '0:11:06'
 
-[5]
+[7]
 variant = 'FO/8'
 ante_trimming_status = false
 antes = [0, 0]
@@ -88,12 +126,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2022
-hand = 5
+hand = 7
 players = ['ZACK', 'DIRKSEN']
 finishing_stacks = [4915000, 6855000]
 _time = '0:15:02'
 
-[6]
+[8]
 variant = 'FO/8'
 ante_trimming_status = false
 antes = [0, 0]
@@ -107,12 +145,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2022
-hand = 6
+hand = 8
 players = ['DIRKSEN', 'ZACK']
 finishing_stacks = [6015000, 5755000]
 _time = '0:16:30'
 
-[7]
+[9]
 variant = 'FO/8'
 ante_trimming_status = false
 antes = [0, 0]
@@ -126,12 +164,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2022
-hand = 7
+hand = 9
 players = ['ZACK', 'DIRKSEN']
 finishing_stacks = [6595000, 5175000]
 _time = '0:18:24'
 
-[8]
+[10]
 variant = 'FO/8'
 ante_trimming_status = false
 antes = [0, 0]
@@ -145,12 +183,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2022
-hand = 8
+hand = 10
 players = ['ZACK', 'DIRKSEN']
 finishing_stacks = [8910000, 2860000]
 _time = '0:21:24'
 
-[9]
+[11]
 variant = 'FO/8'
 ante_trimming_status = false
 antes = [0, 0]
@@ -164,12 +202,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2022
-hand = 9
+hand = 11
 players = ['DIRKSEN', 'ZACK']
 finishing_stacks = [1060000, 10710000]
 _time = '0:22:12'
 
-[10]
+[12]
 variant = 'FO/8'
 ante_trimming_status = false
 antes = [0, 0]
@@ -183,12 +221,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2022
-hand = 10
+hand = 12
 players = ['ZACK', 'DIRKSEN']
 finishing_stacks = [10810000, 960000]
 _time = '0:23:30'
 
-[11]
+[13]
 variant = 'FO/8'
 ante_trimming_status = false
 antes = [0, 0]
@@ -202,12 +240,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2022
-hand = 11
+hand = 13
 players = ['DIRKSEN', 'ZACK']
 finishing_stacks = [1920000, 9850000]
 _time = '0:24:06'
 
-[12]
+[14]
 variant = 'FO/8'
 ante_trimming_status = false
 antes = [0, 0]
@@ -221,12 +259,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2022
-hand = 12
+hand = 14
 players = ['DIRKSEN', 'ZACK']
 finishing_stacks = [3920000, 7850000]
 _time = '0:25:54'
 
-[13]
+[15]
 variant = 'FO/8'
 ante_trimming_status = false
 antes = [0, 0]
@@ -240,12 +278,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2022
-hand = 13
+hand = 15
 players = ['ZACK', 'DIRKSEN']
 finishing_stacks = [5250000, 6520000]
 _time = '0:26:34'
 
-[14]
+[16]
 variant = 'FO/8'
 ante_trimming_status = false
 antes = [0, 0]
@@ -259,12 +297,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2022
-hand = 14
+hand = 16
 players = ['DIRKSEN', 'ZACK']
 finishing_stacks = [9220000, 2550000]
 _time = '0:28:12'
 
-[15]
+[17]
 variant = 'FO/8'
 ante_trimming_status = false
 antes = [0, 0]
@@ -278,12 +316,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2022
-hand = 15
+hand = 17
 players = ['DIRKSEN', 'ZACK']
 finishing_stacks = [9070000, 2700000]
 _time = '0:30:04'
 
-[16]
+[18]
 variant = 'FO/8'
 ante_trimming_status = false
 antes = [0, 0]
@@ -297,12 +335,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2022
-hand = 16
+hand = 18
 players = ['ZACK', 'DIRKSEN']
 finishing_stacks = [5200000, 6575000]
 _time = '0:32:22'
 
-[17]
+[19]
 variant = 'FO/8'
 ante_trimming_status = false
 antes = [0, 0]
@@ -316,12 +354,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2022
-hand = 17
+hand = 19
 players = ['DIRKSEN', 'ZACK']
 finishing_stacks = [5075000, 6700000]
 _time = '0:33:42'
 
-[18]
+[20]
 variant = 'FO/8'
 ante_trimming_status = false
 antes = [0, 0]
@@ -335,12 +373,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2022
-hand = 18
+hand = 20
 players = ['ZACK', 'DIRKSEN']
 finishing_stacks = [9450000, 2325000]
 _time = '0:34:52'
 
-[19]
+[21]
 variant = 'FO/8'
 ante_trimming_status = false
 antes = [0, 0]
@@ -354,12 +392,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2022
-hand = 19
+hand = 21
 players = ['DIRKSEN', 'ZACK']
 finishing_stacks = [3650000, 8125000]
 _time = '0:36:24'
 
-[20]
+[22]
 variant = 'FO/8'
 ante_trimming_status = false
 antes = [0, 0]
@@ -373,12 +411,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2022
-hand = 20
+hand = 22
 players = ['ZACK', 'DIRKSEN']
 finishing_stacks = [10425000, 1350000]
 _time = '0:39:44'
 
-[21]
+[23]
 variant = 'FO/8'
 ante_trimming_status = false
 antes = [0, 0]
@@ -392,7 +430,7 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2022
-hand = 21
+hand = 23
 players = ['ZACK', 'DIRKSEN']
 finishing_stacks = [11775000, 0]
 _time = '0:41:30'

@@ -39,6 +39,25 @@ _time = '0:05:12'
 [3]
 variant = 'FO/8'
 ante_trimming_status = false
+antes = [0, 0, 0, 0, 0]
+blinds_or_straddles = [30000, 60000, 0, 0, 0]
+small_bet = 60000
+big_bet = 120000
+starting_stacks = [1405000, 4085000, 1480000, 865000, 210000]
+actions = ['d dh p1 AdJhTd5c', 'd dh p2 AsJs5h4c', 'd dh p3 7h7d5d3c', 'd dh p4 9s7c4s2d', 'd dh p5 Kh8d4h2h', 'p3 f', 'p4 f', 'p5 cbr 120000', 'p1 cc', 'p2 cbr 180000', 'p5 cc', 'p1 cc', 'd db 8s6d7s', 'p1 cc', 'p2 cbr 60000', 'p5 cc', 'p1 cc', 'd db 9h', 'p1 cc', 'p2 cc', 'd db 6c', 'p1 cc', 'p2 cbr 120000', 'p1 cc', 'p2 sm AsJs5h4c', 'p5 sm Kh8d4h2h', 'p1 sm AdJhTd5c']
+event = 'WSOP 2021 Bracelet Events ｜ Episodes ｜ Event #9 $10K Omaha Hi-Lo Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2021
+hand = 3
+players = ['BLUMENTHAL', 'ENGEL', 'MILCHMAN', 'YEH', 'HELLMUTH']
+finishing_stacks = [1510000, 4190000, 1480000, 865000, 0]
+_time = '0:07:26'
+
+[4]
+variant = 'FO/8'
+ante_trimming_status = false
 antes = [0, 0, 0, 0]
 blinds_or_straddles = [30000, 60000, 0, 0]
 small_bet = 60000
@@ -50,12 +69,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2021
-hand = 3
+hand = 4
 players = ['MILCHMAN', 'YEH', 'BLUMENTHAL', 'ENGEL']
 finishing_stacks = [1645000, 1070000, 610000, 4720000]
 _time = '0:11:22'
 
-[4]
+[5]
 variant = 'FO/8'
 ante_trimming_status = false
 antes = [0, 0, 0]
@@ -69,12 +88,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2021
-hand = 4
+hand = 5
 players = ['MILCHMAN', 'YEH', 'ENGEL']
 finishing_stacks = [1495000, 650000, 5900000]
 _time = '0:15:32'
 
-[5]
+[6]
 variant = 'FO/8'
 ante_trimming_status = false
 antes = [0, 0, 0]
@@ -88,12 +107,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2021
-hand = 5
+hand = 6
 players = ['ENGEL', 'MILCHMAN', 'YEH']
 finishing_stacks = [6630000, 1415000, 0]
 _time = '0:17:48'
 
-[6]
+[7]
 variant = 'FO/8'
 ante_trimming_status = false
 antes = [0, 0]
@@ -107,12 +126,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2021
-hand = 6
+hand = 7
 players = ['ENGEL', 'MILCHMAN']
 finishing_stacks = [4140000, 3905000]
 _time = '0:21:14'
 
-[7]
+[8]
 variant = 'FO/8'
 ante_trimming_status = false
 antes = [0, 0]
@@ -126,7 +145,7 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2021
-hand = 7
+hand = 8
 players = ['ENGEL', 'MILCHMAN']
 finishing_stacks = [7440000, 605000]
 _time = '0:30:40'

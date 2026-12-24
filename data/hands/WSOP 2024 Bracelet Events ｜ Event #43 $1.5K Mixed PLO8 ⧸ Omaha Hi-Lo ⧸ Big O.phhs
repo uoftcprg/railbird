@@ -1932,6 +1932,24 @@ ante_trimming_status = false
 antes = [0, 160000, 0]
 blinds_or_straddles = [80000, 160000, 0]
 min_bet = 160000
+starting_stacks = [3285000, 8755000, 9295000]
+actions = ['d dh p1 KsKd6d4s2c', 'd dh p2 9d5c4d2s2d', 'd dh p3 AdJh9c7h2h', 'p3 cbr 350000', 'p1 cc', 'p2 cc', 'd db Ac3cKc', 'p1 cc', 'p2 cc', 'p3 cc', 'd db 6h', 'p1 cbr 400000', 'p2 cc', 'p3 f', 'd db Td', 'p1 cbr 2010000', 'p2 cc', 'p1 sm KsKd6d4s2c', 'p2 sm 9d5c4d2s2d']
+event = 'WSOP 2024 Bracelet Events ｜ Event #43 $1.5K Mixed PLO8 ⧸ Omaha Hi-Lo ⧸ Big O'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2024
+hand = 106
+players = ['SEIDENSTICKER', 'JUVANCIC', 'EDENGREN']
+finishing_stacks = [5047500, 7342500, 8945000]
+_time = '4:04:18'
+
+[107]
+variant = 'P5O/8'
+ante_trimming_status = false
+antes = [0, 160000, 0]
+blinds_or_straddles = [80000, 160000, 0]
+min_bet = 160000
 starting_stacks = [7340000, 8945000, 5050000]
 actions = ['d dh p1 QhJd5h2s2h', 'd dh p2 Js8s5s5d2d', 'd dh p3 KsTs7c5c3c', 'p3 f', 'p1 f']
 event = 'WSOP 2024 Bracelet Events ｜ Event #43 $1.5K Mixed PLO8 ⧸ Omaha Hi-Lo ⧸ Big O'
@@ -1939,12 +1957,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 106
+hand = 107
 players = ['JUVANCIC', 'EDENGREN', 'SEIDENSTICKER']
 finishing_stacks = [7260000, 9025000, 5050000]
 _time = '4:08:24'
 
-[107]
+[108]
 variant = 'P5O/8'
 ante_trimming_status = false
 antes = [0, 160000, 0]
@@ -1957,12 +1975,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 107
+hand = 108
 players = ['EDENGREN', 'SEIDENSTICKER', 'JUVANCIC']
 finishing_stacks = [8945000, 5130000, 7260000]
 _time = '4:10:02'
 
-[108]
+[109]
 variant = 'PO/8'
 ante_trimming_status = false
 antes = [0, 160000, 0]
@@ -1975,12 +1993,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 108
+hand = 109
 players = ['SEIDENSTICKER', 'JUVANCIC', 'EDENGREN']
 finishing_stacks = [5050000, 7340000, 8945000]
 _time = '4:10:24'
 
-[109]
+[110]
 variant = 'PO/8'
 ante_trimming_status = false
 antes = [0, 160000, 0]
@@ -1993,12 +2011,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 109
+hand = 110
 players = ['JUVANCIC', 'EDENGREN', 'SEIDENSTICKER']
 finishing_stacks = [7260000, 9025000, 5050000]
 _time = '4:11:36'
 
-[110]
+[111]
 variant = 'PO/8'
 ante_trimming_status = false
 antes = [0, 160000, 0]
@@ -2011,12 +2029,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 110
+hand = 111
 players = ['EDENGREN', 'SEIDENSTICKER', 'JUVANCIC']
 finishing_stacks = [8945000, 5130000, 7260000]
 _time = '4:12:42'
 
-[111]
+[112]
 variant = 'PO/8'
 ante_trimming_status = false
 antes = [0, 160000, 0]
@@ -2029,12 +2047,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 111
+hand = 112
 players = ['SEIDENSTICKER', 'JUVANCIC', 'EDENGREN']
 finishing_stacks = [5050000, 6940000, 9345000]
 _time = '4:13:48'
 
-[112]
+[113]
 variant = 'PO/8'
 ante_trimming_status = false
 antes = [0, 160000, 0]
@@ -2047,7 +2065,7 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2024
-hand = 112
+hand = 113
 players = ['JUVANCIC', 'EDENGREN', 'SEIDENSTICKER']
 finishing_stacks = [6230000, 10055000, 5050000]
 _time = '4:15:06'

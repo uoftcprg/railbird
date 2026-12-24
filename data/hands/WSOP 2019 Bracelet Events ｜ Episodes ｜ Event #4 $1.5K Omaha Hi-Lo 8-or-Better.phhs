@@ -43,6 +43,25 @@ antes = [0, 0, 0, 0, 0]
 blinds_or_straddles = [30000, 60000, 0, 0, 0]
 small_bet = 60000
 big_bet = 120000
+starting_stacks = [1885000, 700000, 1770000, 3480000, 705000]
+actions = ['d dh p1 Td6c5s5h', 'd dh p2 ????????', 'd dh p3 AcJd2s2c', 'd dh p4 Ad3s2h2d', 'd dh p5 KsQc9s4c', 'p3 cbr 120000', 'p4 cbr 180000', 'p5 f', 'p1 f', 'p2 f', 'p3 cc', 'd db 4d3d5d', 'p3 cc', 'p4 cc', 'd db Qs', 'p3 cbr 120000', 'p4 cbr 240000', 'p3 cc', 'd db 9d', 'p3 cc', 'p4 cbr 120000', 'p3 cc', 'p4 sm Ad3s2h2d', 'p3 sm AcJd2s2c']
+event = 'WSOP 2019 Bracelet Events ｜ Episodes ｜ Event #4 $1.5K Omaha Hi-Lo 8-or-Better'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2019
+hand = 3
+players = ['MCMASTER', 'ARONESTY', 'BERILGEN', 'ESPOSITO', 'HALPERN']
+finishing_stacks = [1855000, 640000, 1522500, 3817500, 705000]
+_time = '0:08:08'
+
+[4]
+variant = 'FO/8'
+ante_trimming_status = false
+antes = [0, 0, 0, 0, 0]
+blinds_or_straddles = [30000, 60000, 0, 0, 0]
+small_bet = 60000
+big_bet = 120000
 starting_stacks = [1140000, 2095000, 1210000, 1225000, 2870000]
 actions = ['d dh p1 KdTc8s6s', 'd dh p2 AsTd8d4d', 'd dh p3 QdJsJd4h', 'd dh p4 AdTs7h7c', 'd dh p5 AhKh3h2d', 'p3 f', 'p4 f', 'p5 cbr 120000', 'p1 f', 'p2 cc', 'd db Ks5c2s', 'p2 cc', 'p5 cbr 60000', 'p2 cc', 'd db 3c', 'p2 cbr 120000', 'p5 cc', 'd db 5h', 'p2 cbr 120000', 'p5 cc', 'p2 sm AsTd8d4d', 'p5 sm']
 event = 'WSOP 2019 Bracelet Events ｜ Episodes ｜ Event #4 $1.5K Omaha Hi-Lo 8-or-Better'
@@ -50,12 +69,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2019
-hand = 3
+hand = 4
 players = ['HALPERN', 'MCMASTER', 'ARONESTY', 'BERILGEN', 'ESPOSITO']
 finishing_stacks = [1110000, 2545000, 1210000, 1225000, 2450000]
 _time = '0:10:44'
 
-[4]
+[5]
 variant = 'FO/8'
 ante_trimming_status = false
 antes = [0, 0, 0, 0, 0]
@@ -69,12 +88,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2019
-hand = 4
+hand = 5
 players = ['BERILGEN', 'ESPOSITO', 'HALPERN', 'MCMASTER', 'ARONESTY']
 finishing_stacks = [2395000, 3305000, 1410000, 1450000, 0]
 _time = '0:14:46'
 
-[5]
+[6]
 variant = 'FO/8'
 ante_trimming_status = false
 antes = [0, 0, 0]
@@ -88,12 +107,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2019
-hand = 5
+hand = 6
 players = ['MCMASTER', 'BERILGEN', 'ESPOSITO']
 finishing_stacks = [3880000, 2540000, 2140000]
 _time = '0:20:14'
 
-[6]
+[7]
 variant = 'FO/8'
 ante_trimming_status = false
 antes = [0, 0, 0]
@@ -107,12 +126,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2019
-hand = 6
+hand = 7
 players = ['MCMASTER', 'BERILGEN', 'ESPOSITO']
 finishing_stacks = [3880000, 3690000, 990000]
 _time = '0:22:10'
 
-[7]
+[8]
 variant = 'FO/8'
 ante_trimming_status = false
 antes = [0, 0, 0]
@@ -126,12 +145,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2019
-hand = 7
+hand = 8
 players = ['BERILGEN', 'ESPOSITO', 'MCMASTER']
 finishing_stacks = [3025000, 0, 5510000]
 _time = '0:24:52'
 
-[8]
+[9]
 variant = 'FO/8'
 ante_trimming_status = false
 antes = [0, 0]
@@ -145,12 +164,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2019
-hand = 8
+hand = 9
 players = ['MCMASTER', 'BERILGEN']
 finishing_stacks = [5390000, 3145000]
 _time = '0:27:44'
 
-[9]
+[10]
 variant = 'FO/8'
 ante_trimming_status = false
 antes = [0, 0]
@@ -164,12 +183,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2019
-hand = 9
+hand = 10
 players = ['BERILGEN', 'MCMASTER']
 finishing_stacks = [2305000, 6230000]
 _time = '0:28:36'
 
-[10]
+[11]
 variant = 'FO/8'
 ante_trimming_status = false
 antes = [0, 0]
@@ -183,12 +202,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2019
-hand = 10
+hand = 11
 players = ['MCMASTER', 'BERILGEN']
 finishing_stacks = [4970000, 3565000]
 _time = '0:30:30'
 
-[11]
+[12]
 variant = 'FO/8'
 ante_trimming_status = false
 antes = [0, 0]
@@ -202,12 +221,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2019
-hand = 11
+hand = 12
 players = ['BERILGEN', 'MCMASTER']
 finishing_stacks = [1945000, 6590000]
 _time = '0:34:02'
 
-[12]
+[13]
 variant = 'FO/8'
 ante_trimming_status = false
 antes = [0, 0]
@@ -221,7 +240,7 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2019
-hand = 12
+hand = 13
 players = ['MCMASTER', 'BERILGEN']
 finishing_stacks = [8390000, 145000]
 _time = '0:36:22'

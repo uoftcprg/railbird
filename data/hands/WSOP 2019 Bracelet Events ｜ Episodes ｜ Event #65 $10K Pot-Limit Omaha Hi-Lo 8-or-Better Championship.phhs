@@ -92,6 +92,24 @@ _time = '0:20:42'
 variant = 'PO/8'
 ante_trimming_status = false
 antes = [0, 0]
+blinds_or_straddles = [50000, 100000]
+min_bet = 100000
+starting_stacks = [7660000, 3920000]
+actions = ['d dh p1 Ad7h5c3h', 'd dh p2 AcTs7d4s', 'p2 cbr 200000', 'p1 cc', 'd db 3d4c4d', 'p1 cc', 'p2 cbr 200000', 'p1 cc', 'd db Kd', 'p1 cc', 'p2 cbr 500000', 'p1 cc', 'd db Ah', 'p1 cc', 'p2 cbr 1400000', 'p1 cc', 'p2 sm AcTs7d4s', 'p1 sm Ad7h5c3h']
+event = 'WSOP 2019 Bracelet Events ｜ Episodes ｜ Event #65 $10K Pot-Limit Omaha Hi-Lo 8-or-Better Championship'
+city = 'Las Vegas'
+region = 'Nevada'
+country = 'United States of America'
+year = 2019
+hand = 6
+players = ['SCHULMAN', 'HASTINGS']
+finishing_stacks = [7660000, 3920000]
+_time = '0:27:36'
+
+[7]
+variant = 'PO/8'
+ante_trimming_status = false
+antes = [0, 0]
 blinds_or_straddles = [60000, 120000]
 min_bet = 120000
 starting_stacks = [3820000, 7760000]
@@ -101,12 +119,12 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2019
-hand = 6
+hand = 7
 players = ['HASTINGS', 'SCHULMAN']
 finishing_stacks = [2870000, 8710000]
 _time = '0:33:48'
 
-[7]
+[8]
 variant = 'PO/8'
 ante_trimming_status = false
 antes = [0, 0]
@@ -119,7 +137,7 @@ city = 'Las Vegas'
 region = 'Nevada'
 country = 'United States of America'
 year = 2019
-hand = 7
+hand = 8
 players = ['HASTINGS', 'SCHULMAN']
 finishing_stacks = [0, 11580000]
 _time = '0:38:22'

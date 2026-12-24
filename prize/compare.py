@@ -148,7 +148,7 @@ def main():
                     )
 
     count = sum(map(len, errors['ICM'].values()))
-    assert (hands, len(errors['ICM']), count) == (5485, 117, 21401)
+    assert (hands, len(errors['ICM']), count) == (5496, 117, 21439)
     assert days == {1: 156, 2: 74}
     if args.trajectory:
         return
