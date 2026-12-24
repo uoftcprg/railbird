@@ -117,21 +117,23 @@ def compare_stacks(previous, hand, counts):
         counts['equal_preflop'] += finish == start
 
 
-def replay(proposal, hand):
+def replay(proposal, hand, path):
     from hands import check
 
     # check() writes the error into the proposal. Keep the original intact.
     history = check(proposal.copy())
-    assert (history is None) == (hand is None)
-    if hand:
-        assert history.actions == hand['actions']
-        assert history.finishing_stacks == hand['finishing_stacks']
-    summed = check(proposal.copy(), sum_awards=True)
-    if hand:
-        assert summed is not None
-        assert summed.actions == hand['actions']
-        assert summed.finishing_stacks == hand['finishing_stacks']
-    return summed is not None
+    if history is None:
+        assert hand is None, (path.name, proposal['time'])
+        return False
+    if hand is None:
+        # The released split-pot repairs are stored separately.
+        repair = DATA / 'repaired-hands' / 'bad-pot' / path.name
+        with repair.open('rb') as file:
+            hands = tomllib.load(file).values()
+        hand, = (h for h in hands if h['_time'] == proposal['time'])
+    assert history.actions == hand['actions']
+    assert history.finishing_stacks == hand['finishing_stacks']
+    return True
 
 
 def write_csv(path, header, rows):
@@ -177,7 +179,7 @@ def main():
             if proposal['error'] is not None:
                 proposals.append((video, i, time, '', '', ''))
                 if args.replay:
-                    counts['extra'] += replay(proposal, None)
+                    counts['repairs'] += replay(proposal, None, path)
                 # The next kept hand is no longer the next proposal.
                 previous = None
                 continue
@@ -189,8 +191,7 @@ def main():
             )
             assert hand['variant'] == proposal['variant']
             if args.replay:
-                kept_with_sum = replay(proposal, hand)
-                assert kept_with_sum
+                replay(proposal, hand, path)
             by_year[hand['year']] += 1
             variants[hand['variant']] += 1
             start = seconds(time)
@@ -253,11 +254,8 @@ def main():
     assert (counts['equal'], counts['pairs']) == (3482, 3605)
     assert (counts['equal_preflop'], counts['preflop']) == (1371, 1408)
     if args.replay:
-        print(
-            'All saved hands reproduced. Additional hands with summed awards',
-            counts['extra'],
-        )
-        assert counts['extra'] == 11
+        assert counts['repairs'] == 11
+        print(f"Replayed {kept_count} hands and {counts['repairs']} repairs")
     if args.output:
         args.output.mkdir(parents=True, exist_ok=True)
         write_csv(

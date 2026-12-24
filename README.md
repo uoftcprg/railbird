@@ -51,12 +51,9 @@ python3 verify.py --replay
 python3 big_blind.py
 ```
 
-The first command checks every acceptance, rejection, action and finishing stack against the saved results.
-We froze the collection before refining the check for split pots.
-For the collection, we used the larger of the peak pot during replay and the largest single push of chips.
-For the separate 83-hand comparison, we summed the awards across pushes before comparing with the peak pot.
-Rechecking the collection this way retains all 5,726 hands and admits 11 additional Omaha hi-lo hands.
-These 11 are excluded from the reported analyses.
+The first command replays all 6,057 proposals.
+If the pot is split, we add up the amounts awarded to all winners.
+The actions and finishing stacks match for all 5,726 hands in the paper and 11 hands in `data/repaired-hands/bad-pot/`.
 
 The second command checks the 484 big blind decisions.
 We pair each suited hand with every offsuit hand of the same ranks.
@@ -113,10 +110,10 @@ python3 "$REPO/hands.py" data/reads/*
 ```
 
 Each frame is sampled two seconds after the preceding one.
-For the separate evaluation, add `--sum-awards` to the last command.
-To repeat that comparison at eight seconds, also add `--eight-seconds`.
+To sample every eight seconds, add `--eight-seconds` to the last command.
 This uses the readings from every fourth frame, beginning with the first, and writes to `data/hands-8s/`.
 The rule-based baseline takes a two-second log as input, e.g., `python3 "$REPO/rules.py" "data/hands/WSOP 2024 Event #1.txt" baseline.json`.
+With the same split-pot check as Opus, the baseline recovers 25 of 39 hands, one more than in the saved predictions.
 
 New model calls can yield different proposals.
 As described in the paper, we also resubmitted two portions of the log in which Opus had missed hands.

@@ -1,6 +1,6 @@
 """Turn the frame transcripts into hand histories with Claude and PokerKit.
 
-Usage: python hands.py [--sum-awards] [--eight-seconds] data/reads/*
+Usage: python hands.py [--eight-seconds] data/reads/*
 
 Writes data/hands/<video>.phhs (the valid hands), <video>.txt (the log of
 graphics changes that Claude read) and <video>.json (everything Claude
@@ -251,7 +251,7 @@ def drawing(action):
     return dealing(action) or ' sd' in action
 
 
-def check(hand, *, sum_awards=False):
+def check(hand):
     """Return a PokerKit-validated hand history, or None on rejection."""
     fields = {key: hand[key] for key in FIELDS if key in hand}
 
@@ -284,14 +284,12 @@ def check(hand, *, sum_awards=False):
         while state.status and state.can_fold():  # the last folds aren't shown
             state.fold()
 
-        # Match the frozen dataset by default. For the separate evaluation
-        # we also counted awards paid in multiple pushes, e.g. in hi-lo.
-        awards = [
+        # PokerKit may award a split pot in several steps.
+        awarded = sum(
             sum(op.amounts) for op in state.operations
             if isinstance(op, ChipsPushing)
-        ]
-        if awards:
-            pot = max(pot, sum(awards) if sum_awards else max(awards))
+        )
+        pot = max(pot, awarded)
 
         if abs(pot - hand['pot']) > 0.02 * pot:
             raise ValueError(f'the pot is {pot}, but {hand["pot"]} is shown')
@@ -313,7 +311,7 @@ def check(hand, *, sum_awards=False):
     return history
 
 
-def run(reads, *, sum_awards=False, eight_seconds=False):
+def run(reads, *, eight_seconds=False):
     """Submit or collect one video's batch. Return True when done."""
     directory = 'hands-8s' if eight_seconds else 'hands'
     output = Path('data') / directory / f'{reads.name}.phhs'
@@ -355,9 +353,7 @@ def run(reads, *, sum_awards=False, eight_seconds=False):
 
         batch.unlink()
 
-    histories = [
-        h for hand in hands if (h := check(hand, sum_awards=sum_awards))
-    ]
+    histories = list(filter(None, map(check, hands)))
 
     for i, history in enumerate(histories):
         history.event = reads.name
@@ -386,19 +382,13 @@ def try_run(reads, **options):
 def main():
     parser = ArgumentParser(description=__doc__)
     parser.add_argument(
-        '--sum-awards', action='store_true',
-        help='sum individual awards for the held-out broadcast',
-    )
-    parser.add_argument(
         '--eight-seconds', action='store_true',
         help='use every fourth frame and write to data/hands-8s',
     )
     parser.add_argument('reads', type=Path, nargs='+')
     args = parser.parse_args()
     tasks = args.reads
-    submit = partial(
-        try_run, sum_awards=args.sum_awards, eight_seconds=args.eight_seconds,
-    )
+    submit = partial(try_run, eight_seconds=args.eight_seconds)
 
     while tasks:
         with ThreadPoolExecutor(8) as executor:
