@@ -1,6 +1,6 @@
 """Turn the frame transcripts into hand histories with Claude and PokerKit.
 
-Usage: python hands.py data/reads/*
+Usage: python hands.py [--sum-awards] [--eight-seconds] data/reads/*
 
 Writes data/hands/<video>.phhs (the valid hands), <video>.txt (the log of
 graphics changes that Claude read) and <video>.json (everything Claude
@@ -9,20 +9,20 @@ re-run to resume. Once <video>.json exists, re-running only re-checks its
 hands; delete it to ask Claude again.
 """
 
+from argparse import ArgumentParser
 from concurrent.futures import ThreadPoolExecutor
+from functools import partial
 from itertools import groupby
 from pathlib import Path
-from sys import argv
 from time import sleep
 import json
-import os
 import re
 import warnings
 
-from anthropic import Anthropic
 from pokerkit import Automation, ChipsPushing, HandHistory
 
-os.environ.update(line.split('=', 1) for line in open('.env').read().split())
+from batch import batches
+
 warnings.filterwarnings('error', module='pokerkit')  # e.g. a card dealt twice
 
 MODEL = 'claude-opus-5-5'
@@ -134,7 +134,6 @@ In a bomb pot, every player puts the bomb in as an ante (e.g. [100000, \
 blinds, and nobody bets before the flop (write no pre-flop actions).
 
 '''
-client = Anthropic()
 
 
 def words(text):
@@ -150,12 +149,16 @@ def entries(text):  # also drop notes like "(none)" and empty trailing fields
     return [line.strip(' |') for line in text.splitlines() if line.strip(' |')]
 
 
-def log(reads):  # one line per change of the graphics
+def log(reads, *, eight_seconds=False):  # one line per change of the graphics
     rows = []
     table = ''
 
     for path in sorted(reads.glob('*.jsonl')):
         for row in map(json.loads, path.read_text().splitlines()):
+            # Subsample before removing glitches or unchanged readings.
+            if eight_seconds and (row['frame'] - 1) % 4:
+                continue
+
             players = [e for e in entries(row.get('players', '')) if '|' in e]
             corner = entries(row.get('corner', ''))
             board_and_pot = [e for e in corner if e[:3] in {'BOA', 'POT'}]
@@ -248,7 +251,8 @@ def drawing(action):
     return dealing(action) or ' sd' in action
 
 
-def check(hand):  # return a PokerKit-validated hand history (or None)
+def check(hand, *, sum_awards=False):
+    """Return a PokerKit-validated hand history, or None on rejection."""
     fields = {key: hand[key] for key in FIELDS if key in hand}
 
     try:
@@ -280,9 +284,14 @@ def check(hand):  # return a PokerKit-validated hand history (or None)
         while state.status and state.can_fold():  # the last folds aren't shown
             state.fold()
 
-        for operation in state.operations:  # the pot may be won in one step
-            if isinstance(operation, ChipsPushing):
-                pot = max(pot, sum(operation.amounts))
+        # Match the frozen dataset by default. For the separate evaluation
+        # we also counted awards paid in multiple pushes, e.g. in hi-lo.
+        awards = [
+            sum(op.amounts) for op in state.operations
+            if isinstance(op, ChipsPushing)
+        ]
+        if awards:
+            pot = max(pot, sum(awards) if sum_awards else max(awards))
 
         if abs(pot - hand['pot']) > 0.02 * pot:
             raise ValueError(f'the pot is {pot}, but {hand["pot"]} is shown')
@@ -304,8 +313,10 @@ def check(hand):  # return a PokerKit-validated hand history (or None)
     return history
 
 
-def run(reads):  # submit or collect one video's batch; return True when done
-    output = Path('data/hands') / f'{reads.name}.phhs'
+def run(reads, *, sum_awards=False, eight_seconds=False):
+    """Submit or collect one video's batch. Return True when done."""
+    directory = 'hands-8s' if eight_seconds else 'hands'
+    output = Path('data') / directory / f'{reads.name}.phhs'
     batch = output.with_suffix('.batch')
     hands = []
 
@@ -316,7 +327,7 @@ def run(reads):  # submit or collect one video's batch; return True when done
     elif output.with_suffix('.json').exists():  # just re-check the hands
         hands = json.loads(output.with_suffix('.json').read_text())
     elif not batch.exists():
-        lines = log(reads)
+        lines = log(reads, eight_seconds=eight_seconds)
         requests = [
             request(reads.name, i, chunk)
             for i, chunk in enumerate(chunks(lines))
@@ -324,15 +335,15 @@ def run(reads):  # submit or collect one video's batch; return True when done
 
         output.parent.mkdir(exist_ok=True)
         output.with_suffix('.txt').write_text('\n'.join(lines))
-        batch.write_text(client.messages.batches.create(requests=requests).id)
+        batch.write_text(batches().create(requests=requests).id)
 
         return False
-    elif client.messages.batches.retrieve(
+    elif batches().retrieve(
             batch.read_text(),
     ).processing_status != 'ended':
         return False
     else:
-        results = client.messages.batches.results(batch.read_text())
+        results = batches().results(batch.read_text())
 
         for result in sorted(results, key=lambda r: int(r.custom_id)):
             if result.result.type == 'succeeded':
@@ -344,7 +355,9 @@ def run(reads):  # submit or collect one video's batch; return True when done
 
         batch.unlink()
 
-    histories = list(filter(None, map(check, hands)))
+    histories = [
+        h for hand in hands if (h := check(hand, sum_awards=sum_awards))
+    ]
 
     for i, history in enumerate(histories):
         history.event = reads.name
@@ -361,9 +374,9 @@ def run(reads):  # submit or collect one video's batch; return True when done
     return True
 
 
-def try_run(reads):
+def try_run(reads, **options):
     try:
-        return run(reads)
+        return run(reads, **options)
     except Exception as error:  # e.g. a batch that can't be created yet
         print(reads, repr(error))
 
@@ -371,11 +384,25 @@ def try_run(reads):
 
 
 def main():
-    tasks = list(map(Path, argv[1:]))
+    parser = ArgumentParser(description=__doc__)
+    parser.add_argument(
+        '--sum-awards', action='store_true',
+        help='sum individual awards for the held-out broadcast',
+    )
+    parser.add_argument(
+        '--eight-seconds', action='store_true',
+        help='use every fourth frame and write to data/hands-8s',
+    )
+    parser.add_argument('reads', type=Path, nargs='+')
+    args = parser.parse_args()
+    tasks = args.reads
+    submit = partial(
+        try_run, sum_awards=args.sum_awards, eight_seconds=args.eight_seconds,
+    )
 
     while tasks:
         with ThreadPoolExecutor(8) as executor:
-            done = list(executor.map(try_run, tasks))
+            done = list(executor.map(submit, tasks))
 
         tasks = [task for task, done in zip(tasks, done) if not done]
 

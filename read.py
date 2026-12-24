@@ -16,12 +16,10 @@ from pathlib import Path
 from sys import argv
 from time import sleep
 import json
-import os
 
-from anthropic import Anthropic
 from PIL import Image
 
-os.environ.update(line.split('=', 1) for line in open('.env').read().split())
+from batch import batches
 
 MODEL = 'claude-haiku-5-5'
 BATCH_SIZE = 1000  # frames per batch (a batch must be under 256 MB)
@@ -60,8 +58,6 @@ CROPS = {  # name: (box as fractions of the frame, every n-th frame, prompt)
         'graphics.',
     ),
 }
-
-client = Anthropic()
 
 
 def requests(path):  # one request per crop to read in this frame
@@ -122,7 +118,7 @@ def run(frames, chunk):  # submit or collect one batch; return True when done
             for path in paths[:BATCH_SIZE]
             for request in requests(path)
         ]
-        id_ = client.messages.batches.create(requests=batch_requests).id
+        id_ = batches().create(requests=batch_requests).id
 
         batch.parent.mkdir(parents=True, exist_ok=True)
         batch.write_text(id_)
@@ -131,10 +127,10 @@ def run(frames, chunk):  # submit or collect one batch; return True when done
 
     id_ = batch.read_text()
 
-    if client.messages.batches.retrieve(id_).processing_status != 'ended':
+    if batches().retrieve(id_).processing_status != 'ended':
         return False
 
-    for result in client.messages.batches.results(id_):
+    for result in batches().results(id_):
         frame, name = result.custom_id.split('-')
 
         if result.result.type == 'succeeded':
