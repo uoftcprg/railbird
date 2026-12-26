@@ -79,6 +79,21 @@ python3 evaluation/compare.py /path/to/phh-dataset/data/wsop/2023/43/5 "$SUPPLEM
   Of the 39 hands of hold'em and Omaha, the rules recover 25 exactly and Opus recovers 34.
   Corrections are applied in memory.
 
+For the two sampling rates, `evaluation/compare.py` reports precision and recall against the corrected annotations.
+For precision, we divide the number of correct predictions by the number we made, including predictions from any unmatched hands.
+For recall, we divide the same number by the number of corresponding manual annotations.
+
+| What we recovered | 2s precision | 2s recall | 8s precision | 8s recall |
+| --- | ---: | ---: | ---: | ---: |
+| Exact hands | 72/77 | 72/83 | 65/72 | 65/83 |
+| Who folded and when | 252/252 | 252/265 | 241/242 | 241/265 |
+| Also what they folded | 224/225 | 224/248 | 158/160 | 158/248 |
+
+As in the paper, an exact hand can have missing hole cards.
+For a fold, we check the player and betting round.
+In the last row, we also require the same set of cards at the time of the fold.
+We count complete holdings reported by Railbird for precision and by the annotator for recall.
+
 The PokerNews comparison uses an independent collection of final-day reports.
 From the directory containing that collection, run the following.
 

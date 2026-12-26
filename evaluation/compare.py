@@ -227,6 +227,19 @@ def folds(h):
     return out
 
 
+def complete(cards):
+    return bool(cards) and '?' not in cards
+
+
+def report(label, correct, predicted, reference):
+    def rate(total):
+        if not total:
+            return 'undefined'
+        return f'{correct}/{total} ({correct / total:.1%})'
+
+    print(f'  {label}: precision {rate(predicted)}, recall {rate(reference)}')
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument(
@@ -234,8 +247,10 @@ def main():
     )
     parser.add_argument(
         'predictions',
+        nargs='?',
         type=Path,
-        help='evaluation directory from the supplement',
+        default=Path(__file__).parent,
+        help='supplement evaluation directory (default: this directory)',
     )
     args = parser.parse_args()
     files = sorted(args.reference.glob('*.phh'))
@@ -251,7 +266,7 @@ def main():
         for i, h in enumerate(manual)
         for k, v in folds(h).items()
     }
-    known = {k: v for k, v in reference.items() if v and '?' not in v}
+    known = {k: v for k, v in reference.items() if complete(v)}
     flop = {
         i
         for i, g in enumerate(gt)
@@ -272,6 +287,7 @@ def main():
                 if not diff(ref[i], our[j]) - {'hole-unknown'}
             }
 
+        recovered = exact(gt)
         full = {i for i, j in pairs.items() if not diff(gt[i], our[j])}
         print(
             run,
@@ -279,32 +295,43 @@ def main():
             len(our),
             'exact before and after corrections',
             len(exact(before)),
-            len(exact(gt)),
+            len(recovered),
             'including all known cards',
             len(full),
             'hold’em and Omaha',
-            len(flop & exact(gt)),
+            len(flop & recovered),
             '/',
             len(flop),
+        )
+        if run == 'rules':
+            continue
+
+        # Precision includes predictions from hands we could not pair.
+        predicted = [folds(h) for h in hands]
+        fold_count = sum(len(f) for f in predicted)
+        card_count = sum(
+            complete(v['cards']) for f in predicted for v in f.values()
         )
         got = {
             (i, k): v['cards']
             for i, j in pairs.items()
-            for k, v in folds(hands[j]).items()
+            for k, v in predicted[j].items()
         }
         matched[run] = got.keys() & reference.keys()
         right[run] = {k for k in known if got.get(k) == known[k]}
-        if run != 'rules':
-            print(
-                '  folds',
-                len(matched[run]),
-                '/',
-                len(reference),
-                'cards',
-                len(right[run]),
-                '/',
-                len(known),
-            )
+        report('Exact hands', len(recovered), len(our), len(gt))
+        report(
+            'Who folded and when',
+            len(matched[run]),
+            fold_count,
+            len(reference),
+        )
+        report(
+            'Also what they folded',
+            len(right[run]),
+            card_count,
+            len(known),
+        )
     both = matched['2s'] & matched['8s'] & known.keys()
     print(
         'Shared folds with known cards',
